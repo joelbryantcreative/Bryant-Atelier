@@ -75,7 +75,7 @@ Everything that needs your eyes before launch. On the site, items show as a yell
 
 - [ ] **Homepage flow, round 2:** order is now Services, Work, Who we help, Client wins, Testimonials, Meet the filmmaker, How we work, FAQ, then a closing offer card ("Let's find the story worth telling." DRAFT, with Get your free video plan / Text / Email us and the 4-point checklist). The homepage contact form is gone; the full form stays on /contact/ ("Send us a brief" link). Service areas moved to the footer. All headings are now sentence case. Menu: Services, Work, Who we help, About, How we work.
 
-- [ ] **Hero (DRAFT):** label "Stories worth telling. Content that works."; headline "Film and video services for businesses that want to be seen."; sub caption "Your one-stop creative workshop. Brand films, documentaries and short-form content for your website, socials and ads." then "Based in Byron Bay, available worldwide."
+- [ ] **Hero (DRAFT):** label "Stories worth telling. Content that works."; headline "Film and video services for businesses that want to be seen."; sub caption "Your one-stop creative workshop. Brand films, documentaries, social content and ads that bring in customers." then "Based in Byron Bay, available worldwide."
 
 - [ ] **Who we help (DRAFT):** heading "Businesses ready to grow."; line "From local businesses and growing brands to founders, artists and not-for-profits."; box "Don't see your business? Whether you're a founder, an artist or an individual with a project in mind, let's talk." (Caravana Sun Mgmt, from the Google reviews, is the band's management.)
 
