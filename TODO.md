@@ -83,6 +83,8 @@ Everything that needs your eyes before launch. On the site, items show as a yell
 
 - [ ] **Fortem-inspired polish:** homepage Work shows one large featured film (Flowing Wood) plus Convivio and Bytropic, then "See all work"; work tiles now show title + one label (client line removed); the free video plan button now appears only in the hero, after Work, in Client wins and in the closing card (removed from Services, About and How we work; "Don't see your business?" links to the contact page).
 
+- [ ] **Services (DRAFT lines):** now four Fortem-style tiles named as in the hero: Brand Films ("Hero films and founder portraits that tell your story."), Documentary ("Real people and real places, told the long way."), Social Content ("Reels and short videos for your socials, as a one-off or every month."), Ads ("Your footage, in front of the people most likely to buy."). Each links to matching work. The Biggs Growth partner line moved to a new FAQ question ("Can you help with my website or funnel too?"). Still open: the intro line beside the heading, starting prices, and whether to add a Photography tile.
+
 ## [CHECK] Facts and permissions
 
 - [ ] **Edited testimonials.** In Ben Handler's and Craved This's quotes, "Convert Studios" now reads **[Bryant Atelier]**. The square brackets mark it as an edit. OK with you, and with them?

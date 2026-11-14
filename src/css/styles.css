@@ -921,3 +921,15 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 .footer-slogan .serif { font-family: var(--font-serif); font-style: italic; font-size: 1.0625rem; }
 /* "Or text Joel" in the hero: phones only (desktop can't text, and it keeps the hero clean) */
 @media (min-width: 48rem) { .hero .hero__text { display: none; } }
+
+/* Services: four Fortem-style tiles (image, name, one line) */
+.svc-tiles { list-style: none; padding: 0; margin: 0; display: grid; gap: 2rem 1.25rem; grid-template-columns: 1fr; }
+@media (min-width: 40rem) { .svc-tiles { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 72rem) { .svc-tiles { grid-template-columns: repeat(4, 1fr); } }
+.svc-tile { display: grid; gap: 0.5rem; color: var(--ink); }
+.svc-tile__media { display: block; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 1rem; background: var(--ink); margin-bottom: 0.6rem; }
+.svc-tile__media picture, .svc-tile__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1s var(--ease); }
+.svc-tile:hover .svc-tile__media img { transform: scale(1.04); }
+.svc-tile__name { font-size: clamp(1.375rem, 2vw, 1.625rem); font-weight: 500; letter-spacing: -0.03em; display: flex; align-items: center; gap: 0.5rem; }
+.svc-tile:hover .btn__arrow { transform: translateX(3px); }
+.svc-tile__line { color: var(--muted-on-light); max-width: 24em; }
