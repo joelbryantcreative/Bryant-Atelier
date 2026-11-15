@@ -44,14 +44,14 @@ homeReels: [1, 3]
     </div>
     <ul class="svc-tiles" role="list">
       {%- for t in [
-        { "name": "Brand Films", "line": "Hero films and founder portraits that tell your story.", "img": "work/service-brandfilm.jpg", "href": "/work/?type=brand-films" },
-        { "name": "Documentary", "line": "Real people and real places, told the long way.", "img": "work/service-brand.jpg", "href": "/work/?type=documentary" },
-        { "name": "Social Content", "line": "Reels and short videos for your socials, as a one-off or every month.", "img": "work/service-content.webp", "href": "/work/?type=content-ads" },
-        { "name": "Ads", "line": "Your footage, in front of the people most likely to buy.", "img": "work/service-ads.jpg", "href": "/work/?type=content-ads" }
+        { "name": "Brand Films", "video": "1194572898", "ratio": "16:9", "line": "Hero films and founder portraits that tell your story.", "img": "work/service-brandfilm.jpg", "href": "/work/?type=brand-films" },
+        { "name": "Documentary", "video": "1194594095", "ratio": "16:9", "line": "Real people and real places, told the long way.", "img": "work/service-brand.jpg", "href": "/work/?type=documentary" },
+        { "name": "Social Content", "video": "1198616064", "ratio": "9:16", "line": "Reels and short videos for your socials, as a one-off or every month.", "img": "work/service-content.webp", "href": "/work/?type=content-ads" },
+        { "name": "Ads", "video": "1194555277", "ratio": "16:9", "line": "Your footage, in front of the people most likely to buy.", "img": "work/service-ads.jpg", "href": "/work/?type=content-ads" }
       ] %}
       <li>
         <a class="svc-tile" href="{{ t.href }}">
-          <span class="svc-tile__media">{% picture t.img, "", "(min-width: 72rem) 22vw, (min-width: 40rem) 45vw, 100vw", [480, 800] %}</span>
+          <span class="svc-tile__media" data-bg-video="{{ t.video }}" data-ratio="{{ t.ratio }}">{% picture t.img, "", "(min-width: 72rem) 22vw, (min-width: 40rem) 45vw, 100vw", [480, 800] %}</span>
           <span class="svc-tile__name">{{ t.name }} <span class="btn__arrow" aria-hidden="true">&rarr;</span></span>
           <span class="svc-tile__line">{{ t.line }}</span>
         </a>

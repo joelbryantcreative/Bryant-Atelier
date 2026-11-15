@@ -85,6 +85,29 @@
   }
 
   /* ---------------------------------------------------------------------
+     Service tiles: muted looping Vimeo over the still, loaded only when
+     the tile scrolls into view. Still stays visible until playback starts.
+  --------------------------------------------------------------------- */
+  var bgTiles = document.querySelectorAll("[data-bg-video]");
+  if (bgTiles.length && !reduceMotion && !saveData && "IntersectionObserver" in window) {
+    var bgObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var box = entry.target;
+        bgObserver.unobserve(box);
+        var f = vimeoIframe(box.getAttribute("data-bg-video"),
+          { background: 1, autoplay: 1, loop: 1, muted: 1, autopause: 0, controls: 0 }, "");
+        f.className = "bg-video bg-video--" + (box.getAttribute("data-ratio") === "9:16" ? "tall" : "wide");
+        f.setAttribute("tabindex", "-1");
+        f.setAttribute("aria-hidden", "true");
+        vimeoListen(f, { play: function () { f.classList.add("is-ready"); } });
+        box.appendChild(f);
+      });
+    }, { rootMargin: "200px 0px" });
+    bgTiles.forEach(function (t) { bgObserver.observe(t); });
+  }
+
+  /* ---------------------------------------------------------------------
      Work tiles: Vimeo preview on first hover (desktop only)
   --------------------------------------------------------------------- */
   if (finePointer && !reduceMotion && !saveData) {
