@@ -10,8 +10,10 @@
      Vimeo helpers (postMessage API, no SDK needed)
   --------------------------------------------------------------------- */
   function vimeoSrc(id, params) {
-    var q = Object.assign({ dnt: 1, title: 0, byline: 0, portrait: 0 }, params || {});
-    return "https://player.vimeo.com/video/" + encodeURIComponent(id) + "?" +
+    // Unlisted videos are stored as "id/hash"; the hash goes in the h= param.
+    var parts = String(id).split("/");
+    var q = Object.assign({ dnt: 1, title: 0, byline: 0, portrait: 0 }, parts[1] ? { h: parts[1] } : {}, params || {});
+    return "https://player.vimeo.com/video/" + encodeURIComponent(parts[0]) + "?" +
       Object.keys(q).map(function (k) { return k + "=" + q[k]; }).join("&");
   }
   function vimeoIframe(id, params, title) {

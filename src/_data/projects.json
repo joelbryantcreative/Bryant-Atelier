@@ -105,6 +105,22 @@
     "description": "Craved This: a cinematic brand film produced by Bryant Atelier, Byron Bay. Brand films for soulful operators across the Northern Rivers and worldwide."
   },
   {
+    "slug": "ruh-temple",
+    "title": "RUH Temple",
+    "client": "RUH Temple",
+    "year": "2026",
+    "type": "Brand Campaign / Terre Natale",
+    "categories": ["brand-films"],
+    "vimeo": "1255449035/e1e55c3743",
+    "still": "ruh-temple.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR RUH TEMPLE]",
+    "approach": "[ADD APPROACH COPY FOR RUH TEMPLE]",
+    "impact": "[ADD IMPACT COPY FOR RUH TEMPLE]",
+    "placeholderCopy": true,
+    "description": "RUH Temple brand campaign by Bryant Productions."
+  },
+  {
     "slug": "fat-fish-bikes",
     "title": "Fat Fish Bikes",
     "client": "Fat Fish Bikes",
