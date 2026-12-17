@@ -1,4 +1,4 @@
-/* Bryant Atelier: site behaviour. No dependencies. */
+/* Bryant Productions: site behaviour. No dependencies. */
 (function () {
   "use strict";
 
@@ -78,7 +78,7 @@
   var heroSlot = document.querySelector("[data-hero-video]");
   if (heroSlot && !reduceMotion && !saveData) {
     var heroFrame = vimeoIframe(heroSlot.getAttribute("data-hero-video"),
-      { background: 1, autoplay: 1, loop: 1, muted: 1, autopause: 0, controls: 0 }, "Bryant Atelier reel");
+      { background: 1, autoplay: 1, loop: 1, muted: 1, autopause: 0, controls: 0 }, "Bryant Productions reel");
     heroFrame.className = "hero__video";
     heroFrame.setAttribute("tabindex", "-1");
     heroFrame.setAttribute("aria-hidden", "true");

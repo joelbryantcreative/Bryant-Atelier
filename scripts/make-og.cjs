@@ -8,20 +8,20 @@ const projects = JSON.parse(fs.readFileSync(path.join(root, "src/_data/projects.
 const font = (f) => "file://" + path.join(root, "src/assets/fonts", f);
 const css = `
 @font-face{font-family:IS;src:url(${font("instrument-sans-latin-wght-normal.woff2")});font-weight:400 700}
-@font-face{font-family:FR;src:url(${font("fraunces-latin-wght-italic.woff2")});font-style:italic;font-weight:300 600}
+@font-face{font-family:FR;src:url(${font("instrument-serif-latin-400-italic.woff2")});font-style:italic;font-weight:400}
 *{margin:0;box-sizing:border-box} body{width:1200px;height:630px;background:#141414;color:#f4f1ea;font-family:IS;overflow:hidden;position:relative}
 .bg{position:absolute;inset:0;background-size:cover;background-position:center}
 .sc{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,20,.92) 0%,rgba(20,20,20,.55) 55%,rgba(20,20,20,.2) 100%)}
 .c{position:absolute;inset:0;padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between}
-.wm{display:inline-flex;flex-direction:column;align-items:center;align-self:flex-start}
-.wm b{font-weight:600;font-size:40px;letter-spacing:.12em} .wm i{font-style:normal;font-weight:500;font-size:13px;letter-spacing:.8em;margin-top:9px;margin-right:-.8em}
+.wm{display:block;height:46px;width:auto;align-self:flex-start}
 h1{font-weight:500;font-size:68px;line-height:1.02;letter-spacing:-.04em;max-width:15ch}
-h1 em{font-family:FR;font-weight:400;display:block}
+h1 em{font-family:FR;font-weight:400;display:block;font-size:1.12em;letter-spacing:-.02em}
 .m{font-size:22px;opacity:.8;margin-top:18px}
 .badge{display:inline-block;background:#f4f1ea;color:#141414;padding:8px 16px;border-radius:99px;font-size:16px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:22px}
 .rule{position:absolute;left:0;bottom:0;height:0}`;
+const logo = "file://" + path.join(root, "src/assets/brand/bryant-productions-white-transparent.png");
 const still = (f) => "file://" + path.join(root, "src/_img/work", f);
-const page = (bg, inner) => `<html><head><style>${css}</style></head><body><div class="bg" style="background-image:url('${bg}')"></div><div class="sc"></div><div class="c"><span class="wm"><b>BRYANT</b><i>ATELIER</i></span><div>${inner}</div></div><div class="rule"></div></body></html>`;
+const page = (bg, inner) => `<html><head><style>${css}</style></head><body><div class="bg" style="background-image:url('${bg}')"></div><div class="sc"></div><div class="c"><img class="wm" src="${logo}"><div>${inner}</div></div><div class="rule"></div></body></html>`;
 
 (async () => {
   const outOg = path.join(root, "src/assets/og"), outIc = path.join(root, "src/assets/icons");

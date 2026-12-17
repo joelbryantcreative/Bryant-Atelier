@@ -3,7 +3,7 @@
 import { writeFileSync, readFileSync } from "node:fs";
 
 const site = JSON.parse(readFileSync(new URL("../src/_data/site.json", import.meta.url)));
-const NEW = site.url; // https://bryantatelier.com.au
+const NEW = site.url; // https://bryantproductions.com.au
 const newHost = new URL(NEW).host;
 
 const lineageHosts = ["lineagefilms.com.au", "www.lineagefilms.com.au"];
@@ -102,7 +102,7 @@ All rules are **301 (permanent)** and live in \`vercel.json\`. Both files are ge
 
 The rules only fire once the old domains point at the new Vercel project:
 
-1. Add \`lineagefilms.com.au\`, \`www.lineagefilms.com.au\`, \`convertstudios.au\` and \`www.convertstudios.au\` as domains on the Bryant Atelier Vercel project.
+1. Add \`lineagefilms.com.au\`, \`www.lineagefilms.com.au\`, \`convertstudios.au\` and \`www.convertstudios.au\` as domains on the Bryant Productions Vercel project.
 2. Update DNS at each registrar (Lineage: GoDaddy; Convert: registrar not recorded) to the records Vercel shows.
 3. Remove those domains from the old \`Lineage-Films\` and \`convert-studios\` Vercel projects first, or Vercel won't let you add them.
 4. Spot-check a few URLs from the tables below with \`curl -I\`.

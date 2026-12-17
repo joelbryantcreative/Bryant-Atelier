@@ -1,13 +1,13 @@
-# Bryant Atelier: project brief for Claude
+# Bryant Productions: project brief for Claude
 
 Paste this into a Claude Project's instructions or knowledge. It explains the business and the website, and how to help.
 
 ## Who I am
-I'm Joel Bryant, a filmmaker based in Byron Bay. **Bryant Atelier** merges my two businesses:
+I'm Joel Bryant, a filmmaker based in Byron Bay. **Bryant Productions** merges my two businesses:
 - **Lineage Films:** brand films and documentary. Lineage Films stays on as the label for my own original films.
 - **Convert Studios:** short-form social content and ads.
 
-"Atelier" is French for workshop: "Your one-stop creative workshop."
+Instagram: @bryant.prod. Logo: italic "bryant" + bold "productions". Hero line: "Full-service video production."
 
 **Goal:** finish the website, set up Instagram, then go all in on ads, networking, making great work consistently and getting paid. I want to be the known videographer and filmmaker in the area, working for myself and valuable to clients.
 
@@ -31,7 +31,7 @@ I'm Joel Bryant, a filmmaker based in Byron Bay. **Bryant Atelier** merges my tw
 - **Look:** black and white, a serif plus sans-serif pairing, no accent colour, calm and cinematic.
 - **Main offer and button:** "Get your free video plan." It's a free 4-part plan, delivered within 2 business days. The 4 parts: your story in one line, 3 short-form ideas with hooks, what's holding your video back, and what others in your industry do well.
 - **Areas:** Byron Bay, Northern Rivers, Gold Coast, and beyond.
-- **Phone:** 0497 962 046 (people can text Joel). Planned email: hello@bryantatelier.com.au. Domain to buy: bryantatelier.com.au.
+- **Phone:** 0497 962 046 (people can text Joel). Planned email: hello@bryantproductions.com.au. Domain to buy: bryantproductions.com.au.
 - **Preview site:** https://bryant-atelier.vercel.app
 
 ## Services, and how they differ
@@ -74,7 +74,7 @@ Menu: Services, Work, Who we help, How we work, About.
 ## Biggest gap (strategy)
 The site promises results ("bring in customers") but mostly shows craft. What fixes it:
 1. Real client outcomes. Ask past clients: "What happened after the video went out?"
-2. Google reviews: rename the Lineage Google profile to Bryant Atelier.
+2. Google reviews: rename the Lineage Google profile to Bryant Productions.
 3. Saying who we're best for.
 4. One clear starting point (film first, then a monthly retainer).
 5. Starting prices.
@@ -101,7 +101,7 @@ The site promises results ("bring in customers") but mostly shows craft. What fi
 
 **5. Go live:** domain, email inbox, connect the domain in Vercel, Vimeo embed permissions, switch the form to the new inbox, redirect the old sites, Google profile and Search Console
 
-**6. Instagram:** rename the best old account to @bryantatelier, Business account, bio "Stories worth telling. Content that works.", link to /free-video-plan, pin 3 posts, highlights, launch post
+**6. Instagram:** done. Renamed to @bryant.prod (Bryant Productions), bio set. Next: Email button, pin 3 posts (showreel, why I started, a client result), client-named highlights, launch post.
 
 **7. Get work:** 3 unprompted free video plans to dream clients, client results and reviews, ads, networking, consistent great work
 

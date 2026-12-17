@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Bryant Atelier
+   Bryant Productions
    1. Fonts  2. Tokens  3. Base  4. Layout  5. Components  6. Sections
    ========================================================================== */
 
@@ -187,7 +187,7 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.15; }
   font-weight: 500; border-bottom: 1px solid currentColor; padding-bottom: 0.15em;
 }
 
-/* Wordmark: BRYANT over spaced ATELIER */
+/* Wordmark: logo image */
 .wordmark { display: block; height: 1.5rem; width: auto; }
 @media (min-width: 48rem) { .wordmark { height: 2rem; } }
 .wordmark--footer { height: 2.25rem; }

@@ -4,7 +4,7 @@ All rules are **301 (permanent)** and live in `vercel.json`. Both files are gene
 
 The rules only fire once the old domains point at the new Vercel project:
 
-1. Add `lineagefilms.com.au`, `www.lineagefilms.com.au`, `convertstudios.au` and `www.convertstudios.au` as domains on the Bryant Atelier Vercel project.
+1. Add `lineagefilms.com.au`, `www.lineagefilms.com.au`, `convertstudios.au` and `www.convertstudios.au` as domains on the Bryant Productions Vercel project.
 2. Update DNS at each registrar (Lineage: GoDaddy; Convert: registrar not recorded) to the records Vercel shows.
 3. Remove those domains from the old `Lineage-Films` and `convert-studios` Vercel projects first, or Vercel won't let you add them.
 4. Spot-check a few URLs from the tables below with `curl -I`.
@@ -15,21 +15,21 @@ Nothing here has been deployed and no DNS has been changed.
 
 | Old URL | New URL | Notes |
 |---|---|---|
-| `https://lineagefilms.com.au/` | `https://bryantatelier.com.au/` | Homepage |
-| `https://lineagefilms.com.au/index.html` | `https://bryantatelier.com.au/` | Homepage file |
-| `https://lineagefilms.com.au/work/flowing-wood.html` | `https://bryantatelier.com.au/work/flowing-wood/` | Lineage Films Original, festival winner |
-| `https://lineagefilms.com.au/work/convivio-kalio.html` | `https://bryantatelier.com.au/work/convivio-kalio/` | Brand launch documentary |
-| `https://lineagefilms.com.au/work/craved-this.html` | `https://bryantatelier.com.au/work/craved-this/` | Brand film |
-| `https://lineagefilms.com.au/work/koud-the-breath-haus.html` | `https://bryantatelier.com.au/work/koud-the-breath-haus/` | Event documentary |
-| `https://lineagefilms.com.au/work/bytropic-nutrition.html` | `https://bryantatelier.com.au/work/bytropic-nutrition/` | Brand film |
-| `https://lineagefilms.com.au/work/rogue-watches.html` | `https://bryantatelier.com.au/work/rogue-watches/` | Brand film |
-| `https://lineagefilms.com.au/work/good-old-days.html` | `https://bryantatelier.com.au/work/good-old-days/` | Lineage Films Original |
-| `https://lineagefilms.com.au/work/we-forest-earth.html` | `https://bryantatelier.com.au/work/` | Coming-soon page, hidden for now |
-| `https://lineagefilms.com.au/work/grun-resort.html` | `https://bryantatelier.com.au/work/` | Coming-soon page, hidden for now |
-| `https://lineagefilms.com.au/public/images/og-image.jpg` | `https://bryantatelier.com.au/assets/og/og-default.jpg` | Old social share image |
-| `https://lineagefilms.com.au/sitemap.xml` | `https://bryantatelier.com.au/sitemap.xml` | Sitemap |
-| `https://lineagefilms.com.au/robots.txt` | `https://bryantatelier.com.au/robots.txt` | Robots |
-| `https://lineagefilms.com.au/:path*` | `https://bryantatelier.com.au/` | Catch-all: anything else on the old domain |
+| `https://lineagefilms.com.au/` | `https://bryantproductions.com.au/` | Homepage |
+| `https://lineagefilms.com.au/index.html` | `https://bryantproductions.com.au/` | Homepage file |
+| `https://lineagefilms.com.au/work/flowing-wood.html` | `https://bryantproductions.com.au/work/flowing-wood/` | Lineage Films Original, festival winner |
+| `https://lineagefilms.com.au/work/convivio-kalio.html` | `https://bryantproductions.com.au/work/convivio-kalio/` | Brand launch documentary |
+| `https://lineagefilms.com.au/work/craved-this.html` | `https://bryantproductions.com.au/work/craved-this/` | Brand film |
+| `https://lineagefilms.com.au/work/koud-the-breath-haus.html` | `https://bryantproductions.com.au/work/koud-the-breath-haus/` | Event documentary |
+| `https://lineagefilms.com.au/work/bytropic-nutrition.html` | `https://bryantproductions.com.au/work/bytropic-nutrition/` | Brand film |
+| `https://lineagefilms.com.au/work/rogue-watches.html` | `https://bryantproductions.com.au/work/rogue-watches/` | Brand film |
+| `https://lineagefilms.com.au/work/good-old-days.html` | `https://bryantproductions.com.au/work/good-old-days/` | Lineage Films Original |
+| `https://lineagefilms.com.au/work/we-forest-earth.html` | `https://bryantproductions.com.au/work/` | Coming-soon page, hidden for now |
+| `https://lineagefilms.com.au/work/grun-resort.html` | `https://bryantproductions.com.au/work/` | Coming-soon page, hidden for now |
+| `https://lineagefilms.com.au/public/images/og-image.jpg` | `https://bryantproductions.com.au/assets/og/og-default.jpg` | Old social share image |
+| `https://lineagefilms.com.au/sitemap.xml` | `https://bryantproductions.com.au/sitemap.xml` | Sitemap |
+| `https://lineagefilms.com.au/robots.txt` | `https://bryantproductions.com.au/robots.txt` | Robots |
+| `https://lineagefilms.com.au/:path*` | `https://bryantproductions.com.au/` | Catch-all: anything else on the old domain |
 
 **Anchor links** such as `lineagefilms.com.au/#contact` go to the new homepage, and the browser keeps the `#contact` part. The new homepage uses the same section ids (`#services`, `#work`, `#approach`, `#testimonials`, `#contact`, `#trusted`), so these still land in the right place.
 
@@ -37,23 +37,23 @@ Nothing here has been deployed and no DNS has been changed.
 
 | Old URL | New URL | Notes |
 |---|---|---|
-| `https://convertstudios.au/` | `https://bryantatelier.com.au/` | Homepage |
-| `https://convertstudios.au/work` | `https://bryantatelier.com.au/work/` | Work (reels, brand films, process) |
-| `https://convertstudios.au/contact` | `https://bryantatelier.com.au/contact/` | Contact form |
-| `https://convertstudios.au/privacy` | `https://bryantatelier.com.au/privacy/` | Privacy policy |
-| `https://convertstudios.au/opengraph-image.png` | `https://bryantatelier.com.au/assets/og/og-default.jpg` | Old social share image |
-| `https://convertstudios.au/icon.png` | `https://bryantatelier.com.au/assets/icons/icon-512.png` | App icon |
-| `https://convertstudios.au/apple-icon.png` | `https://bryantatelier.com.au/assets/icons/apple-touch-icon.png` | Apple touch icon |
-| `https://convertstudios.au/favicon.ico` | `https://bryantatelier.com.au/assets/icons/favicon-32.png` | Favicon |
-| `https://convertstudios.au/sitemap.xml` | `https://bryantatelier.com.au/sitemap.xml` | Sitemap |
-| `https://convertstudios.au/robots.txt` | `https://bryantatelier.com.au/robots.txt` | Robots |
-| `https://convertstudios.au/:path*` | `https://bryantatelier.com.au/` | Catch-all: anything else on the old domain |
+| `https://convertstudios.au/` | `https://bryantproductions.com.au/` | Homepage |
+| `https://convertstudios.au/work` | `https://bryantproductions.com.au/work/` | Work (reels, brand films, process) |
+| `https://convertstudios.au/contact` | `https://bryantproductions.com.au/contact/` | Contact form |
+| `https://convertstudios.au/privacy` | `https://bryantproductions.com.au/privacy/` | Privacy policy |
+| `https://convertstudios.au/opengraph-image.png` | `https://bryantproductions.com.au/assets/og/og-default.jpg` | Old social share image |
+| `https://convertstudios.au/icon.png` | `https://bryantproductions.com.au/assets/icons/icon-512.png` | App icon |
+| `https://convertstudios.au/apple-icon.png` | `https://bryantproductions.com.au/assets/icons/apple-touch-icon.png` | Apple touch icon |
+| `https://convertstudios.au/favicon.ico` | `https://bryantproductions.com.au/assets/icons/favicon-32.png` | Favicon |
+| `https://convertstudios.au/sitemap.xml` | `https://bryantproductions.com.au/sitemap.xml` | Sitemap |
+| `https://convertstudios.au/robots.txt` | `https://bryantproductions.com.au/robots.txt` | Robots |
+| `https://convertstudios.au/:path*` | `https://bryantproductions.com.au/` | Catch-all: anything else on the old domain |
 
 ## On the new domain
 
 | Request | Goes to |
 |---|---|
-| `https://www.bryantatelier.com.au/*` | `https://bryantatelier.com.au/*` |
+| `https://www.bryantproductions.com.au/*` | `https://bryantproductions.com.au/*` |
 | `/review/` | `/free-video-plan/` |
 | `/review` | `/free-video-plan/` |
 | `/work/we-forest-earth.html` | `/work/` |

@@ -1,4 +1,4 @@
-# Bryant Atelier website
+# Bryant Productions website
 
 Static site built with [Eleventy](https://www.11ty.dev/). No CMS, no client-side framework.
 

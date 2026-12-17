@@ -42,14 +42,14 @@ Claude checks every page on phone and desktop, all links and buttons, forms, spe
 
 ## Step 5. Go live (you, with Claude guiding, about 1 hour)
 
-- [ ] Buy the domain `bryantatelier.com.au`
-- [ ] Create the `hello@bryantatelier.com.au` inbox
+- [ ] Buy the domain `bryantproductions.com.au`
+- [ ] Create the `hello@bryantproductions.com.au` inbox
 - [ ] Connect the domain in Vercel (Claude walks you through it)
 - [ ] Vimeo: allow embedding on the new domain for every video
 - [ ] Switch the form to the new inbox, send one test, and click the Formsubmit verification email
 - [ ] Point lineagefilms.com.au and convertstudios at the new site (`REDIRECTS.md`)
-- [ ] Google: rename the Lineage Films Business Profile to Bryant Atelier, set up Search Console, and submit the sitemap
-- [ ] Instagram: confirm the @bryantatelier handle and update the bio and link
+- [ ] Google: rename the Lineage Films Business Profile to Bryant Productions, set up Search Console, and submit the sitemap
+- [x] Instagram: renamed to @bryant.prod (Bryant Productions), bio and link updated
 
 ## Step 6. After launch: stop building, start selling
 
