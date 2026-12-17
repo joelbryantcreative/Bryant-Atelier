@@ -12,18 +12,20 @@
   font-display: swap;
 }
 @font-face {
-  font-family: "Fraunces";
-  src: url("/assets/fonts/fraunces-latin-wght-normal.woff2") format("woff2-variations");
-  font-weight: 300 600;
+  font-family: "Instrument Serif";
+  src: url("/assets/fonts/instrument-serif-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
+  size-adjust: 112%;
 }
 @font-face {
-  font-family: "Fraunces";
-  src: url("/assets/fonts/fraunces-latin-wght-italic.woff2") format("woff2-variations");
-  font-weight: 300 600;
+  font-family: "Instrument Serif";
+  src: url("/assets/fonts/instrument-serif-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
   font-style: italic;
   font-display: swap;
+  size-adjust: 112%;
 }
 
 /* 2. Tokens --------------------------------------------------------------- */
@@ -45,7 +47,7 @@
   --rule-on-light: rgba(20, 20, 20, 0.14);
 
   --font-sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
 
   --fs-eyebrow: 0.75rem;
   --fs-small: 0.875rem;
@@ -391,7 +393,7 @@ body.nav-open .mobile-nav { opacity: 1; visibility: visible; transform: none; tr
   padding: clamp(1.5rem, 3vw, 2.25rem); border-radius: var(--radius);
 }
 .on-mist .quote { background: var(--bone); }
-.quote blockquote { font-family: var(--font-serif); font-size: 1.1875rem; line-height: 1.45; letter-spacing: -0.01em; }
+.quote blockquote { font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.55; letter-spacing: 0; }
 .quote figcaption { display: flex; align-items: center; gap: 0.85rem; font-size: var(--fs-small); }
 .quote figcaption img, .quote figcaption picture { width: 3rem; height: 3rem; border-radius: 50%; object-fit: cover; flex: none; overflow: hidden; }
 .quote figcaption picture img { width: 100%; height: 100%; }
@@ -793,7 +795,7 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 .founder-card__stats { font-size: var(--fs-small); color: var(--muted-on-dark); }
 .founder-card__stats strong { color: var(--bone); font-size: 1.25rem; font-weight: 600; }
 .founder-card--quote { background: #fff; color: var(--ink); border: 1px solid var(--rule-on-light); }
-.founder-card--quote blockquote { font-family: var(--font-serif); font-size: 1.0625rem; line-height: 1.45; }
+.founder-card--quote blockquote { font-family: var(--font-sans); font-size: 1rem; line-height: 1.55; }
 .founder-card--quote figcaption { display: flex; align-items: center; gap: 0.85rem; font-size: var(--fs-small); margin-top: auto; padding-top: 0.5rem; }
 .founder-card--quote figcaption picture, .founder-card--quote figcaption img { width: 3rem; height: 3rem; border-radius: 50%; object-fit: cover; overflow: hidden; flex: none; }
 .founder-card--quote .quote__role { display: block; color: var(--muted-on-light); }
@@ -886,7 +888,7 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 .on-light .about__pill { background: var(--mist); }
 .footer-areas { font-size: var(--fs-small); color: var(--muted-on-dark); }
 .on-mist .quote--featured, .on-light .quote--featured { background: var(--ink); color: var(--bone); }
-/* "Your one-stop creative workshop." sits on its own line on every screen */
+/* "Full-service video production." sits on its own line on every screen */
 .hero__lead { display: block; }
 .nowrap { white-space: nowrap; }
 .hero__base { display: block; margin-top: 0.9rem; }
