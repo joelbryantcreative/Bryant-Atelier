@@ -186,11 +186,9 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.15; }
 }
 
 /* Wordmark: BRYANT over spaced ATELIER */
-.wordmark { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; color: inherit; }
-.wordmark__main { font-weight: 600; font-size: 1.375rem; letter-spacing: 0.12em; }
-.wordmark__sub { font-weight: 500; font-size: 0.5rem; letter-spacing: 0.78em; margin-top: 0.45em; margin-right: -0.78em; }
-.wordmark--lg .wordmark__main { font-size: clamp(2.75rem, 9vw, 6.5rem); }
-.wordmark--lg .wordmark__sub { font-size: clamp(0.75rem, 1.6vw, 1.1rem); letter-spacing: 0.9em; margin-right: -0.9em; margin-top: 0.7em; }
+.wordmark { display: block; height: 1.5rem; width: auto; }
+@media (min-width: 48rem) { .wordmark { height: 2rem; } }
+.wordmark--footer { height: 2.25rem; }
 
 /* Header */
 .site-header {
