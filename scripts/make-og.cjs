@@ -19,7 +19,7 @@ h1 em{font-family:FR;font-weight:400;display:block;font-size:1.12em;letter-spaci
 .m{font-size:22px;opacity:.8;margin-top:18px}
 .badge{display:inline-block;background:#f4f1ea;color:#141414;padding:8px 16px;border-radius:99px;font-size:16px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:22px}
 .rule{position:absolute;left:0;bottom:0;height:0}`;
-const logo = "file://" + path.join(root, "src/assets/brand/bryant-productions-white-transparent.png");
+const logo = "file://" + path.join(root, "src/assets/brand/bryant-productions-caps-cream-transparent.png");
 const still = (f) => "file://" + path.join(root, "src/_img/work", f);
 const page = (bg, inner) => `<html><head><style>${css}</style></head><body><div class="bg" style="background-image:url('${bg}')"></div><div class="sc"></div><div class="c"><img class="wm" src="${logo}"><div>${inner}</div></div><div class="rule"></div></body></html>`;
 
