@@ -208,7 +208,7 @@ h3 { font-size: var(--fs-h3); letter-spacing: -0.02em; line-height: 1.15; }
 /* Wordmark: logo image */
 .wordmark { --wm-h: 1.5rem; display: inline-flex; align-items: flex-start; height: var(--wm-h); color: #EEE7DA; }
 .wordmark__img { display: block; height: 100%; width: auto; }
-.wordmark__c { font-family: var(--font-sans); font-weight: 400; font-size: calc(var(--wm-h) * 0.4); line-height: 1; margin-left: 0.15em; margin-top: calc(var(--wm-h) * 0.02); }
+.wordmark__c { font-family: var(--font-sans); font-weight: 500; font-size: calc(var(--wm-h) * 0.26); line-height: 1; margin-left: calc(var(--wm-h) * 0.02); margin-top: calc(var(--wm-h) * 0.12); }
 @media (min-width: 48rem) { .wordmark { --wm-h: 2rem; } }
 .wordmark--footer { --wm-h: 2.25rem; }
 
