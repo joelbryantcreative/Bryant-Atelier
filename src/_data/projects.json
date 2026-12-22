@@ -390,6 +390,24 @@
     "description": "Higher Ground Byron Bay event aftermovie by Bryant Productions."
   },
   {
+    "slug": "heet",
+    "title": "HEET",
+    "client": "HEET",
+    "year": "[ADD YEAR]",
+    "type": "Music Video",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "1257285816/0831f3b1d9",
+    "still": "heet.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR HEET]",
+    "approach": "[ADD APPROACH COPY FOR HEET]",
+    "impact": "[ADD IMPACT COPY FOR HEET]",
+    "placeholderCopy": true,
+    "description": "HEET, a music video by Bryant Productions."
+  },
+  {
     "slug": "hein-cooper-we-are-alive",
     "title": "Hein Cooper, We Are Alive Series",
     "client": "Hein Cooper, We Are Alive",
