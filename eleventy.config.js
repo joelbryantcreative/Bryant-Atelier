@@ -51,6 +51,7 @@ const CATEGORY_LABELS = {
   "brand-films": "Brand Films",
   documentary: "Documentary",
   "content-ads": "Content & Ads",
+  "music-videos": "Music Videos",
   extras: "Extras",
 };
 

@@ -226,6 +226,23 @@
     "placeholderCopy": true
   },
   {
+    "slug": "music-video",
+    "title": "Music Video",
+    "client": "[ADD ARTIST]",
+    "year": "[ADD YEAR]",
+    "type": "Music Video",
+    "categories": [
+      "music-videos"
+    ],
+    "still": "placeholder-music-video.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR THIS MUSIC VIDEO]",
+    "approach": "[ADD APPROACH COPY FOR THIS MUSIC VIDEO]",
+    "impact": "[ADD IMPACT COPY FOR THIS MUSIC VIDEO]",
+    "placeholderCopy": true,
+    "description": "Music video by Bryant Productions. Coming soon."
+  },
+  {
     "slug": "good-old-days",
     "title": "Good Old Days",
     "client": "Lineage Films Original (self-initiated)",
