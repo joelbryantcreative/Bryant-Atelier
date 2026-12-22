@@ -247,6 +247,24 @@
     "placeholderCopy": true
   },
   {
+    "slug": "away-at-byron-bay",
+    "title": "Away at Byron Bay",
+    "client": "Away at Byron Bay",
+    "year": "2026",
+    "type": "Property / Hero Video",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1198025170",
+    "still": "away-at-byron-bay.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR AWAY AT BYRON BAY]",
+    "approach": "[ADD APPROACH COPY FOR AWAY AT BYRON BAY]",
+    "impact": "[ADD IMPACT COPY FOR AWAY AT BYRON BAY]",
+    "placeholderCopy": true,
+    "description": "Away at Byron Bay property hero video by Bryant Productions."
+  },
+  {
     "slug": "caravana-sun-afterlife",
     "title": "Caravãna Sun “Afterlife”",
     "client": "Caravãna Sun",

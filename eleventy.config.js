@@ -50,6 +50,7 @@ function imageUrl(src, width = 1600, format = "jpeg") {
 const CATEGORY_LABELS = {
   "brand-films": "Brand Films",
   documentary: "Documentary",
+  property: "Property",
   "content-ads": "Content & Ads",
   "music-videos": "Music Videos",
   extras: "Extras",
