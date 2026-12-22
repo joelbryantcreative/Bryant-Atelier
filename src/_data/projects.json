@@ -281,6 +281,24 @@
     "description": "Caravãna Sun live at Party in the Paddock, Tasmania 2023, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
+    "slug": "sami-cartwright-flood-gates",
+    "title": "Sami Cartwright “Flood Gates”",
+    "client": "Sami Cartwright",
+    "year": "2023",
+    "type": "Music Video",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "787136665/72f85766f9",
+    "still": "sami-cartwright-flood-gates.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR SAMI CARTWRIGHT “FLOOD GATES”]",
+    "approach": "Directed, shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR SAMI CARTWRIGHT “FLOOD GATES”]",
+    "placeholderCopy": true,
+    "description": "“Flood Gates” by Sami Cartwright, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
+  },
+  {
     "slug": "good-old-days",
     "title": "Good Old Days",
     "client": "Lineage Films Original (self-initiated)",
