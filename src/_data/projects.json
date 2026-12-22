@@ -245,21 +245,22 @@
     "placeholderCopy": true
   },
   {
-    "slug": "music-video",
-    "title": "Music Video",
-    "client": "[ADD ARTIST]",
-    "year": "[ADD YEAR]",
+    "slug": "caravana-sun-afterlife",
+    "title": "Caravãna Sun “Afterlife”",
+    "client": "Caravãna Sun",
+    "year": "2023",
     "type": "Music Video",
     "categories": [
       "music-videos"
     ],
-    "still": "placeholder-music-video.jpg",
+    "vimeo": "787138435/90eed0ff40",
+    "still": "caravana-sun-afterlife.jpg",
     "frames": 0,
-    "about": "[ADD ABOUT COPY FOR THIS MUSIC VIDEO]",
-    "approach": "[ADD APPROACH COPY FOR THIS MUSIC VIDEO]",
-    "impact": "[ADD IMPACT COPY FOR THIS MUSIC VIDEO]",
+    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN “AFTERLIFE”]",
+    "approach": "Directed, shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN “AFTERLIFE”]",
     "placeholderCopy": true,
-    "description": "Music video by Bryant Productions. Coming soon."
+    "description": "“Afterlife” by Caravãna Sun, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
     "slug": "good-old-days",
