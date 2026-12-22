@@ -317,6 +317,24 @@
     "description": "“Angel (Wash It Away)” by Elysae, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
+    "slug": "electric-gardens",
+    "title": "Electric Gardens",
+    "client": "Electric Gardens",
+    "year": "2020",
+    "type": "Music Video / Festival, Sydney",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "787133244/f591dbd8eb",
+    "still": "electric-gardens.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR ELECTRIC GARDENS]",
+    "approach": "Shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR ELECTRIC GARDENS]",
+    "placeholderCopy": true,
+    "description": "Electric Gardens festival, Sydney 2020, shot and edited by Joel Bryant of Bryant Productions."
+  },
+  {
     "slug": "good-old-days",
     "title": "Good Old Days",
     "client": "Lineage Films Original (self-initiated)",
