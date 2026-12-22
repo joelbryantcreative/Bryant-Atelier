@@ -966,9 +966,9 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 .bg-video.is-ready { opacity: 1; }
 
 /* Social Content and Ads: vertical video inside a phone frame */
-.svc-tile__media--phone { background: var(--mist); }
-@media (max-width: 39.99rem) { .svc-tile__media--phone { aspect-ratio: 1 / 1; } }
-.phone { position: absolute; top: 6%; bottom: 6%; left: 50%; transform: translateX(-50%); aspect-ratio: 9 / 19.5; padding: 0.3rem; border-radius: 1.6rem; background: #141413; box-shadow: 0 1.25rem 2.5rem -1rem rgba(20, 20, 20, 0.45); }
+.svc-tile__media--phone { background: transparent; overflow: visible; }
+@media (max-width: 39.99rem) { .svc-tile__media--phone { aspect-ratio: 4 / 5; } }
+.phone { position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); aspect-ratio: 9 / 19.5; padding: 0.3rem; border-radius: 1.6rem; background: #141413; box-shadow: 0 1.25rem 2.5rem -1rem rgba(20, 20, 20, 0.45); }
 .phone::after { content: ""; position: absolute; top: 0.7rem; left: 50%; width: 26%; height: 0.55rem; transform: translateX(-50%); border-radius: 1rem; background: #141413; z-index: 2; }
 .phone__screen { position: relative; display: block; width: 100%; height: 100%; overflow: hidden; border-radius: 1.3rem; background: #000; }
 .phone__screen picture, .phone__screen img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1s var(--ease); }
