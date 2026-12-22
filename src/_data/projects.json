@@ -108,12 +108,13 @@
     "still": "we-forest-earth.jpg",
     "mark": "tile-we-forest-earth.webp",
     "frames": 0,
-    "description": "We Forest Earth by Bryant Productions. Coming soon.",
+    "description": "We Forest Earth, a documentary by Bryant Productions.",
     "year": "[ADD YEAR]",
     "about": "[ADD ABOUT COPY FOR WE FOREST EARTH]",
     "approach": "[ADD APPROACH COPY FOR WE FOREST EARTH]",
     "impact": "[ADD IMPACT COPY FOR WE FOREST EARTH]",
-    "placeholderCopy": true
+    "placeholderCopy": true,
+    "youtube": "BwVH8WjnpE4"
   },
   {
     "slug": "pagoda-documentary",
