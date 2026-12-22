@@ -82,19 +82,20 @@
   {
     "slug": "rising-up",
     "title": "Rising Up",
-    "client": "[ADD CLIENT]",
-    "year": "[ADD YEAR]",
+    "client": "Take 3 for the Sea",
+    "year": "2026",
     "type": "Documentary",
     "categories": [
       "documentary"
     ],
-    "still": "placeholder-rising-up.jpg",
+    "still": "rising-up.jpg",
     "frames": 0,
     "about": "[ADD ABOUT COPY FOR RISING UP]",
     "approach": "[ADD APPROACH COPY FOR RISING UP]",
     "impact": "[ADD IMPACT COPY FOR RISING UP]",
     "placeholderCopy": true,
-    "description": "Rising Up by Bryant Productions. Coming soon."
+    "description": "Rising Up, a documentary for Take 3 for the Sea by Bryant Productions.",
+    "vimeo": "1257294567/6080f0f670"
   },
   {
     "slug": "we-forest-earth",
