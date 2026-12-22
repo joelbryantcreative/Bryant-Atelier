@@ -299,6 +299,24 @@
     "description": "“Stella” by Caravãna Sun, a music video shot and edited by Joel Bryant of Bryant Productions."
   },
   {
+    "slug": "caravana-sun-moments",
+    "title": "Caravãna Sun “Moments”",
+    "client": "Caravãna Sun",
+    "year": "[ADD YEAR]",
+    "type": "Music Video",
+    "categories": [
+      "music-videos"
+    ],
+    "youtube": "OO9OTwlCyrw",
+    "still": "caravana-sun-moments.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN “MOMENTS”]",
+    "approach": "[ADD APPROACH COPY FOR CARAVÃNA SUN “MOMENTS”]",
+    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN “MOMENTS”]",
+    "placeholderCopy": true,
+    "description": "“Moments” by Caravãna Sun, official music video by Bryant Productions."
+  },
+  {
     "slug": "sami-cartwright-flood-gates",
     "title": "Sami Cartwright “Flood Gates”",
     "client": "Sami Cartwright",
