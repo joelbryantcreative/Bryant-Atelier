@@ -192,7 +192,17 @@
     var btn = film.querySelector(".film__btn");
     if (!btn) return;
     btn.addEventListener("click", function () {
-      var frame = vimeoIframe(film.getAttribute("data-film"), { autoplay: 1 }, film.getAttribute("data-title") || "Film");
+      var id = film.getAttribute("data-film"), title = film.getAttribute("data-title") || "Film", frame;
+      if (id.indexOf("yt:") === 0) {
+        // YouTube: privacy-enhanced player.
+        frame = document.createElement("iframe");
+        frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id.slice(3)) + "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
+        frame.allow = "autoplay; fullscreen; picture-in-picture; encrypted-media";
+        frame.setAttribute("allowfullscreen", "");
+        frame.title = title;
+      } else {
+        frame = vimeoIframe(id, { autoplay: 1 }, title);
+      }
       film.appendChild(frame);
       btn.remove();
       frame.focus();
