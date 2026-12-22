@@ -408,6 +408,24 @@
     "description": "Hein Cooper live session for the We Are Alive Series, filmed by Bryant Productions."
   },
   {
+    "slug": "brook-st-we-are-alive",
+    "title": "Brook St, We Are Alive Series",
+    "client": "Brook St, We Are Alive",
+    "year": "[ADD YEAR]",
+    "type": "Music Video / Live Session",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "1257285985/67e74eee0d",
+    "still": "we-are-alive-brook-st.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
+    "approach": "[ADD APPROACH COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
+    "impact": "[ADD IMPACT COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
+    "placeholderCopy": true,
+    "description": "Brook St live session for the We Are Alive Series, filmed by Bryant Productions."
+  },
+  {
     "slug": "good-old-days",
     "title": "Good Old Days",
     "client": "Lineage Films Original (self-initiated)",
