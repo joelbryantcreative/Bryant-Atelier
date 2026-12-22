@@ -36,14 +36,7 @@ const page = (bg, inner) => `<html><head><style>${css}</style></head><body><div 
     await shoot(page(still(pr.still), `${pr.badge ? `<span class="badge">${pr.badge}</span>` : ""}<h1><em>${pr.title}</em></h1><p class="m">${pr.type}</p>`), path.join(outOg, pr.slug + ".jpg"));
   }
   await shoot(page(still("industry-lifestyle.jpg"), `<span class="badge">Free, within 2 business days</span><h1>Your free <em>video plan</em></h1><p class="m">Your story, 3 ideas to shoot this month, and what to fix.</p>`), path.join(outOg, "free-video-plan.jpg"));
-  // Icons
-  const icon = (s) => `<html><head><style>${css} body{width:${s}px;height:${s}px;display:grid;place-items:center;background:#141414}
-    .i{font-weight:600;font-size:${s * 0.62}px;letter-spacing:0;line-height:1;margin-top:-${s * 0.04}px} .u{position:absolute;left:30%;right:30%;bottom:${s * 0.17}px;height:${Math.max(2, s * 0.035)}px;background:#f4f1ea}</style></head><body><span class="i">B</span><span class="u"></span></body></html>`;
-  for (const [s, name] of [[32, "favicon-32.png"], [180, "apple-touch-icon.png"], [512, "icon-512.png"]]) {
-    await p.setViewportSize({ width: s, height: s });
-    await load(icon(s)); await p.evaluate(() => document.fonts.ready);
-    await p.screenshot({ path: path.join(outIc, name) });
-  }
+  // Icons now come from the Instagram profile picture: see scripts/make-icons.py
   await b.close();
   fs.unlinkSync(tmp);
   console.log("og + icons done:", projects.length + 1, "cards");
