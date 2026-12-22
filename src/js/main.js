@@ -99,7 +99,8 @@
         bgObserver.unobserve(box);
         var f = vimeoIframe(box.getAttribute("data-bg-video"),
           { background: 1, autoplay: 1, loop: 1, muted: 1, autopause: 0, controls: 0 }, "");
-        f.className = "bg-video bg-video--" + (box.getAttribute("data-ratio") === "9:16" ? "tall" : "wide");
+        var ratio = box.getAttribute("data-ratio");
+        f.className = "bg-video bg-video--" + (ratio === "fill" ? "fill" : ratio === "9:16" ? "tall" : "wide");
         f.setAttribute("tabindex", "-1");
         f.setAttribute("aria-hidden", "true");
         vimeoListen(f, { play: function () { f.classList.add("is-ready"); } });
