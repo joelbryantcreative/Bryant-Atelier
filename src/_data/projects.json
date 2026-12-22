@@ -263,6 +263,24 @@
     "description": "“Afterlife” by Caravãna Sun, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
+    "slug": "caravana-sun-party-in-the-paddock",
+    "title": "Caravãna Sun at Party in the Paddock",
+    "client": "Caravãna Sun",
+    "year": "2023",
+    "type": "Music Video / Live, Tasmania",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "800052491/b46786d777",
+    "still": "caravana-sun-party-in-the-paddock.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
+    "approach": "Shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
+    "placeholderCopy": true,
+    "description": "Caravãna Sun live at Party in the Paddock, Tasmania 2023, shot and edited by Joel Bryant of Bryant Productions."
+  },
+  {
     "slug": "good-old-days",
     "title": "Good Old Days",
     "client": "Lineage Films Original (self-initiated)",
