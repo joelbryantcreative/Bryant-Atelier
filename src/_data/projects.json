@@ -281,6 +281,24 @@
     "description": "Caravãna Sun live at Party in the Paddock, Tasmania 2023, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
+    "slug": "caravana-sun-stella",
+    "title": "Caravãna Sun “Stella”",
+    "client": "Caravãna Sun",
+    "year": "2023",
+    "type": "Music Video",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "787135241/edaca16bb7",
+    "still": "caravana-sun-stella.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN “STELLA”]",
+    "approach": "Shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN “STELLA”]",
+    "placeholderCopy": true,
+    "description": "“Stella” by Caravãna Sun, a music video shot and edited by Joel Bryant of Bryant Productions."
+  },
+  {
     "slug": "sami-cartwright-flood-gates",
     "title": "Sami Cartwright “Flood Gates”",
     "client": "Sami Cartwright",
