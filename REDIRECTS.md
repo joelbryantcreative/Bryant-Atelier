@@ -24,8 +24,8 @@ Nothing here has been deployed and no DNS has been changed.
 | `https://lineagefilms.com.au/work/bytropic-nutrition.html` | `https://bryantproductions.com.au/work/bytropic-nutrition/` | Brand film |
 | `https://lineagefilms.com.au/work/rogue-watches.html` | `https://bryantproductions.com.au/work/rogue-watches/` | Brand film |
 | `https://lineagefilms.com.au/work/good-old-days.html` | `https://bryantproductions.com.au/work/good-old-days/` | Lineage Films Original |
-| `https://lineagefilms.com.au/work/we-forest-earth.html` | `https://bryantproductions.com.au/work/` | Coming-soon page, hidden for now |
-| `https://lineagefilms.com.au/work/grun-resort.html` | `https://bryantproductions.com.au/work/` | Coming-soon page, hidden for now |
+| `https://lineagefilms.com.au/work/we-forest-earth.html` | `https://bryantproductions.com.au/work/we-forest-earth/` | Coming-soon page |
+| `https://lineagefilms.com.au/work/grun-resort.html` | `https://bryantproductions.com.au/work/grun-resort/` | Coming-soon page |
 | `https://lineagefilms.com.au/public/images/og-image.jpg` | `https://bryantproductions.com.au/assets/og/og-default.jpg` | Old social share image |
 | `https://lineagefilms.com.au/sitemap.xml` | `https://bryantproductions.com.au/sitemap.xml` | Sitemap |
 | `https://lineagefilms.com.au/robots.txt` | `https://bryantproductions.com.au/robots.txt` | Robots |
@@ -56,8 +56,8 @@ Nothing here has been deployed and no DNS has been changed.
 | `https://www.bryantproductions.com.au/*` | `https://bryantproductions.com.au/*` |
 | `/review/` | `/free-video-plan/` |
 | `/review` | `/free-video-plan/` |
-| `/work/we-forest-earth.html` | `/work/` |
-| `/work/grun-resort.html` | `/work/` |
+| `/work/we-forest-earth.html` | `/work/we-forest-earth/` |
+| `/work/grun-resort.html` | `/work/grun-resort/` |
 | `/work/:slug.html` | `/work/:slug/` |
 | `/index.html` | `/` |
 | `/public/images/og-image.jpg` | `/assets/og/og-default.jpg` |

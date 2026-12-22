@@ -5,7 +5,9 @@
     "client": "Dean Gregory, Flowing Wood Designs",
     "year": "2024 to 2025",
     "type": "Documentary / Human Story",
-    "categories": ["documentary"],
+    "categories": [
+      "documentary"
+    ],
     "original": true,
     "badge": "Byron Bay Film Festival winner",
     "vimeo": "1181767247",
@@ -25,7 +27,10 @@
     "client": "Convivio, hosted by Kalio",
     "year": "2026",
     "type": "Brand Launch Documentary",
-    "categories": ["documentary", "brand-films"],
+    "categories": [
+      "documentary",
+      "brand-films"
+    ],
     "vimeo": "1190337593",
     "preview": "1194561249",
     "still": "convivio-kalio.jpg",
@@ -37,29 +42,14 @@
     "description": "Brand launch documentary for Convivio, hosted by Kalio. Cinematic brand film produced by Bryant Productions, a Byron Bay video production studio."
   },
   {
-    "slug": "bytropic-nutrition",
-    "title": "Bytropic Nutrition",
-    "client": "Bytropic Nutrition",
-    "year": "2025",
-    "type": "Brand Film / Commercial",
-    "categories": ["brand-films", "content-ads"],
-    "vimeo": "1078502850",
-    "preview": "1194555277",
-    "still": "bytropic-nutrition.jpg",
-    "mark": "tile-bytropic.webp",
-    "frames": 9,
-    "about": "A commercial brand film for Bytropic Nutrition, made to anchor a campaign across social media, a hero film and website visuals. Built around the Byron Bay lifestyle, it places the product inside the everyday rhythm of the coast: the kitchen, the car, the surf and the water.",
-    "approach": "Pre-production followed by two shoots across two days. The first was an indoor day for the kitchen scenes and product close-ups; the second was a beach day for the car, surfing and underwater scenes. Throughout, we worked closely with the talent to capture the ideal Byron Bay lifestyle the product lives in.",
-    "impact": "Two days of filming gave Bytropic a versatile library of assets from a single production: a hero film, cut-downs for the social media campaign and stills and visuals for the website. One cohesive look, ready to carry the brand across every channel.",
-    "description": "Brand film for Bytropic Nutrition by Bryant Productions, a Byron Bay cinematic film studio. Brand films for health, wellness and lifestyle brands across Australia."
-  },
-  {
     "slug": "koud-the-breath-haus",
     "title": "Koud × The Breath Haus",
     "client": "Koud, with The Breath Haus",
     "year": "2025",
     "type": "Event Documentary",
-    "categories": ["documentary"],
+    "categories": [
+      "documentary"
+    ],
     "vimeo": "1181448104",
     "preview": "1194597225",
     "still": "koud-the-breath-haus.jpg",
@@ -71,12 +61,104 @@
     "description": "Event documentary capturing the Koud x The Breath Haus retreat. Cinematic film by Bryant Productions, a Byron Bay video production studio working with wellness and retreat operators."
   },
   {
+    "slug": "rising-up",
+    "title": "Rising Up",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Documentary",
+    "categories": [
+      "documentary"
+    ],
+    "still": "placeholder-rising-up.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR RISING UP]",
+    "approach": "[ADD APPROACH COPY FOR RISING UP]",
+    "impact": "[ADD IMPACT COPY FOR RISING UP]",
+    "placeholderCopy": true,
+    "description": "Rising Up by Bryant Productions. Coming soon."
+  },
+  {
+    "slug": "we-forest-earth",
+    "title": "We Forest Earth",
+    "client": "We Forest Earth",
+    "type": "Documentary",
+    "categories": [
+      "documentary"
+    ],
+    "still": "we-forest-earth.jpg",
+    "mark": "tile-we-forest-earth.webp",
+    "frames": 0,
+    "description": "We Forest Earth by Bryant Productions. Coming soon.",
+    "year": "[ADD YEAR]",
+    "about": "[ADD ABOUT COPY FOR WE FOREST EARTH]",
+    "approach": "[ADD APPROACH COPY FOR WE FOREST EARTH]",
+    "impact": "[ADD IMPACT COPY FOR WE FOREST EARTH]",
+    "placeholderCopy": true
+  },
+  {
+    "slug": "pagoda-documentary",
+    "title": "Pagoda Documentary",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Documentary",
+    "categories": [
+      "documentary"
+    ],
+    "still": "placeholder-pagoda-documentary.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR PAGODA DOCUMENTARY]",
+    "approach": "[ADD APPROACH COPY FOR PAGODA DOCUMENTARY]",
+    "impact": "[ADD IMPACT COPY FOR PAGODA DOCUMENTARY]",
+    "placeholderCopy": true,
+    "description": "Pagoda Documentary by Bryant Productions. Coming soon."
+  },
+  {
+    "slug": "ruh-temple",
+    "title": "RUH Temple",
+    "client": "RUH Temple",
+    "year": "2026",
+    "type": "Brand Campaign / Terre Natale",
+    "categories": [
+      "brand-films"
+    ],
+    "vimeo": "1255449035/e1e55c3743",
+    "still": "ruh-temple.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR RUH TEMPLE]",
+    "approach": "[ADD APPROACH COPY FOR RUH TEMPLE]",
+    "impact": "[ADD IMPACT COPY FOR RUH TEMPLE]",
+    "placeholderCopy": true,
+    "description": "RUH Temple brand campaign by Bryant Productions."
+  },
+  {
+    "slug": "bytropic-nutrition",
+    "title": "Bytropic Nutrition",
+    "client": "Bytropic Nutrition",
+    "year": "2025",
+    "type": "Brand Film / Commercial",
+    "categories": [
+      "brand-films",
+      "content-ads"
+    ],
+    "vimeo": "1078502850",
+    "preview": "1194555277",
+    "still": "bytropic-nutrition.jpg",
+    "mark": "tile-bytropic.webp",
+    "frames": 9,
+    "about": "A commercial brand film for Bytropic Nutrition, made to anchor a campaign across social media, a hero film and website visuals. Built around the Byron Bay lifestyle, it places the product inside the everyday rhythm of the coast: the kitchen, the car, the surf and the water.",
+    "approach": "Pre-production followed by two shoots across two days. The first was an indoor day for the kitchen scenes and product close-ups; the second was a beach day for the car, surfing and underwater scenes. Throughout, we worked closely with the talent to capture the ideal Byron Bay lifestyle the product lives in.",
+    "impact": "Two days of filming gave Bytropic a versatile library of assets from a single production: a hero film, cut-downs for the social media campaign and stills and visuals for the website. One cohesive look, ready to carry the brand across every channel.",
+    "description": "Brand film for Bytropic Nutrition by Bryant Productions, a Byron Bay cinematic film studio. Brand films for health, wellness and lifestyle brands across Australia."
+  },
+  {
     "slug": "rogue-watches",
     "title": "Rogue Watches",
     "client": "Rogue Watches",
     "year": "2024",
     "type": "Brand Film / Product Hero",
-    "categories": ["brand-films"],
+    "categories": [
+      "brand-films"
+    ],
     "vimeo": "1052845867",
     "preview": "1194572898",
     "still": "rogue-watches.jpg",
@@ -93,7 +175,9 @@
     "client": "Craved This",
     "year": "2025 to 2026",
     "type": "Brand Film",
-    "categories": ["brand-films"],
+    "categories": [
+      "brand-films"
+    ],
     "vimeo": "1181461629",
     "preview": "1194591215",
     "still": "craved-this.jpg",
@@ -105,28 +189,14 @@
     "description": "Craved This: a cinematic brand film produced by Bryant Productions, Byron Bay. Brand films for soulful operators across the Northern Rivers and worldwide."
   },
   {
-    "slug": "ruh-temple",
-    "title": "RUH Temple",
-    "client": "RUH Temple",
-    "year": "2026",
-    "type": "Brand Campaign / Terre Natale",
-    "categories": ["brand-films"],
-    "vimeo": "1255449035/e1e55c3743",
-    "still": "ruh-temple.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR RUH TEMPLE]",
-    "approach": "[ADD APPROACH COPY FOR RUH TEMPLE]",
-    "impact": "[ADD IMPACT COPY FOR RUH TEMPLE]",
-    "placeholderCopy": true,
-    "description": "RUH Temple brand campaign by Bryant Productions."
-  },
-  {
     "slug": "fat-fish-bikes",
     "title": "Fat Fish Bikes",
     "client": "Fat Fish Bikes",
     "year": "[CHECK YEAR]",
     "type": "Brand Film",
-    "categories": ["brand-films"],
+    "categories": [
+      "brand-films"
+    ],
     "vimeo": "1181474237",
     "still": "fat-fish-bikes.webp",
     "mark": "tile-fat-fish-bikes.webp",
@@ -138,12 +208,32 @@
     "description": "Fat Fish Bikes brand film by Bryant Productions, a Byron Bay video production studio making brand films and content for outdoor and lifestyle brands."
   },
   {
+    "slug": "grun-resort",
+    "title": "Grün Resort",
+    "client": "Grün Resort",
+    "type": "Brand Film",
+    "categories": [
+      "brand-films"
+    ],
+    "still": "grun-resort.jpg",
+    "mark": "tile-grun-resort.webp",
+    "frames": 0,
+    "description": "Grün Resort by Bryant Productions. Coming soon.",
+    "year": "[ADD YEAR]",
+    "about": "[ADD ABOUT COPY FOR GRÜN RESORT]",
+    "approach": "[ADD APPROACH COPY FOR GRÜN RESORT]",
+    "impact": "[ADD IMPACT COPY FOR GRÜN RESORT]",
+    "placeholderCopy": true
+  },
+  {
     "slug": "good-old-days",
     "title": "Good Old Days",
     "client": "Lineage Films Original (self-initiated)",
     "year": "Earlier work",
     "type": "Spec Film",
-    "categories": [],
+    "categories": [
+      "extras"
+    ],
     "original": true,
     "vimeo": "1037171037",
     "preview": "1194600666",
@@ -156,27 +246,20 @@
     "description": "Good Old Days: a Lineage Films Original, made in Byron Bay. A short, timeless spec film carried by a classic Ford truck."
   },
   {
-    "slug": "we-forest-earth",
-    "title": "We Forest Earth",
-    "client": "We Forest Earth",
-    "type": "Documentary",
-    "categories": ["documentary"],
-    "hidden": true,
-    "still": "we-forest-earth.jpg",
-    "mark": "tile-we-forest-earth.webp",
+    "slug": "nt-series",
+    "title": "NT Series",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Series",
+    "categories": [
+      "extras"
+    ],
+    "still": "placeholder-nt-series.jpg",
     "frames": 0,
-    "description": "Coming soon."
-  },
-  {
-    "slug": "grun-resort",
-    "title": "Grün Resort",
-    "client": "Grün Resort",
-    "type": "Brand Film",
-    "categories": ["brand-films"],
-    "hidden": true,
-    "still": "grun-resort.jpg",
-    "mark": "tile-grun-resort.webp",
-    "frames": 0,
-    "description": "Coming soon."
+    "about": "[ADD ABOUT COPY FOR NT SERIES]",
+    "approach": "[ADD APPROACH COPY FOR NT SERIES]",
+    "impact": "[ADD IMPACT COPY FOR NT SERIES]",
+    "placeholderCopy": true,
+    "description": "NT Series by Bryant Productions. Coming soon."
   }
 ]

@@ -51,6 +51,7 @@ const CATEGORY_LABELS = {
   "brand-films": "Brand Films",
   documentary: "Documentary",
   "content-ads": "Content & Ads",
+  extras: "Extras",
 };
 
 export default function (eleventyConfig) {

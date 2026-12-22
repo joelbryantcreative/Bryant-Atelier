@@ -6,6 +6,6 @@
   {%- if p.badge %}<span class="badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1l2 4.3 4.7.6-3.4 3.2.9 4.6L8 11.5l-4.2 2.2.9-4.6L1.3 5.9 6 5.3z"/></svg>{{ p.badge }}</span>{% endif %}
   <span class="work-card__meta">
     <span class="work-card__title">{{ p.title }}</span>
-    <span class="work-card__type">{% if p.categories.length %}{{ p.categories[0] | categoryLabel }}{% elif p.original %}Original{% endif %}</span>
+    <span class="work-card__type">{% if p.categories.length %}{{ p.categories[0] | categoryLabel }}{% elif p.original %}Original{% endif %}{% if not p.vimeo %} · Coming soon{% endif %}</span>
   </span>
 </a>

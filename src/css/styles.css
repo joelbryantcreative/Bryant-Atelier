@@ -380,6 +380,9 @@ body.nav-open .mobile-nav { opacity: 1; visibility: visible; transform: none; tr
 .film__btn .play-icon svg { width: 1.4rem; height: 1.4rem; }
 .film iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .film__label { position: absolute; left: 50%; top: calc(50% + 3.6rem); transform: translateX(-50%); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.film--soon picture, .film--soon img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.film--soon img { opacity: 0.55; }
+.film__soon { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bone); white-space: nowrap; }
 
 /* Accordion-free numbered columns (services / approach) */
 .cols { display: grid; gap: var(--space-lg); }

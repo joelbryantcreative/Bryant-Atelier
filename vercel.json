@@ -124,7 +124,7 @@
           "value": "lineagefilms.com.au"
         }
       ],
-      "destination": "https://bryantproductions.com.au/work/",
+      "destination": "https://bryantproductions.com.au/work/we-forest-earth/",
       "statusCode": 301
     },
     {
@@ -135,7 +135,7 @@
           "value": "lineagefilms.com.au"
         }
       ],
-      "destination": "https://bryantproductions.com.au/work/",
+      "destination": "https://bryantproductions.com.au/work/grun-resort/",
       "statusCode": 301
     },
     {
@@ -289,7 +289,7 @@
           "value": "www.lineagefilms.com.au"
         }
       ],
-      "destination": "https://bryantproductions.com.au/work/",
+      "destination": "https://bryantproductions.com.au/work/we-forest-earth/",
       "statusCode": 301
     },
     {
@@ -300,7 +300,7 @@
           "value": "www.lineagefilms.com.au"
         }
       ],
-      "destination": "https://bryantproductions.com.au/work/",
+      "destination": "https://bryantproductions.com.au/work/grun-resort/",
       "statusCode": 301
     },
     {
@@ -601,12 +601,12 @@
     },
     {
       "source": "/work/we-forest-earth.html",
-      "destination": "/work/",
+      "destination": "/work/we-forest-earth/",
       "statusCode": 301
     },
     {
       "source": "/work/grun-resort.html",
-      "destination": "/work/",
+      "destination": "/work/grun-resort/",
       "statusCode": 301
     },
     {

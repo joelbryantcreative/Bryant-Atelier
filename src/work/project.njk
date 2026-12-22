@@ -23,7 +23,7 @@ eleventyComputed:
 <div class="on-dark">
   <div class="container">
     <div class="project-bar">
-      <span>Client: <strong>{{ p.client }}</strong></span>
+      <span>Client: <strong>{{ p.client | flags | safe }}</strong></span>
       <span>Project: <strong>{{ p.title }}</strong></span>
       {%- if p.year %}<span>Year: <strong>{{ p.year | flags | safe }}</strong></span>{% endif %}
       {%- if p.original %}<span><strong>Lineage Films Original</strong></span>{% endif %}
@@ -31,12 +31,18 @@ eleventyComputed:
   </div>
 
   <div class="container" style="padding-top: var(--space-md)">
+    {%- if p.vimeo %}
     <div class="film" data-film="{{ p.vimeo }}" data-title="{{ p.title }}">
       <button class="film__btn" type="button" aria-label="Play {{ p.title }}">
         {% picture "work/" + p.still, "", "(min-width: 78rem) 1200px, 100vw", [800, 1200, 1920], { eager: true } %}
         <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
         <span class="film__label" aria-hidden="true">Play film</span>
       </button>
+    {%- else %}
+    <div class="film film--soon">
+      {% picture "work/" + p.still, "", "(min-width: 78rem) 1200px, 100vw", [800, 1200, 1920], { eager: true } %}
+      <span class="film__soon">Film coming soon</span>
+    {%- endif %}
     </div>
   </div>
 
