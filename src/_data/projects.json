@@ -353,6 +353,24 @@
     "description": "Electric Gardens festival, Sydney 2020, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
+    "slug": "higher-ground-byron-bay",
+    "title": "Higher Ground Byron Bay",
+    "client": "Higher Ground Byron Bay",
+    "year": "2025",
+    "type": "Music Video / Event Aftermovie",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "1052848445/0f1e54f707",
+    "still": "higher-ground-byron-bay.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR HIGHER GROUND BYRON BAY]",
+    "approach": "[ADD APPROACH COPY FOR HIGHER GROUND BYRON BAY]",
+    "impact": "[ADD IMPACT COPY FOR HIGHER GROUND BYRON BAY]",
+    "placeholderCopy": true,
+    "description": "Higher Ground Byron Bay event aftermovie by Bryant Productions."
+  },
+  {
     "slug": "good-old-days",
     "title": "Good Old Days",
     "client": "Lineage Films Original (self-initiated)",
