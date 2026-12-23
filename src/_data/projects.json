@@ -447,6 +447,24 @@
     "description": "“Moments” by Caravãna Sun, official music video by Bryant Productions."
   },
   {
+    "slug": "hein-cooper-we-are-alive",
+    "title": "Hein Cooper, We Are Alive Series",
+    "client": "Hein Cooper, We Are Alive",
+    "year": "[ADD YEAR]",
+    "type": "Music Video / Live Session",
+    "categories": [
+      "music-videos"
+    ],
+    "youtube": "GE_B0HcejkM",
+    "still": "hein-cooper-we-are-alive.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
+    "approach": "[ADD APPROACH COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
+    "impact": "[ADD IMPACT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
+    "placeholderCopy": true,
+    "description": "Hein Cooper live session for the We Are Alive Series, filmed by Bryant Productions."
+  },
+  {
     "slug": "caravana-sun-afterlife",
     "title": "Caravãna Sun “Afterlife”",
     "client": "Caravãna Sun",
@@ -517,24 +535,6 @@
     "impact": "[ADD IMPACT COPY FOR SAMI CARTWRIGHT “FLOOD GATES”]",
     "placeholderCopy": true,
     "description": "“Flood Gates” by Sami Cartwright, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
-  },
-  {
-    "slug": "hein-cooper-we-are-alive",
-    "title": "Hein Cooper, We Are Alive Series",
-    "client": "Hein Cooper, We Are Alive",
-    "year": "[ADD YEAR]",
-    "type": "Music Video / Live Session",
-    "categories": [
-      "music-videos"
-    ],
-    "youtube": "GE_B0HcejkM",
-    "still": "hein-cooper-we-are-alive.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
-    "approach": "[ADD APPROACH COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
-    "impact": "[ADD IMPACT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
-    "placeholderCopy": true,
-    "description": "Hein Cooper live session for the We Are Alive Series, filmed by Bryant Productions."
   },
   {
     "slug": "brook-st-we-are-alive",
