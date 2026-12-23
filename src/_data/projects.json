@@ -117,23 +117,6 @@
     "description": "Hanrob Pet Transport, a documentary-style brand film by Bryant Productions."
   },
   {
-    "slug": "pagoda-documentary",
-    "title": "Pagoda Documentary",
-    "client": "[ADD CLIENT]",
-    "year": "[ADD YEAR]",
-    "type": "Documentary",
-    "categories": [
-      "documentary"
-    ],
-    "still": "placeholder-pagoda-documentary.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR PAGODA DOCUMENTARY]",
-    "approach": "[ADD APPROACH COPY FOR PAGODA DOCUMENTARY]",
-    "impact": "[ADD IMPACT COPY FOR PAGODA DOCUMENTARY]",
-    "placeholderCopy": true,
-    "description": "Pagoda Documentary by Bryant Productions. Coming soon."
-  },
-  {
     "slug": "ruh-temple",
     "title": "RUH Temple",
     "client": "RUH Temple",
