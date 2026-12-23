@@ -501,24 +501,6 @@
     "description": "“Afterlife” by Caravãna Sun, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
-    "slug": "elysae-angel",
-    "title": "Elysae “Angel (Wash It Away)”",
-    "client": "Elysae",
-    "year": "2023",
-    "type": "Music Video",
-    "categories": [
-      "music-videos"
-    ],
-    "vimeo": "787137829/7505b87a58",
-    "still": "elysae-angel.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR ELYSAE “ANGEL (WASH IT AWAY)”]",
-    "approach": "Directed, shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
-    "impact": "[ADD IMPACT COPY FOR ELYSAE “ANGEL (WASH IT AWAY)”]",
-    "placeholderCopy": true,
-    "description": "“Angel (Wash It Away)” by Elysae, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
-  },
-  {
     "slug": "sami-cartwright-flood-gates",
     "title": "Sami Cartwright “Flood Gates”",
     "client": "Sami Cartwright",
@@ -535,6 +517,24 @@
     "impact": "[ADD IMPACT COPY FOR SAMI CARTWRIGHT “FLOOD GATES”]",
     "placeholderCopy": true,
     "description": "“Flood Gates” by Sami Cartwright, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
+  },
+  {
+    "slug": "elysae-angel",
+    "title": "Elysae “Angel (Wash It Away)”",
+    "client": "Elysae",
+    "year": "2023",
+    "type": "Music Video",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "787137829/7505b87a58",
+    "still": "elysae-angel.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR ELYSAE “ANGEL (WASH IT AWAY)”]",
+    "approach": "Directed, shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR ELYSAE “ANGEL (WASH IT AWAY)”]",
+    "placeholderCopy": true,
+    "description": "“Angel (Wash It Away)” by Elysae, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
     "slug": "brook-st-we-are-alive",
