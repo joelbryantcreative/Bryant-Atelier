@@ -475,14 +475,15 @@
     "categories": [
       "music-videos"
     ],
-    "youtube": "GE_B0HcejkM",
     "still": "hein-cooper-we-are-alive.jpg",
     "frames": 0,
     "about": "[ADD ABOUT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
     "approach": "[ADD APPROACH COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
     "impact": "[ADD IMPACT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
     "placeholderCopy": true,
-    "description": "Hein Cooper live session for the We Are Alive Series, filmed by Bryant Productions."
+    "description": "Hein Cooper live session for the We Are Alive Series, filmed by Bryant Productions.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=GE_B0HcejkM",
+    "vimeo": "1257290358/2a4b7b2107"
   },
   {
     "slug": "caravana-sun-afterlife",
