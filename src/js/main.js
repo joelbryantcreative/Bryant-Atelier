@@ -45,6 +45,21 @@
     return function () { window.removeEventListener("message", onMessage); };
   }
 
+  // Click-to-play players should have sound. Vimeo starts autoplayed embeds muted when it
+  // isn't sure the browser allows sound, so turn it back on once the player is ready and playing.
+  function vimeoWithSound(iframe) {
+    var done = false;
+    var unmute = function () {
+      vimeoPost(iframe, "setMuted", false);
+      vimeoPost(iframe, "setVolume", 1);
+    };
+    var stop = vimeoListen(iframe, {
+      ready: unmute,
+      play: function () { if (!done) { done = true; unmute(); stop(); } }
+    });
+    return iframe;
+  }
+
   /* ---------------------------------------------------------------------
      Header: solid on scroll, mobile menu
   --------------------------------------------------------------------- */
@@ -153,7 +168,7 @@
     btn.addEventListener("click", function () {
       if (activeReel && activeReel !== reel) stopReel(activeReel);
       activeReel = reel;
-      var frame = vimeoIframe(reel.getAttribute("data-reel"), { autoplay: 1, controls: 0, playsinline: 1 }, btn.getAttribute("aria-label").replace("Play ", ""));
+      var frame = vimeoWithSound(vimeoIframe(reel.getAttribute("data-reel"), { autoplay: 1, muted: 0, controls: 0, playsinline: 1 }, btn.getAttribute("aria-label").replace("Play ", "")));
       var pause = document.createElement("button");
       pause.type = "button";
       pause.className = "reel__pause";
@@ -202,7 +217,7 @@
         frame.setAttribute("allowfullscreen", "");
         frame.title = title;
       } else {
-        frame = vimeoIframe(id, { autoplay: 1 }, title);
+        frame = vimeoWithSound(vimeoIframe(id, { autoplay: 1, muted: 0 }, title));
       }
       film.appendChild(frame);
       btn.remove();
