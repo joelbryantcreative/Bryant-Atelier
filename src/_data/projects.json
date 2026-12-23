@@ -212,6 +212,51 @@
     "description": "Higher Ground Byron Bay event aftermovie by Bryant Productions."
   },
   {
+    "slug": "nt-series",
+    "title": "NT Series",
+    "client": "Jamie Vogler",
+    "year": "[ADD YEAR]",
+    "type": "Adventure Docuseries",
+    "categories": [
+      "documentary"
+    ],
+    "still": "nt-series-1.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR NT SERIES]",
+    "approach": "[ADD APPROACH COPY FOR NT SERIES]",
+    "impact": "[ADD IMPACT COPY FOR NT SERIES]",
+    "placeholderCopy": true,
+    "description": "NT Series: a five-episode YouTube adventure series for Jamie Vogler, filmed by Bryant Productions.",
+    "carouselRatio": "16 / 9",
+    "carousel": [
+      {
+        "youtube": "mp7rCHWihhU",
+        "title": "Episode 1",
+        "still": "nt-series-1.jpg"
+      },
+      {
+        "youtube": "T7gHtqmSTUg",
+        "title": "Episode 2",
+        "still": "nt-series-2.jpg"
+      },
+      {
+        "youtube": "eCEPiM3Q23c",
+        "title": "Episode 3",
+        "still": "nt-series-3.jpg"
+      },
+      {
+        "youtube": "WMA75KqsDNw",
+        "title": "Episode 4",
+        "still": "nt-series-4.jpg"
+      },
+      {
+        "youtube": "jxW0ScqYqdI",
+        "title": "Episode 5",
+        "still": "nt-series-5.jpg"
+      }
+    ]
+  },
+  {
     "slug": "we-forest-earth",
     "title": "We Forest Earth",
     "client": "We Forest Earth",
@@ -628,48 +673,5 @@
     "approach": "[ADD APPROACH COPY FOR GRÜN RESORT]",
     "impact": "[ADD IMPACT COPY FOR GRÜN RESORT]",
     "placeholderCopy": true
-  },
-  {
-    "slug": "nt-series",
-    "title": "NT Series",
-    "client": "Jamie Vogler",
-    "year": "[ADD YEAR]",
-    "type": "YouTube Series",
-    "categories": [],
-    "still": "nt-series-1.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR NT SERIES]",
-    "approach": "[ADD APPROACH COPY FOR NT SERIES]",
-    "impact": "[ADD IMPACT COPY FOR NT SERIES]",
-    "placeholderCopy": true,
-    "description": "NT Series: a five-episode YouTube adventure series for Jamie Vogler, filmed by Bryant Productions.",
-    "carouselRatio": "16 / 9",
-    "carousel": [
-      {
-        "youtube": "mp7rCHWihhU",
-        "title": "Episode 1",
-        "still": "nt-series-1.jpg"
-      },
-      {
-        "youtube": "T7gHtqmSTUg",
-        "title": "Episode 2",
-        "still": "nt-series-2.jpg"
-      },
-      {
-        "youtube": "eCEPiM3Q23c",
-        "title": "Episode 3",
-        "still": "nt-series-3.jpg"
-      },
-      {
-        "youtube": "WMA75KqsDNw",
-        "title": "Episode 4",
-        "still": "nt-series-4.jpg"
-      },
-      {
-        "youtube": "jxW0ScqYqdI",
-        "title": "Episode 5",
-        "still": "nt-series-5.jpg"
-      }
-    ]
   }
 ]
