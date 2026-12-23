@@ -456,14 +456,15 @@
     "categories": [
       "music-videos"
     ],
-    "youtube": "OO9OTwlCyrw",
     "still": "caravana-sun-moments.jpg",
     "frames": 0,
     "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN “MOMENTS”]",
     "approach": "[ADD APPROACH COPY FOR CARAVÃNA SUN “MOMENTS”]",
     "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN “MOMENTS”]",
     "placeholderCopy": true,
-    "description": "“Moments” by Caravãna Sun, official music video by Bryant Productions."
+    "description": "“Moments” by Caravãna Sun, official music video by Bryant Productions.",
+    "vimeo": "1257206341/96c40069cb",
+    "youtubeUrl": "https://www.youtube.com/watch?v=OO9OTwlCyrw"
   },
   {
     "slug": "hein-cooper-we-are-alive",
