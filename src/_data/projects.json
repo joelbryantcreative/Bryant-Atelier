@@ -288,7 +288,8 @@
     "year": "2023",
     "type": "Music Video / Live, Tasmania",
     "categories": [
-      "music-videos"
+      "music-videos",
+      "events"
     ],
     "vimeo": "800052491/b46786d777",
     "still": "caravana-sun-party-in-the-paddock.jpg",
@@ -376,9 +377,9 @@
     "title": "Electric Gardens",
     "client": "Electric Gardens",
     "year": "2020",
-    "type": "Music Video / Festival, Sydney",
+    "type": "Event / Festival, Sydney",
     "categories": [
-      "music-videos"
+      "events"
     ],
     "vimeo": "787133244/f591dbd8eb",
     "still": "electric-gardens.jpg",
@@ -394,9 +395,9 @@
     "title": "Higher Ground Byron Bay",
     "client": "Higher Ground Byron Bay",
     "year": "2025",
-    "type": "Music Video / Event Aftermovie",
+    "type": "Event Aftermovie",
     "categories": [
-      "music-videos"
+      "events"
     ],
     "vimeo": "1052848445/0f1e54f707",
     "still": "higher-ground-byron-bay.jpg",
@@ -412,9 +413,9 @@
     "title": "HEET",
     "client": "HEET",
     "year": "[ADD YEAR]",
-    "type": "Music Video",
+    "type": "Event",
     "categories": [
-      "music-videos"
+      "events"
     ],
     "vimeo": "1257285816/0831f3b1d9",
     "still": "heet.jpg",
@@ -467,9 +468,7 @@
     "client": "Lineage Films Original (self-initiated)",
     "year": "Earlier work",
     "type": "Spec Film",
-    "categories": [
-      "extras"
-    ],
+    "categories": [],
     "original": true,
     "vimeo": "1037171037",
     "preview": "1194600666",
@@ -487,15 +486,14 @@
     "client": "[ADD CLIENT]",
     "year": "[ADD YEAR]",
     "type": "Series",
-    "categories": [
-      "extras"
-    ],
+    "categories": [],
     "still": "placeholder-nt-series.jpg",
     "frames": 0,
     "about": "[ADD ABOUT COPY FOR NT SERIES]",
     "approach": "[ADD APPROACH COPY FOR NT SERIES]",
     "impact": "[ADD IMPACT COPY FOR NT SERIES]",
     "placeholderCopy": true,
-    "description": "NT Series by Bryant Productions. Coming soon."
+    "description": "NT Series by Bryant Productions. Coming soon.",
+    "original": true
   }
 ]

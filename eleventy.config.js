@@ -50,10 +50,10 @@ function imageUrl(src, width = 1600, format = "jpeg") {
 const CATEGORY_LABELS = {
   "brand-films": "Brand Films",
   documentary: "Documentary",
-  property: "Property",
   "content-ads": "Content & Ads",
+  property: "Property",
+  events: "Events",
   "music-videos": "Music Videos",
-  extras: "Extras",
 };
 
 export default function (eleventyConfig) {
