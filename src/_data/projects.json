@@ -247,6 +247,24 @@
     "description": "Away at Byron Bay property hero video by Bryant Productions."
   },
   {
+    "slug": "caravana-sun-moments",
+    "title": "Caravãna Sun “Moments”",
+    "client": "Caravãna Sun",
+    "year": "[ADD YEAR]",
+    "type": "Music Video",
+    "categories": [
+      "music-videos"
+    ],
+    "youtube": "OO9OTwlCyrw",
+    "still": "caravana-sun-moments.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN “MOMENTS”]",
+    "approach": "[ADD APPROACH COPY FOR CARAVÃNA SUN “MOMENTS”]",
+    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN “MOMENTS”]",
+    "placeholderCopy": true,
+    "description": "“Moments” by Caravãna Sun, official music video by Bryant Productions."
+  },
+  {
     "slug": "caravana-sun-afterlife",
     "title": "Caravãna Sun “Afterlife”",
     "client": "Caravãna Sun",
@@ -263,25 +281,6 @@
     "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN “AFTERLIFE”]",
     "placeholderCopy": true,
     "description": "“Afterlife” by Caravãna Sun, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
-  },
-  {
-    "slug": "caravana-sun-party-in-the-paddock",
-    "title": "Caravãna Sun at Party in the Paddock",
-    "client": "Caravãna Sun",
-    "year": "2023",
-    "type": "Music Video / Live, Tasmania",
-    "categories": [
-      "music-videos",
-      "events"
-    ],
-    "vimeo": "800052491/b46786d777",
-    "still": "caravana-sun-party-in-the-paddock.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
-    "approach": "Shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
-    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
-    "placeholderCopy": true,
-    "description": "Caravãna Sun live at Party in the Paddock, Tasmania 2023, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
     "slug": "caravana-sun-stella",
@@ -302,22 +301,22 @@
     "description": "“Stella” by Caravãna Sun, a music video shot and edited by Joel Bryant of Bryant Productions."
   },
   {
-    "slug": "caravana-sun-moments",
-    "title": "Caravãna Sun “Moments”",
-    "client": "Caravãna Sun",
-    "year": "[ADD YEAR]",
+    "slug": "elysae-angel",
+    "title": "Elysae “Angel (Wash It Away)”",
+    "client": "Elysae",
+    "year": "2023",
     "type": "Music Video",
     "categories": [
       "music-videos"
     ],
-    "youtube": "OO9OTwlCyrw",
-    "still": "caravana-sun-moments.jpg",
+    "vimeo": "787137829/7505b87a58",
+    "still": "elysae-angel.jpg",
     "frames": 0,
-    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN “MOMENTS”]",
-    "approach": "[ADD APPROACH COPY FOR CARAVÃNA SUN “MOMENTS”]",
-    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN “MOMENTS”]",
+    "about": "[ADD ABOUT COPY FOR ELYSAE “ANGEL (WASH IT AWAY)”]",
+    "approach": "Directed, shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR ELYSAE “ANGEL (WASH IT AWAY)”]",
     "placeholderCopy": true,
-    "description": "“Moments” by Caravãna Sun, official music video by Bryant Productions."
+    "description": "“Angel (Wash It Away)” by Elysae, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
     "slug": "sami-cartwright-flood-gates",
@@ -338,22 +337,59 @@
     "description": "“Flood Gates” by Sami Cartwright, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
-    "slug": "elysae-angel",
-    "title": "Elysae “Angel (Wash It Away)”",
-    "client": "Elysae",
-    "year": "2023",
-    "type": "Music Video",
+    "slug": "hein-cooper-we-are-alive",
+    "title": "Hein Cooper, We Are Alive Series",
+    "client": "Hein Cooper, We Are Alive",
+    "year": "[ADD YEAR]",
+    "type": "Music Video / Live Session",
     "categories": [
       "music-videos"
     ],
-    "vimeo": "787137829/7505b87a58",
-    "still": "elysae-angel.jpg",
+    "youtube": "GE_B0HcejkM",
+    "still": "hein-cooper-we-are-alive.jpg",
     "frames": 0,
-    "about": "[ADD ABOUT COPY FOR ELYSAE “ANGEL (WASH IT AWAY)”]",
-    "approach": "Directed, shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
-    "impact": "[ADD IMPACT COPY FOR ELYSAE “ANGEL (WASH IT AWAY)”]",
+    "about": "[ADD ABOUT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
+    "approach": "[ADD APPROACH COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
+    "impact": "[ADD IMPACT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
     "placeholderCopy": true,
-    "description": "“Angel (Wash It Away)” by Elysae, a music video directed, shot and edited by Joel Bryant of Bryant Productions."
+    "description": "Hein Cooper live session for the We Are Alive Series, filmed by Bryant Productions."
+  },
+  {
+    "slug": "brook-st-we-are-alive",
+    "title": "Brook St, We Are Alive Series",
+    "client": "Brook St, We Are Alive",
+    "year": "[ADD YEAR]",
+    "type": "Music Video / Live Session",
+    "categories": [
+      "music-videos"
+    ],
+    "vimeo": "1257285985/67e74eee0d",
+    "still": "we-are-alive-brook-st.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
+    "approach": "[ADD APPROACH COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
+    "impact": "[ADD IMPACT COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
+    "placeholderCopy": true,
+    "description": "Brook St live session for the We Are Alive Series, filmed by Bryant Productions."
+  },
+  {
+    "slug": "caravana-sun-party-in-the-paddock",
+    "title": "Caravãna Sun at Party in the Paddock",
+    "client": "Caravãna Sun",
+    "year": "2023",
+    "type": "Music Video / Live, Tasmania",
+    "categories": [
+      "music-videos",
+      "events"
+    ],
+    "vimeo": "800052491/b46786d777",
+    "still": "caravana-sun-party-in-the-paddock.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
+    "approach": "Shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
+    "placeholderCopy": true,
+    "description": "Caravãna Sun live at Party in the Paddock, Tasmania 2023, shot and edited by Joel Bryant of Bryant Productions."
   },
   {
     "slug": "electric-gardens",
@@ -408,42 +444,6 @@
     "impact": "[ADD IMPACT COPY FOR HEET]",
     "placeholderCopy": true,
     "description": "HEET, a music video by Bryant Productions."
-  },
-  {
-    "slug": "hein-cooper-we-are-alive",
-    "title": "Hein Cooper, We Are Alive Series",
-    "client": "Hein Cooper, We Are Alive",
-    "year": "[ADD YEAR]",
-    "type": "Music Video / Live Session",
-    "categories": [
-      "music-videos"
-    ],
-    "youtube": "GE_B0HcejkM",
-    "still": "hein-cooper-we-are-alive.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
-    "approach": "[ADD APPROACH COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
-    "impact": "[ADD IMPACT COPY FOR HEIN COOPER, WE ARE ALIVE SERIES]",
-    "placeholderCopy": true,
-    "description": "Hein Cooper live session for the We Are Alive Series, filmed by Bryant Productions."
-  },
-  {
-    "slug": "brook-st-we-are-alive",
-    "title": "Brook St, We Are Alive Series",
-    "client": "Brook St, We Are Alive",
-    "year": "[ADD YEAR]",
-    "type": "Music Video / Live Session",
-    "categories": [
-      "music-videos"
-    ],
-    "vimeo": "1257285985/67e74eee0d",
-    "still": "we-are-alive-brook-st.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
-    "approach": "[ADD APPROACH COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
-    "impact": "[ADD IMPACT COPY FOR BROOK ST, WE ARE ALIVE SERIES]",
-    "placeholderCopy": true,
-    "description": "Brook St live session for the We Are Alive Series, filmed by Bryant Productions."
   },
   {
     "slug": "good-old-days",
