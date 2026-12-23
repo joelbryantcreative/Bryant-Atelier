@@ -357,24 +357,6 @@
     "description": "Irrubel, a property video by Bryant Productions."
   },
   {
-    "slug": "kirkwood-cronulla",
-    "title": "Kirkwood, Cronulla",
-    "client": "[ADD CLIENT]",
-    "year": "[ADD YEAR]",
-    "type": "Property",
-    "categories": [
-      "property"
-    ],
-    "vimeo": "1257569804",
-    "still": "kirkwood-cronulla.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR KIRKWOOD, CRONULLA]",
-    "approach": "[ADD APPROACH COPY FOR KIRKWOOD, CRONULLA]",
-    "impact": "[ADD IMPACT COPY FOR KIRKWOOD, CRONULLA]",
-    "placeholderCopy": true,
-    "description": "Kirkwood, Cronulla, a property video by Bryant Productions."
-  },
-  {
     "slug": "carabella-road-caringbah",
     "title": "59 Carabella Road, Caringbah",
     "client": "[ADD CLIENT]",
@@ -427,6 +409,24 @@
     "impact": "[ADD IMPACT COPY FOR 2C REDGUM]",
     "placeholderCopy": true,
     "description": "2C Redgum, a property video by Bryant Productions."
+  },
+  {
+    "slug": "kirkwood-cronulla",
+    "title": "Kirkwood, Cronulla",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Property",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1257569804",
+    "still": "kirkwood-cronulla.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR KIRKWOOD, CRONULLA]",
+    "approach": "[ADD APPROACH COPY FOR KIRKWOOD, CRONULLA]",
+    "impact": "[ADD IMPACT COPY FOR KIRKWOOD, CRONULLA]",
+    "placeholderCopy": true,
+    "description": "Kirkwood, Cronulla, a property video by Bryant Productions."
   },
   {
     "slug": "caravana-sun-stella",
