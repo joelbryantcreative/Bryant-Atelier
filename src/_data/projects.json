@@ -154,25 +154,6 @@
     "description": "Brand film for Bytropic Nutrition by Bryant Productions, a Byron Bay cinematic film studio. Brand films for health, wellness and lifestyle brands across Australia."
   },
   {
-    "slug": "rogue-watches",
-    "title": "Rogue Watches",
-    "client": "Rogue Watches",
-    "year": "2024",
-    "type": "Brand Film / Product Hero",
-    "categories": [
-      "brand-films"
-    ],
-    "vimeo": "1052845867",
-    "preview": "1194572898",
-    "still": "rogue-watches.jpg",
-    "mark": "tile-rogue.webp",
-    "frames": 9,
-    "about": "A feature piece for the Rogue Silver Dive Professional watch. The aim was to create something that invoked a sense of wonder while showing that the watch is built to be submerged, carrying it through different locations and water.",
-    "approach": "Shot with a single crew and the help of a first AC. The focus was on experimenting with macro work, shooting tight, up-close sequences with the watch submerged in water. It was an exciting piece to make and a chance to push what macro can do underwater.",
-    "impact": "The result is a product hero piece that lets the Silver Dive Professional speak through detail and atmosphere, proving its submersibility while carrying a real sense of wonder. The macro and underwater work gives Rogue a distinctive, cinematic way to show the watch off.",
-    "description": "Rogue Watches brand film by Bryant Productions, a Byron Bay video production studio. Cinematic brand films for premium product and lifestyle brands."
-  },
-  {
     "slug": "craved-this",
     "title": "Craved This",
     "client": "Craved This",
@@ -190,6 +171,25 @@
     "approach": "It began with storyboarding, shaping a single scene that would carry the brand's feeling of love and affection. Shot with a small, intentional team, just Joel on camera and the Craved This talent, in a quiet field in the Byron Bay hinterland. Keeping the crew lean kept everything focused on the emotion, the talent and the light.",
     "impact": "As one of three videos in the launch, the film helped Craved This introduce itself with a clear, emotive identity from day one. Beyond the campaign edits, the shoot also produced website visuals and assets the brand can keep using, made to stay timeless rather than tied to a single moment.",
     "description": "Craved This: a cinematic brand film produced by Bryant Productions, Byron Bay. Brand films for soulful operators across the Northern Rivers and worldwide."
+  },
+  {
+    "slug": "rogue-watches",
+    "title": "Rogue Watches",
+    "client": "Rogue Watches",
+    "year": "2024",
+    "type": "Brand Film / Product Hero",
+    "categories": [
+      "brand-films"
+    ],
+    "vimeo": "1052845867",
+    "preview": "1194572898",
+    "still": "rogue-watches.jpg",
+    "mark": "tile-rogue.webp",
+    "frames": 9,
+    "about": "A feature piece for the Rogue Silver Dive Professional watch. The aim was to create something that invoked a sense of wonder while showing that the watch is built to be submerged, carrying it through different locations and water.",
+    "approach": "Shot with a single crew and the help of a first AC. The focus was on experimenting with macro work, shooting tight, up-close sequences with the watch submerged in water. It was an exciting piece to make and a chance to push what macro can do underwater.",
+    "impact": "The result is a product hero piece that lets the Silver Dive Professional speak through detail and atmosphere, proving its submersibility while carrying a real sense of wonder. The macro and underwater work gives Rogue a distinctive, cinematic way to show the watch off.",
+    "description": "Rogue Watches brand film by Bryant Productions, a Byron Bay video production studio. Cinematic brand films for premium product and lifestyle brands."
   },
   {
     "slug": "fat-fish-bikes",

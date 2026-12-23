@@ -1,5 +1,5 @@
 {#- expects: p (project) -#}
-<a class="work-card" href="/work/{{ p.slug }}/" {% if p.preview %}data-preview="{{ p.preview }}"{% endif %} data-cats="{{ p.categories | join(' ') }}">
+<a class="work-card" href="/work/{{ p.slug }}/" data-slug="{{ p.slug }}" {% if p.preview %}data-preview="{{ p.preview }}"{% endif %} data-cats="{{ p.categories | join(' ') }}">
   <span class="work-card__still">{% picture "work/" + p.still, "", "(min-width: 64rem) 34vw, (min-width: 40rem) 50vw, 100vw", [480, 800, 1200] %}</span>
   <span class="work-card__scrim" aria-hidden="true"></span>
   {%- if p.mark %}<span class="work-card__mark" aria-hidden="true"><img src="/assets/logos/{{ p.mark }}" alt="" loading="lazy" decoding="async"></span>{% endif %}

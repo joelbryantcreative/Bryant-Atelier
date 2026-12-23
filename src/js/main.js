@@ -217,7 +217,18 @@
   if (filterBar) {
     var items = document.querySelectorAll("[data-cats]");
     var groups = document.querySelectorAll("[data-filter-group]");
+    var orders = {};
+    try { orders = JSON.parse(filterBar.getAttribute("data-orders") || "{}"); } catch (e) {}
+    var original = Array.prototype.slice.call(items);
     var applyFilter = function (key, push) {
+      // Some categories have their own running order; "all" restores the page order.
+      var order = orders[key];
+      var sorted = original.slice();
+      if (order) {
+        var rank = function (el) { var i = order.indexOf(el.getAttribute("data-slug")); return i === -1 ? order.length : i; };
+        sorted.sort(function (a, b) { return rank(a) - rank(b) || original.indexOf(a) - original.indexOf(b); });
+      }
+      sorted.forEach(function (el) { el.parentNode.appendChild(el); });
       filterBar.querySelectorAll("button").forEach(function (b) {
         b.setAttribute("aria-pressed", String(b.getAttribute("data-filter") === key));
       });
