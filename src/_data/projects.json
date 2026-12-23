@@ -247,6 +247,114 @@
     "description": "Away at Byron Bay property hero video by Bryant Productions."
   },
   {
+    "slug": "kirkwood-cronulla",
+    "title": "Kirkwood, Cronulla",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Property",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1257569804",
+    "still": "kirkwood-cronulla.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR KIRKWOOD, CRONULLA]",
+    "approach": "[ADD APPROACH COPY FOR KIRKWOOD, CRONULLA]",
+    "impact": "[ADD IMPACT COPY FOR KIRKWOOD, CRONULLA]",
+    "placeholderCopy": true,
+    "description": "Kirkwood, Cronulla, a property video by Bryant Productions."
+  },
+  {
+    "slug": "irrubel",
+    "title": "Irrubel",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Property",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1257569793",
+    "still": "irrubel.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR IRRUBEL]",
+    "approach": "[ADD APPROACH COPY FOR IRRUBEL]",
+    "impact": "[ADD IMPACT COPY FOR IRRUBEL]",
+    "placeholderCopy": true,
+    "description": "Irrubel, a property video by Bryant Productions."
+  },
+  {
+    "slug": "bywong-place-sylvania",
+    "title": "7 Bywong Place, Sylvania",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Property",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1257569737",
+    "still": "bywong-place-sylvania.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR 7 BYWONG PLACE, SYLVANIA]",
+    "approach": "[ADD APPROACH COPY FOR 7 BYWONG PLACE, SYLVANIA]",
+    "impact": "[ADD IMPACT COPY FOR 7 BYWONG PLACE, SYLVANIA]",
+    "placeholderCopy": true,
+    "description": "7 Bywong Place, Sylvania, a property video by Bryant Productions."
+  },
+  {
+    "slug": "carabella-road-caringbah",
+    "title": "59 Carabella Road, Caringbah",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Property",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1257569691",
+    "still": "carabella-road-caringbah.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR 59 CARABELLA ROAD, CARINGBAH]",
+    "approach": "[ADD APPROACH COPY FOR 59 CARABELLA ROAD, CARINGBAH]",
+    "impact": "[ADD IMPACT COPY FOR 59 CARABELLA ROAD, CARINGBAH]",
+    "placeholderCopy": true,
+    "description": "59 Carabella Road, Caringbah, a property video by Bryant Productions."
+  },
+  {
+    "slug": "pandala",
+    "title": "8 Pandala",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Property",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1257569749",
+    "still": "pandala.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR 8 PANDALA]",
+    "approach": "[ADD APPROACH COPY FOR 8 PANDALA]",
+    "impact": "[ADD IMPACT COPY FOR 8 PANDALA]",
+    "placeholderCopy": true,
+    "description": "8 Pandala, a property video by Bryant Productions."
+  },
+  {
+    "slug": "redgum",
+    "title": "2C Redgum",
+    "client": "[ADD CLIENT]",
+    "year": "[ADD YEAR]",
+    "type": "Property",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1257569720",
+    "still": "redgum.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR 2C REDGUM]",
+    "approach": "[ADD APPROACH COPY FOR 2C REDGUM]",
+    "impact": "[ADD IMPACT COPY FOR 2C REDGUM]",
+    "placeholderCopy": true,
+    "description": "2C Redgum, a property video by Bryant Productions."
+  },
+  {
     "slug": "caravana-sun-moments",
     "title": "Caravãna Sun “Moments”",
     "client": "Caravãna Sun",
