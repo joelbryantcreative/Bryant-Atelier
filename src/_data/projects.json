@@ -61,6 +61,24 @@
     "description": "Brand launch documentary for Convivio, hosted by Kalio. Cinematic brand film produced by Bryant Productions, a Byron Bay video production studio."
   },
   {
+    "slug": "ruh-temple",
+    "title": "RUH Temple",
+    "client": "RUH Temple",
+    "year": "2026",
+    "type": "Brand Campaign / Terre Natale",
+    "categories": [
+      "brand-films"
+    ],
+    "vimeo": "1255449035/e1e55c3743",
+    "still": "ruh-temple.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR RUH TEMPLE]",
+    "approach": "[ADD APPROACH COPY FOR RUH TEMPLE]",
+    "impact": "[ADD IMPACT COPY FOR RUH TEMPLE]",
+    "placeholderCopy": true,
+    "description": "RUH Temple brand campaign by Bryant Productions."
+  },
+  {
     "slug": "koud-the-breath-haus",
     "title": "Koud × The Breath Haus",
     "client": "Koud, with The Breath Haus",
@@ -78,6 +96,120 @@
     "approach": "Filmed solo as a single-person crew across all three days, documenting the whole event from start to finish. The aim was to never miss a single unique moment, capturing everything from B-roll of the retreat to micro-interviews with every person involved, so the final film could hold the full arc of those three days.",
     "impact": "Made for Koud's brand launch, the film puts community at the centre of the brand rather than product. It carries forward the feeling of those three days, the strangers who became friends and the connection the retreat created, giving Koud and The Breath Haus a lasting piece that shows what they stand for.",
     "description": "Event documentary capturing the Koud x The Breath Haus retreat. Cinematic film by Bryant Productions, a Byron Bay video production studio working with wellness and retreat operators."
+  },
+  {
+    "slug": "bytropic-nutrition",
+    "title": "Bytropic Nutrition",
+    "client": "Bytropic Nutrition",
+    "year": "2025",
+    "type": "Brand Film / Commercial",
+    "categories": [
+      "brand-films"
+    ],
+    "vimeo": "1078502850",
+    "preview": "1194555277",
+    "still": "bytropic-nutrition.jpg",
+    "mark": "tile-bytropic.webp",
+    "frames": 9,
+    "about": "A commercial brand film for Bytropic Nutrition, made to anchor a campaign across social media, a hero film and website visuals. Built around the Byron Bay lifestyle, it places the product inside the everyday rhythm of the coast: the kitchen, the car, the surf and the water.",
+    "approach": "Pre-production followed by two shoots across two days. The first was an indoor day for the kitchen scenes and product close-ups; the second was a beach day for the car, surfing and underwater scenes. Throughout, we worked closely with the talent to capture the ideal Byron Bay lifestyle the product lives in.",
+    "impact": "Two days of filming gave Bytropic a versatile library of assets from a single production: a hero film, cut-downs for the social media campaign and stills and visuals for the website. One cohesive look, ready to carry the brand across every channel.",
+    "description": "Brand film for Bytropic Nutrition by Bryant Productions, a Byron Bay cinematic film studio. Brand films for health, wellness and lifestyle brands across Australia."
+  },
+  {
+    "slug": "caravana-sun-party-in-the-paddock",
+    "title": "Caravãna Sun at Party in the Paddock",
+    "client": "Caravãna Sun",
+    "year": "2023",
+    "type": "Event / Live, Tasmania",
+    "categories": [
+      "events"
+    ],
+    "vimeo": "800052491/b46786d777",
+    "still": "caravana-sun-party-in-the-paddock.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
+    "approach": "Shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
+    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
+    "placeholderCopy": true,
+    "description": "Caravãna Sun live at Party in the Paddock, Tasmania 2023, shot and edited by Joel Bryant of Bryant Productions."
+  },
+  {
+    "slug": "craved-this",
+    "title": "Craved This",
+    "client": "Craved This",
+    "year": "2025 to 2026",
+    "type": "Brand Film",
+    "categories": [
+      "brand-films"
+    ],
+    "preview": "1194591215",
+    "still": "craved-this.jpg",
+    "mark": "tile-craved-this.webp",
+    "frames": 9,
+    "about": "A cinematic brand film for Craved This, a brand bringing chocolate and connection back to ritual through their intimate couples aphrodisiac. One of three parts of a brand launch campaign, it is built around a single scene of love and affection set in a quiet farm field in the Byron Bay hinterland, distilling the essence of the brand into a feeling rather than a pitch: warm, intimate and timeless.",
+    "approach": "It began with storyboarding, shaping a single scene that would carry the brand's feeling of love and affection. Shot with a small, intentional team, just Joel on camera and the Craved This talent, in a quiet field in the Byron Bay hinterland. Keeping the crew lean kept everything focused on the emotion, the talent and the light.",
+    "impact": "As one of three videos in the launch, the film helped Craved This introduce itself with a clear, emotive identity from day one. Beyond the campaign edits, the shoot also produced website visuals and assets the brand can keep using, made to stay timeless rather than tied to a single moment.",
+    "description": "Craved This: a cinematic brand film produced by Bryant Productions, Byron Bay. Brand films for soulful operators across the Northern Rivers and worldwide.",
+    "carouselRatio": "4 / 3",
+    "carousel": [
+      {
+        "vimeo": "1188603075",
+        "title": "Brand Film",
+        "still": "craved-this-main.jpg"
+      },
+      {
+        "vimeo": "1181458046/7da955e183",
+        "title": "Candle Lit",
+        "still": "craved-this-candle.jpg"
+      },
+      {
+        "vimeo": "1181461629/bc718696d0",
+        "title": "Field",
+        "still": "craved-this-field.jpg"
+      },
+      {
+        "vimeo": "1257314252",
+        "title": "Product",
+        "still": "craved-this-product.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "away-at-byron-bay",
+    "title": "Away at Byron Bay",
+    "client": "Away at Byron Bay",
+    "year": "2026",
+    "type": "Property / Hero Video",
+    "categories": [
+      "property"
+    ],
+    "vimeo": "1198025170",
+    "still": "away-at-byron-bay.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR AWAY AT BYRON BAY]",
+    "approach": "[ADD APPROACH COPY FOR AWAY AT BYRON BAY]",
+    "impact": "[ADD IMPACT COPY FOR AWAY AT BYRON BAY]",
+    "placeholderCopy": true,
+    "description": "Away at Byron Bay property hero video by Bryant Productions."
+  },
+  {
+    "slug": "higher-ground-byron-bay",
+    "title": "Higher Ground Byron Bay",
+    "client": "Higher Ground Byron Bay",
+    "year": "2025",
+    "type": "Event Aftermovie",
+    "categories": [
+      "events"
+    ],
+    "vimeo": "1052848445/0f1e54f707",
+    "still": "higher-ground-byron-bay.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR HIGHER GROUND BYRON BAY]",
+    "approach": "[ADD APPROACH COPY FOR HIGHER GROUND BYRON BAY]",
+    "impact": "[ADD IMPACT COPY FOR HIGHER GROUND BYRON BAY]",
+    "placeholderCopy": true,
+    "description": "Higher Ground Byron Bay event aftermovie by Bryant Productions."
   },
   {
     "slug": "we-forest-earth",
@@ -134,84 +266,6 @@
     "impact": "[ADD IMPACT COPY FOR HANROB PET TRANSPORT]",
     "placeholderCopy": true,
     "description": "Hanrob Pet Transport, a documentary-style brand film by Bryant Productions."
-  },
-  {
-    "slug": "ruh-temple",
-    "title": "RUH Temple",
-    "client": "RUH Temple",
-    "year": "2026",
-    "type": "Brand Campaign / Terre Natale",
-    "categories": [
-      "brand-films"
-    ],
-    "vimeo": "1255449035/e1e55c3743",
-    "still": "ruh-temple.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR RUH TEMPLE]",
-    "approach": "[ADD APPROACH COPY FOR RUH TEMPLE]",
-    "impact": "[ADD IMPACT COPY FOR RUH TEMPLE]",
-    "placeholderCopy": true,
-    "description": "RUH Temple brand campaign by Bryant Productions."
-  },
-  {
-    "slug": "bytropic-nutrition",
-    "title": "Bytropic Nutrition",
-    "client": "Bytropic Nutrition",
-    "year": "2025",
-    "type": "Brand Film / Commercial",
-    "categories": [
-      "brand-films"
-    ],
-    "vimeo": "1078502850",
-    "preview": "1194555277",
-    "still": "bytropic-nutrition.jpg",
-    "mark": "tile-bytropic.webp",
-    "frames": 9,
-    "about": "A commercial brand film for Bytropic Nutrition, made to anchor a campaign across social media, a hero film and website visuals. Built around the Byron Bay lifestyle, it places the product inside the everyday rhythm of the coast: the kitchen, the car, the surf and the water.",
-    "approach": "Pre-production followed by two shoots across two days. The first was an indoor day for the kitchen scenes and product close-ups; the second was a beach day for the car, surfing and underwater scenes. Throughout, we worked closely with the talent to capture the ideal Byron Bay lifestyle the product lives in.",
-    "impact": "Two days of filming gave Bytropic a versatile library of assets from a single production: a hero film, cut-downs for the social media campaign and stills and visuals for the website. One cohesive look, ready to carry the brand across every channel.",
-    "description": "Brand film for Bytropic Nutrition by Bryant Productions, a Byron Bay cinematic film studio. Brand films for health, wellness and lifestyle brands across Australia."
-  },
-  {
-    "slug": "craved-this",
-    "title": "Craved This",
-    "client": "Craved This",
-    "year": "2025 to 2026",
-    "type": "Brand Film",
-    "categories": [
-      "brand-films"
-    ],
-    "preview": "1194591215",
-    "still": "craved-this.jpg",
-    "mark": "tile-craved-this.webp",
-    "frames": 9,
-    "about": "A cinematic brand film for Craved This, a brand bringing chocolate and connection back to ritual through their intimate couples aphrodisiac. One of three parts of a brand launch campaign, it is built around a single scene of love and affection set in a quiet farm field in the Byron Bay hinterland, distilling the essence of the brand into a feeling rather than a pitch: warm, intimate and timeless.",
-    "approach": "It began with storyboarding, shaping a single scene that would carry the brand's feeling of love and affection. Shot with a small, intentional team, just Joel on camera and the Craved This talent, in a quiet field in the Byron Bay hinterland. Keeping the crew lean kept everything focused on the emotion, the talent and the light.",
-    "impact": "As one of three videos in the launch, the film helped Craved This introduce itself with a clear, emotive identity from day one. Beyond the campaign edits, the shoot also produced website visuals and assets the brand can keep using, made to stay timeless rather than tied to a single moment.",
-    "description": "Craved This: a cinematic brand film produced by Bryant Productions, Byron Bay. Brand films for soulful operators across the Northern Rivers and worldwide.",
-    "carouselRatio": "4 / 3",
-    "carousel": [
-      {
-        "vimeo": "1188603075",
-        "title": "Brand Film",
-        "still": "craved-this-main.jpg"
-      },
-      {
-        "vimeo": "1181458046/7da955e183",
-        "title": "Candle Lit",
-        "still": "craved-this-candle.jpg"
-      },
-      {
-        "vimeo": "1181461629/bc718696d0",
-        "title": "Field",
-        "still": "craved-this-field.jpg"
-      },
-      {
-        "vimeo": "1257314252",
-        "title": "Product",
-        "still": "craved-this-product.jpg"
-      }
-    ]
   },
   {
     "slug": "rogue-watches",
@@ -284,42 +338,6 @@
     "impact": "[ADD IMPACT COPY FOR ULTIMATE EARS]",
     "placeholderCopy": true,
     "description": "Ultimate Ears social carousel campaign by Bryant Productions."
-  },
-  {
-    "slug": "grun-resort",
-    "title": "Grün Resort",
-    "client": "Grün Resort",
-    "type": "Brand Film",
-    "categories": [
-      "brand-films"
-    ],
-    "still": "grun-resort.jpg",
-    "mark": "tile-grun-resort.webp",
-    "frames": 0,
-    "description": "Grün Resort by Bryant Productions. Coming soon.",
-    "year": "[ADD YEAR]",
-    "about": "[ADD ABOUT COPY FOR GRÜN RESORT]",
-    "approach": "[ADD APPROACH COPY FOR GRÜN RESORT]",
-    "impact": "[ADD IMPACT COPY FOR GRÜN RESORT]",
-    "placeholderCopy": true
-  },
-  {
-    "slug": "away-at-byron-bay",
-    "title": "Away at Byron Bay",
-    "client": "Away at Byron Bay",
-    "year": "2026",
-    "type": "Property / Hero Video",
-    "categories": [
-      "property"
-    ],
-    "vimeo": "1198025170",
-    "still": "away-at-byron-bay.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR AWAY AT BYRON BAY]",
-    "approach": "[ADD APPROACH COPY FOR AWAY AT BYRON BAY]",
-    "impact": "[ADD IMPACT COPY FOR AWAY AT BYRON BAY]",
-    "placeholderCopy": true,
-    "description": "Away at Byron Bay property hero video by Bryant Productions."
   },
   {
     "slug": "bywong-place-sylvania",
@@ -558,42 +576,6 @@
     "description": "Brook St live session for the We Are Alive Series, filmed by Bryant Productions."
   },
   {
-    "slug": "caravana-sun-party-in-the-paddock",
-    "title": "Caravãna Sun at Party in the Paddock",
-    "client": "Caravãna Sun",
-    "year": "2023",
-    "type": "Event / Live, Tasmania",
-    "categories": [
-      "events"
-    ],
-    "vimeo": "800052491/b46786d777",
-    "still": "caravana-sun-party-in-the-paddock.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
-    "approach": "Shot and edited by Joel Bryant. [ADD MORE APPROACH COPY]",
-    "impact": "[ADD IMPACT COPY FOR CARAVÃNA SUN AT PARTY IN THE PADDOCK]",
-    "placeholderCopy": true,
-    "description": "Caravãna Sun live at Party in the Paddock, Tasmania 2023, shot and edited by Joel Bryant of Bryant Productions."
-  },
-  {
-    "slug": "higher-ground-byron-bay",
-    "title": "Higher Ground Byron Bay",
-    "client": "Higher Ground Byron Bay",
-    "year": "2025",
-    "type": "Event Aftermovie",
-    "categories": [
-      "events"
-    ],
-    "vimeo": "1052848445/0f1e54f707",
-    "still": "higher-ground-byron-bay.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR HIGHER GROUND BYRON BAY]",
-    "approach": "[ADD APPROACH COPY FOR HIGHER GROUND BYRON BAY]",
-    "impact": "[ADD IMPACT COPY FOR HIGHER GROUND BYRON BAY]",
-    "placeholderCopy": true,
-    "description": "Higher Ground Byron Bay event aftermovie by Bryant Productions."
-  },
-  {
     "slug": "electric-gardens",
     "title": "Electric Gardens",
     "client": "Electric Gardens",
@@ -628,6 +610,24 @@
     "impact": "[ADD IMPACT COPY FOR HEET]",
     "placeholderCopy": true,
     "description": "HEET, a music video by Bryant Productions."
+  },
+  {
+    "slug": "grun-resort",
+    "title": "Grün Resort",
+    "client": "Grün Resort",
+    "type": "Brand Film",
+    "categories": [
+      "brand-films"
+    ],
+    "still": "grun-resort.jpg",
+    "mark": "tile-grun-resort.webp",
+    "frames": 0,
+    "description": "Grün Resort by Bryant Productions. Coming soon.",
+    "year": "[ADD YEAR]",
+    "about": "[ADD ABOUT COPY FOR GRÜN RESORT]",
+    "approach": "[ADD APPROACH COPY FOR GRÜN RESORT]",
+    "impact": "[ADD IMPACT COPY FOR GRÜN RESORT]",
+    "placeholderCopy": true
   },
   {
     "slug": "nt-series",
