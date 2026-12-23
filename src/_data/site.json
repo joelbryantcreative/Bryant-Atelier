@@ -61,5 +61,10 @@
     "rating": null,
     "reviewCount": null,
     "reviewsUrl": null
+  },
+  "reel": {
+    "vimeo": "",
+    "title": "Joel Bryant, Cinematography Reel 2024",
+    "still": ""
   }
 }
