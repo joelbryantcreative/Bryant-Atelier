@@ -15,7 +15,6 @@ preconnectVimeo: true
         {%- for c in categories %}
         <button type="button" data-filter="{{ c.key }}" aria-pressed="false">{{ c.label }}</button>
         {%- endfor %}
-        <button type="button" data-filter="originals" aria-pressed="false">Originals</button>
       </div>
       <p class="muted" style="font-size: var(--fs-small)" aria-live="polite" data-filter-count></p>
     </div>

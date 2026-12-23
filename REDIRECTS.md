@@ -60,6 +60,8 @@ Nothing here has been deployed and no DNS has been changed.
 | `/work/grun-resort.html` | `/work/grun-resort/` |
 | `/work/:slug.html` | `/work/:slug/` |
 | `/index.html` | `/` |
+| `/originals/` | `/work/` |
+| `/originals` | `/work/` |
 | `/public/images/og-image.jpg` | `/assets/og/og-default.jpg` |
 
 Trailing slashes are added automatically (`trailingSlash: true`), so `/work` becomes `/work/`.

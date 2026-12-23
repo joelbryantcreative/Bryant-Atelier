@@ -48,6 +48,8 @@ const sameHost = [
   ["/work/grun-resort.html", "/work/grun-resort/"],
   ["/work/:slug.html", "/work/:slug/"],
   ["/index.html", "/"],
+  ["/originals/", "/work/"],
+  ["/originals", "/work/"],
   ["/public/images/og-image.jpg", "/assets/og/og-default.jpg"],
 ];
 

@@ -620,6 +620,16 @@
       "statusCode": 301
     },
     {
+      "source": "/originals/",
+      "destination": "/work/",
+      "statusCode": 301
+    },
+    {
+      "source": "/originals",
+      "destination": "/work/",
+      "statusCode": 301
+    },
+    {
       "source": "/public/images/og-image.jpg",
       "destination": "/assets/og/og-default.jpg",
       "statusCode": 301
