@@ -251,24 +251,6 @@
     "description": "Fat Fish Bikes brand film by Bryant Productions, a Byron Bay video production studio making brand films and content for outdoor and lifestyle brands."
   },
   {
-    "slug": "grun-resort",
-    "title": "Grün Resort",
-    "client": "Grün Resort",
-    "type": "Brand Film",
-    "categories": [
-      "brand-films"
-    ],
-    "still": "grun-resort.jpg",
-    "mark": "tile-grun-resort.webp",
-    "frames": 0,
-    "description": "Grün Resort by Bryant Productions. Coming soon.",
-    "year": "[ADD YEAR]",
-    "about": "[ADD ABOUT COPY FOR GRÜN RESORT]",
-    "approach": "[ADD APPROACH COPY FOR GRÜN RESORT]",
-    "impact": "[ADD IMPACT COPY FOR GRÜN RESORT]",
-    "placeholderCopy": true
-  },
-  {
     "slug": "ultimate-ears",
     "title": "Ultimate Ears",
     "client": "Ultimate Ears",
@@ -301,6 +283,24 @@
     "impact": "[ADD IMPACT COPY FOR ULTIMATE EARS]",
     "placeholderCopy": true,
     "description": "Ultimate Ears social carousel campaign by Bryant Productions."
+  },
+  {
+    "slug": "grun-resort",
+    "title": "Grün Resort",
+    "client": "Grün Resort",
+    "type": "Brand Film",
+    "categories": [
+      "brand-films"
+    ],
+    "still": "grun-resort.jpg",
+    "mark": "tile-grun-resort.webp",
+    "frames": 0,
+    "description": "Grün Resort by Bryant Productions. Coming soon.",
+    "year": "[ADD YEAR]",
+    "about": "[ADD ABOUT COPY FOR GRÜN RESORT]",
+    "approach": "[ADD APPROACH COPY FOR GRÜN RESORT]",
+    "impact": "[ADD IMPACT COPY FOR GRÜN RESORT]",
+    "placeholderCopy": true
   },
   {
     "slug": "away-at-byron-bay",
