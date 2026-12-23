@@ -321,22 +321,22 @@
     "description": "Away at Byron Bay property hero video by Bryant Productions."
   },
   {
-    "slug": "kirkwood-cronulla",
-    "title": "Kirkwood, Cronulla",
+    "slug": "bywong-place-sylvania",
+    "title": "7 Bywong Place, Sylvania",
     "client": "[ADD CLIENT]",
     "year": "[ADD YEAR]",
     "type": "Property",
     "categories": [
       "property"
     ],
-    "vimeo": "1257569804",
-    "still": "kirkwood-cronulla.jpg",
+    "vimeo": "1257569737",
+    "still": "bywong-place-sylvania.jpg",
     "frames": 0,
-    "about": "[ADD ABOUT COPY FOR KIRKWOOD, CRONULLA]",
-    "approach": "[ADD APPROACH COPY FOR KIRKWOOD, CRONULLA]",
-    "impact": "[ADD IMPACT COPY FOR KIRKWOOD, CRONULLA]",
+    "about": "[ADD ABOUT COPY FOR 7 BYWONG PLACE, SYLVANIA]",
+    "approach": "[ADD APPROACH COPY FOR 7 BYWONG PLACE, SYLVANIA]",
+    "impact": "[ADD IMPACT COPY FOR 7 BYWONG PLACE, SYLVANIA]",
     "placeholderCopy": true,
-    "description": "Kirkwood, Cronulla, a property video by Bryant Productions."
+    "description": "7 Bywong Place, Sylvania, a property video by Bryant Productions."
   },
   {
     "slug": "irrubel",
@@ -357,22 +357,22 @@
     "description": "Irrubel, a property video by Bryant Productions."
   },
   {
-    "slug": "bywong-place-sylvania",
-    "title": "7 Bywong Place, Sylvania",
+    "slug": "kirkwood-cronulla",
+    "title": "Kirkwood, Cronulla",
     "client": "[ADD CLIENT]",
     "year": "[ADD YEAR]",
     "type": "Property",
     "categories": [
       "property"
     ],
-    "vimeo": "1257569737",
-    "still": "bywong-place-sylvania.jpg",
+    "vimeo": "1257569804",
+    "still": "kirkwood-cronulla.jpg",
     "frames": 0,
-    "about": "[ADD ABOUT COPY FOR 7 BYWONG PLACE, SYLVANIA]",
-    "approach": "[ADD APPROACH COPY FOR 7 BYWONG PLACE, SYLVANIA]",
-    "impact": "[ADD IMPACT COPY FOR 7 BYWONG PLACE, SYLVANIA]",
+    "about": "[ADD ABOUT COPY FOR KIRKWOOD, CRONULLA]",
+    "approach": "[ADD APPROACH COPY FOR KIRKWOOD, CRONULLA]",
+    "impact": "[ADD IMPACT COPY FOR KIRKWOOD, CRONULLA]",
     "placeholderCopy": true,
-    "description": "7 Bywong Place, Sylvania, a property video by Bryant Productions."
+    "description": "Kirkwood, Cronulla, a property video by Bryant Productions."
   },
   {
     "slug": "carabella-road-caringbah",
