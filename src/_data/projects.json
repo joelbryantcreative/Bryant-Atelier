@@ -632,17 +632,24 @@
   {
     "slug": "nt-series",
     "title": "NT Series",
-    "client": "[ADD CLIENT]",
+    "client": "Jamie Vogler",
     "year": "[ADD YEAR]",
-    "type": "Series",
+    "type": "YouTube Series",
     "categories": [],
-    "still": "placeholder-nt-series.jpg",
+    "still": "nt-series-1.jpg",
     "frames": 0,
     "about": "[ADD ABOUT COPY FOR NT SERIES]",
     "approach": "[ADD APPROACH COPY FOR NT SERIES]",
     "impact": "[ADD IMPACT COPY FOR NT SERIES]",
     "placeholderCopy": true,
-    "description": "NT Series by Bryant Productions. Coming soon.",
-    "original": true
+    "description": "NT Series: a five-episode YouTube adventure series for Jamie Vogler, filmed by Bryant Productions.",
+    "carouselRatio": "16 / 9",
+    "carousel": [
+      {
+        "youtube": "mp7rCHWihhU",
+        "title": "Episode 1",
+        "still": "nt-series-1.jpg"
+      }
+    ]
   }
 ]
