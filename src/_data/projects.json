@@ -229,6 +229,40 @@
     "placeholderCopy": true
   },
   {
+    "slug": "ultimate-ears",
+    "title": "Ultimate Ears",
+    "client": "Ultimate Ears",
+    "year": "[ADD YEAR]",
+    "type": "Brand Campaign / Social Carousel",
+    "categories": [
+      "brand-films"
+    ],
+    "carousel": [
+      {
+        "vimeo": "1257309673",
+        "title": "Swipe 1",
+        "still": "ultimate-ears-1.jpg"
+      },
+      {
+        "vimeo": "1257309671",
+        "title": "Swipe 2",
+        "still": "ultimate-ears-2.jpg"
+      },
+      {
+        "vimeo": "1257309672",
+        "title": "Swipe 3",
+        "still": "ultimate-ears-3.jpg"
+      }
+    ],
+    "still": "ultimate-ears-2.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR ULTIMATE EARS]",
+    "approach": "[ADD APPROACH COPY FOR ULTIMATE EARS]",
+    "impact": "[ADD IMPACT COPY FOR ULTIMATE EARS]",
+    "placeholderCopy": true,
+    "description": "Ultimate Ears social carousel campaign by Bryant Productions."
+  },
+  {
     "slug": "away-at-byron-bay",
     "title": "Away at Byron Bay",
     "client": "Away at Byron Bay",

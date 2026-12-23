@@ -31,7 +31,28 @@ eleventyComputed:
   </div>
 
   <div class="container" style="padding-top: var(--space-md)">
-    {%- if p.vimeo or p.youtube %}
+    {%- if p.carousel %}
+    <div class="carousel" data-carousel>
+      <div class="carousel__track" role="region" aria-roledescription="carousel" aria-label="{{ p.title }}, {{ p.carousel.length }} videos" tabindex="0" data-track>
+        {%- for s in p.carousel %}
+        <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label="{{ loop.index }} of {{ p.carousel.length }}">
+          <div class="film film--slide" data-film="{{ s.vimeo }}" data-title="{{ p.title }}, {{ s.title }}">
+            <button class="film__btn" type="button" aria-label="Play {{ p.title }}, {{ s.title }}">
+              {% picture "work/" + s.still, "", "(min-width: 48rem) 760px, 85vw", [600, 1000, 1600], { eager: loop.first } %}
+              <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
+              <span class="film__label" aria-hidden="true">{{ s.title }}</span>
+            </button>
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+      <div class="carousel__nav">
+        <button type="button" class="carousel__btn" data-prev aria-label="Previous video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span class="carousel__count" aria-live="polite" data-count>1 / {{ p.carousel.length }}</span>
+        <button type="button" class="carousel__btn" data-next aria-label="Next video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    {%- elif p.vimeo or p.youtube %}
     <div class="film" data-film="{{ p.vimeo if p.vimeo else 'yt:' + p.youtube }}" data-title="{{ p.title }}">
       <button class="film__btn" type="button" aria-label="Play {{ p.title }}">
         {% picture "work/" + p.still, "", "(min-width: 78rem) 1200px, 100vw", [800, 1200, 1920], { eager: true } %}
@@ -43,7 +64,7 @@ eleventyComputed:
       {% picture "work/" + p.still, "", "(min-width: 78rem) 1200px, 100vw", [800, 1200, 1920], { eager: true } %}
       <span class="film__soon">Film coming soon</span>
     {%- endif %}
-    </div>
+    {%- if not p.carousel %}</div>{% endif %}
   </div>
 
   <div class="container">

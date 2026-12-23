@@ -211,6 +211,41 @@
   });
 
   /* ---------------------------------------------------------------------
+     Project carousels
+  --------------------------------------------------------------------- */
+  document.querySelectorAll("[data-carousel]").forEach(function (c) {
+    var track = c.querySelector("[data-track]"), slides = track.children;
+    var prev = c.querySelector("[data-prev]"), next = c.querySelector("[data-next]"), count = c.querySelector("[data-count]");
+    var current = function () {
+      var best = 0, dist = Infinity;
+      for (var i = 0; i < slides.length; i++) {
+        var d = Math.abs(slides[i].offsetLeft - track.offsetLeft - track.scrollLeft);
+        if (d < dist) { dist = d; best = i; }
+      }
+      var atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      return atEnd ? slides.length - 1 : best;
+    };
+    var update = function () {
+      var i = current();
+      count.textContent = (i + 1) + " / " + slides.length;
+      prev.disabled = i === 0;
+      next.disabled = i === slides.length - 1;
+    };
+    var go = function (i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: reduceMotion ? "auto" : "smooth" });
+    };
+    prev.addEventListener("click", function () { go(current() - 1); });
+    next.addEventListener("click", function () { go(current() + 1); });
+    track.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(current() + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(current() - 1); }
+    });
+    var t; track.addEventListener("scroll", function () { clearTimeout(t); t = setTimeout(update, 60); }, { passive: true });
+    update();
+  });
+
+  /* ---------------------------------------------------------------------
      /work filters (also driven by ?type=)
   --------------------------------------------------------------------- */
   var filterBar = document.querySelector("[data-filters]");
