@@ -22,24 +22,6 @@
     "description": "Flowing Wood: a Lineage Films Original documentary about a human story carried forward through wood, hand and lineage. Winner, Best Byron Bay Film, Byron Bay International Film Festival 2025."
   },
   {
-    "slug": "good-old-days",
-    "title": "Good Old Days",
-    "client": "Lineage Films Original (self-initiated)",
-    "year": "Earlier work",
-    "type": "Short Film",
-    "categories": [],
-    "original": true,
-    "vimeo": "1037171037/f9c14eacb3",
-    "preview": "1194600666",
-    "still": "good-old-days.jpg",
-    "mark": "tile-good-old-days.webp",
-    "frames": 9,
-    "about": "A spec project made for fun with friends, built around the idea of the good old days and looking back on good times shared together. A short, timeless piece carried by a classic Ford truck with a look all its own.",
-    "approach": "A relaxed crew with a few shooters, out to capture timeless moments around the Ford. We played with a range of shots and plenty of drive-bys, leaning into the truck's character and the feeling of the era.",
-    "impact": "One of our earlier pieces, this was really a hint at our practising of storytelling and visual sequences. A low-pressure project with friends that helped sharpen the craft we now bring to client work.",
-    "description": "Good Old Days: a Lineage Films Original, made in Byron Bay. A short, timeless spec film carried by a classic Ford truck."
-  },
-  {
     "slug": "convivio-kalio",
     "title": "Convivio × Kalio",
     "client": "Convivio, hosted by Kalio",
@@ -59,6 +41,24 @@
     "approach": "We sat each person from Convivio and Kalio down for an interview, drawing out Convivio's story through Daniela and Atilio, then captured the event itself as it unfolded across the evening. It was a pleasure to learn the family's history first-hand and to film a night that felt genuinely warm and alive, letting the conversations and the moments at the table lead the edit.",
     "impact": "The film supported Convivio's brand and business launch, introducing Daniela, Atilio and their family's story to a wider audience right as they opened their doors. Shot at one of the beautiful properties Kalio manages, it also showcased the kind of setting and experience that defines both brands, giving each a piece they could carry forward.",
     "description": "Brand launch documentary for Convivio, hosted by Kalio. Cinematic brand film produced by Bryant Productions, a Byron Bay video production studio."
+  },
+  {
+    "slug": "good-old-days",
+    "title": "Good Old Days",
+    "client": "Lineage Films Original (self-initiated)",
+    "year": "Earlier work",
+    "type": "Short Film",
+    "categories": [],
+    "original": true,
+    "vimeo": "1037171037/f9c14eacb3",
+    "preview": "1194600666",
+    "still": "good-old-days.jpg",
+    "mark": "tile-good-old-days.webp",
+    "frames": 9,
+    "about": "A spec project made for fun with friends, built around the idea of the good old days and looking back on good times shared together. A short, timeless piece carried by a classic Ford truck with a look all its own.",
+    "approach": "A relaxed crew with a few shooters, out to capture timeless moments around the Ford. We played with a range of shots and plenty of drive-bys, leaning into the truck's character and the feeling of the era.",
+    "impact": "One of our earlier pieces, this was really a hint at our practising of storytelling and visual sequences. A low-pressure project with friends that helped sharpen the craft we now bring to client work.",
+    "description": "Good Old Days: a Lineage Films Original, made in Byron Bay. A short, timeless spec film carried by a classic Ford truck."
   },
   {
     "slug": "ruh-temple",
