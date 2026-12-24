@@ -1146,13 +1146,277 @@
     "categories": [
       "content-ads"
     ],
-    "still": "placeholder-short-form.jpg",
+    "still": "ben-handler-32.jpg",
     "frames": 0,
     "about": "[ADD ABOUT COPY FOR BEN HANDLER]",
     "approach": "[ADD APPROACH COPY FOR BEN HANDLER]",
     "impact": "[ADD IMPACT COPY FOR BEN HANDLER]",
     "placeholderCopy": true,
     "description": "Ben Handler: short-form social videos by Bryant Productions.",
-    "hidden": true
+    "reelStill": "ben-handler-32.jpg",
+    "carouselRatio": "9 / 16",
+    "carouselLayout": "tall",
+    "carousel": [
+      {
+        "vimeo": "1257734212",
+        "title": "Reel 1",
+        "still": "ben-handler-1.jpg"
+      },
+      {
+        "vimeo": "1257733771",
+        "title": "Reel 2",
+        "still": "ben-handler-2.jpg"
+      },
+      {
+        "vimeo": "1257733808",
+        "title": "Reel 3",
+        "still": "ben-handler-3.jpg"
+      },
+      {
+        "vimeo": "1257733843",
+        "title": "Reel 4",
+        "still": "ben-handler-4.jpg"
+      },
+      {
+        "vimeo": "1257733319",
+        "title": "Reel 5",
+        "still": "ben-handler-5.jpg"
+      },
+      {
+        "vimeo": "1257733323",
+        "title": "Reel 6",
+        "still": "ben-handler-6.jpg"
+      },
+      {
+        "vimeo": "1257733300",
+        "title": "Reel 7",
+        "still": "ben-handler-7.jpg"
+      },
+      {
+        "vimeo": "1257733301",
+        "title": "Reel 8",
+        "still": "ben-handler-8.jpg"
+      },
+      {
+        "vimeo": "1257732699",
+        "title": "Reel 9",
+        "still": "ben-handler-9.jpg"
+      },
+      {
+        "vimeo": "1257732696",
+        "title": "Reel 10",
+        "still": "ben-handler-10.jpg"
+      },
+      {
+        "vimeo": "1257732698",
+        "title": "Reel 11",
+        "still": "ben-handler-11.jpg"
+      },
+      {
+        "vimeo": "1257732697",
+        "title": "Reel 12",
+        "still": "ben-handler-12.jpg"
+      },
+      {
+        "vimeo": "1257732059",
+        "title": "Reel 13",
+        "still": "ben-handler-13.jpg"
+      },
+      {
+        "vimeo": "1257732433",
+        "title": "Reel 14",
+        "still": "ben-handler-14.jpg"
+      },
+      {
+        "vimeo": "1257732410",
+        "title": "Reel 15",
+        "still": "ben-handler-15.jpg"
+      },
+      {
+        "vimeo": "1257732247",
+        "title": "Reel 16",
+        "still": "ben-handler-16.jpg"
+      },
+      {
+        "vimeo": "1257732288",
+        "title": "Reel 17",
+        "still": "ben-handler-17.jpg"
+      },
+      {
+        "vimeo": "1257732043",
+        "title": "Reel 18",
+        "still": "ben-handler-18.jpg"
+      },
+      {
+        "vimeo": "1257732156",
+        "title": "Reel 19",
+        "still": "ben-handler-19.jpg"
+      },
+      {
+        "vimeo": "1257732058",
+        "title": "Reel 20",
+        "still": "ben-handler-20.jpg"
+      },
+      {
+        "vimeo": "1257731889",
+        "title": "Reel 21",
+        "still": "ben-handler-21.jpg"
+      },
+      {
+        "vimeo": "1257731887",
+        "title": "Reel 22",
+        "still": "ben-handler-22.jpg"
+      },
+      {
+        "vimeo": "1257731886",
+        "title": "Reel 23",
+        "still": "ben-handler-23.jpg"
+      },
+      {
+        "vimeo": "1257731888",
+        "title": "Reel 24",
+        "still": "ben-handler-24.jpg"
+      },
+      {
+        "vimeo": "1257731350",
+        "title": "Reel 25",
+        "still": "ben-handler-25.jpg"
+      },
+      {
+        "vimeo": "1257731451",
+        "title": "Reel 26",
+        "still": "ben-handler-26.jpg"
+      },
+      {
+        "vimeo": "1257731463",
+        "title": "Reel 27",
+        "still": "ben-handler-27.jpg"
+      },
+      {
+        "vimeo": "1257731348",
+        "title": "Reel 28",
+        "still": "ben-handler-28.jpg"
+      },
+      {
+        "vimeo": "1257731349",
+        "title": "Reel 29",
+        "still": "ben-handler-29.jpg"
+      },
+      {
+        "vimeo": "1257731347",
+        "title": "Reel 30",
+        "still": "ben-handler-30.jpg"
+      },
+      {
+        "vimeo": "1257731474",
+        "title": "Reel 31",
+        "still": "ben-handler-31.jpg"
+      },
+      {
+        "vimeo": "1257730855",
+        "title": "Reel 32",
+        "still": "ben-handler-32.jpg"
+      },
+      {
+        "vimeo": "1257730856",
+        "title": "Reel 33",
+        "still": "ben-handler-33.jpg"
+      },
+      {
+        "vimeo": "1257729636",
+        "title": "Reel 34",
+        "still": "ben-handler-34.jpg"
+      },
+      {
+        "vimeo": "1257570377",
+        "title": "Reel 35",
+        "still": "ben-handler-35.jpg"
+      },
+      {
+        "vimeo": "1257570340",
+        "title": "Reel 36",
+        "still": "ben-handler-36.jpg"
+      },
+      {
+        "vimeo": "1257570389",
+        "title": "Reel 37",
+        "still": "ben-handler-37.jpg"
+      },
+      {
+        "vimeo": "1257570206",
+        "title": "Reel 38",
+        "still": "ben-handler-38.jpg"
+      },
+      {
+        "vimeo": "1257569916",
+        "title": "Reel 39",
+        "still": "ben-handler-39.jpg"
+      },
+      {
+        "vimeo": "1257570180",
+        "title": "Reel 40",
+        "still": "ben-handler-40.jpg"
+      },
+      {
+        "vimeo": "1257570360",
+        "title": "Reel 41",
+        "still": "ben-handler-41.jpg"
+      },
+      {
+        "vimeo": "1257569914",
+        "title": "Reel 42",
+        "still": "ben-handler-42.jpg"
+      },
+      {
+        "vimeo": "1257570156",
+        "title": "Reel 43",
+        "still": "ben-handler-43.jpg"
+      },
+      {
+        "vimeo": "1257569917",
+        "title": "Reel 44",
+        "still": "ben-handler-44.jpg"
+      },
+      {
+        "vimeo": "1257569915",
+        "title": "Reel 45",
+        "still": "ben-handler-45.jpg"
+      },
+      {
+        "vimeo": "1257300933",
+        "title": "Reel 46",
+        "still": "ben-handler-46.jpg"
+      },
+      {
+        "vimeo": "1257301027",
+        "title": "Reel 47",
+        "still": "ben-handler-47.jpg"
+      },
+      {
+        "vimeo": "1257301268",
+        "title": "Reel 48",
+        "still": "ben-handler-48.jpg"
+      },
+      {
+        "vimeo": "1257301379",
+        "title": "Reel 49",
+        "still": "ben-handler-49.jpg"
+      },
+      {
+        "vimeo": "1257301427",
+        "title": "Reel 50",
+        "still": "ben-handler-50.jpg"
+      },
+      {
+        "vimeo": "1257305246",
+        "title": "Reel 51",
+        "still": "ben-handler-51.jpg"
+      },
+      {
+        "vimeo": "1257305715",
+        "title": "Reel 52",
+        "still": "ben-handler-52.jpg"
+      }
+    ]
   }
 ]
