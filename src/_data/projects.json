@@ -802,10 +802,16 @@
     "socialCuts": [
       {
         "vimeo": "1257308061/accbf26963",
-        "title": "Reel",
+        "title": "Reel 1",
         "still": "fat-fish-bikes-social-1.jpg"
+      },
+      {
+        "vimeo": "1257730144/52badf44de",
+        "title": "Reel 2",
+        "still": "fat-fish-bikes-social-2.jpg"
       }
-    ]
+    ],
+    "socialStill": "fat-fish-bikes-social-2.jpg"
   },
   {
     "slug": "ultimate-ears",
