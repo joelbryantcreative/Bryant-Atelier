@@ -478,6 +478,32 @@
     ]
   },
   {
+    "slug": "torras",
+    "title": "Torras Global",
+    "client": "Torras Global",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "torras.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR TORRAS GLOBAL]",
+    "approach": "[ADD APPROACH COPY FOR TORRAS GLOBAL]",
+    "impact": "[ADD IMPACT COPY FOR TORRAS GLOBAL]",
+    "placeholderCopy": true,
+    "description": "Torras Global: short-form social videos by Bryant Productions.",
+    "carouselRatio": "9 / 16",
+    "carouselLayout": "tall",
+    "carousel": [
+      {
+        "vimeo": "1257313518/c1fec0ac93",
+        "title": "Reel",
+        "still": "torras-1.jpg"
+      }
+    ]
+  },
+  {
     "slug": "we-forest-earth",
     "title": "We Forest Earth",
     "client": "We Forest Earth",
@@ -945,22 +971,5 @@
     "impact": "[ADD IMPACT COPY FOR BYRON BAY VAN FITOUTS]",
     "placeholderCopy": true,
     "description": "Byron Bay Van Fitouts: short-form social videos by Bryant Productions."
-  },
-  {
-    "slug": "torras",
-    "title": "Torras",
-    "client": "Torras",
-    "year": "[ADD YEAR]",
-    "type": "Short-form Social Content",
-    "categories": [
-      "content-ads"
-    ],
-    "still": "placeholder-short-form.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR TORRAS]",
-    "approach": "[ADD APPROACH COPY FOR TORRAS]",
-    "impact": "[ADD IMPACT COPY FOR TORRAS]",
-    "placeholderCopy": true,
-    "description": "Torras: short-form social videos by Bryant Productions."
   }
 ]
