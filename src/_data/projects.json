@@ -85,7 +85,8 @@
     "year": "2025",
     "type": "Event Documentary",
     "categories": [
-      "documentary"
+      "documentary",
+      "content-ads"
     ],
     "vimeo": "1181448104/b05c525b49",
     "preview": "1194597225",
@@ -95,7 +96,44 @@
     "about": "An event documentary capturing a three-day retreat hosted by Koud and The Breath Haus at the Bunker House in Byron Bay. Koud invited thirty strangers from across the country to live together under one roof, built around connection and wellness: ice baths from Koud and breathwork sessions from The Breath Haus. After months of preparation, what unfolded was three days of genuine connection, where a house full of strangers became a community.",
     "approach": "Filmed solo as a single-person crew across all three days, documenting the whole event from start to finish. The aim was to never miss a single unique moment, capturing everything from B-roll of the retreat to micro-interviews with every person involved, so the final film could hold the full arc of those three days.",
     "impact": "Made for Koud's brand launch, the film puts community at the centre of the brand rather than product. It carries forward the feeling of those three days, the strangers who became friends and the connection the retreat created, giving Koud and The Breath Haus a lasting piece that shows what they stand for.",
-    "description": "Event documentary capturing the Koud x The Breath Haus retreat. Cinematic film by Bryant Productions, a Byron Bay video production studio working with wellness and retreat operators."
+    "description": "Event documentary capturing the Koud x The Breath Haus retreat. Cinematic film by Bryant Productions, a Byron Bay video production studio working with wellness and retreat operators.",
+    "socialCuts": [
+      {
+        "vimeo": "1257309386/0d00423873",
+        "title": "Reel 1",
+        "still": "koud-the-breath-haus-social-1.jpg"
+      },
+      {
+        "vimeo": "1257309257/1ce8901f5a",
+        "title": "Reel 2",
+        "still": "koud-the-breath-haus-social-2.jpg"
+      },
+      {
+        "vimeo": "1257309220/4fd000b076",
+        "title": "Reel 3",
+        "still": "koud-the-breath-haus-social-3.jpg"
+      },
+      {
+        "vimeo": "1257309219/134c7cbd3e",
+        "title": "Reel 4",
+        "still": "koud-the-breath-haus-social-4.jpg"
+      },
+      {
+        "vimeo": "1257308679/3679d94a1b",
+        "title": "Reel 5",
+        "still": "koud-the-breath-haus-social-5.jpg"
+      },
+      {
+        "vimeo": "1257308677/e7634c29ac",
+        "title": "Reel 6",
+        "still": "koud-the-breath-haus-social-6.jpg"
+      },
+      {
+        "vimeo": "1257308676/dbc23e3128",
+        "title": "Reel 7",
+        "still": "koud-the-breath-haus-social-7.jpg"
+      }
+    ]
   },
   {
     "slug": "bytropic-nutrition",
