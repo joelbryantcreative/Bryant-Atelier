@@ -662,7 +662,8 @@
     "year": "[CHECK YEAR]",
     "type": "Brand Film",
     "categories": [
-      "brand-films"
+      "brand-films",
+      "content-ads"
     ],
     "vimeo": "1181474237/f9a6ee786f",
     "still": "fat-fish-bikes.webp",
@@ -672,7 +673,14 @@
     "approach": "[ADD APPROACH COPY FOR FAT FISH BIKES]",
     "impact": "[ADD IMPACT COPY FOR FAT FISH BIKES]",
     "placeholderCopy": true,
-    "description": "Fat Fish Bikes brand film by Bryant Productions, a Byron Bay video production studio making brand films and content for outdoor and lifestyle brands."
+    "description": "Fat Fish Bikes brand film by Bryant Productions, a Byron Bay video production studio making brand films and content for outdoor and lifestyle brands.",
+    "socialCuts": [
+      {
+        "vimeo": "1257308061/accbf26963",
+        "title": "Reel",
+        "still": "fat-fish-bikes-social-1.jpg"
+      }
+    ]
   },
   {
     "slug": "ultimate-ears",
