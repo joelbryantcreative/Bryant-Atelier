@@ -504,6 +504,57 @@
     ]
   },
   {
+    "slug": "feel-good-inc",
+    "title": "Feel Good Inc",
+    "client": "Feel Good Inc",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "feel-good-inc.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR FEEL GOOD INC]",
+    "approach": "[ADD APPROACH COPY FOR FEEL GOOD INC]",
+    "impact": "[ADD IMPACT COPY FOR FEEL GOOD INC]",
+    "placeholderCopy": true,
+    "description": "Feel Good Inc: short-form social videos by Bryant Productions.",
+    "carouselRatio": "9 / 16",
+    "carouselLayout": "tall",
+    "carousel": [
+      {
+        "vimeo": "1257319008/73c2e02e99",
+        "title": "Reel 1",
+        "still": "feel-good-inc-1.jpg"
+      },
+      {
+        "vimeo": "1257318965/34efdb821d",
+        "title": "Reel 2",
+        "still": "feel-good-inc-2.jpg"
+      },
+      {
+        "vimeo": "1257317609/4785d8582c",
+        "title": "Reel 3",
+        "still": "feel-good-inc-3.jpg"
+      },
+      {
+        "vimeo": "1257318741/55451d46a0",
+        "title": "Reel 4",
+        "still": "feel-good-inc-4.jpg"
+      },
+      {
+        "vimeo": "1257317610/2ef3a69c1a",
+        "title": "Reel 5",
+        "still": "feel-good-inc-5.jpg"
+      },
+      {
+        "vimeo": "1257317607/dbe0685880",
+        "title": "Reel 6",
+        "still": "feel-good-inc-6.jpg"
+      }
+    ]
+  },
+  {
     "slug": "we-forest-earth",
     "title": "We Forest Earth",
     "client": "We Forest Earth",
@@ -937,23 +988,6 @@
     "impact": "[ADD IMPACT COPY FOR BEN HANDLER]",
     "placeholderCopy": true,
     "description": "Ben Handler: short-form social videos by Bryant Productions."
-  },
-  {
-    "slug": "feel-good-inc",
-    "title": "Feel Good Inc",
-    "client": "Feel Good Inc",
-    "year": "[ADD YEAR]",
-    "type": "Short-form Social Content",
-    "categories": [
-      "content-ads"
-    ],
-    "still": "placeholder-short-form.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR FEEL GOOD INC]",
-    "approach": "[ADD APPROACH COPY FOR FEEL GOOD INC]",
-    "impact": "[ADD IMPACT COPY FOR FEEL GOOD INC]",
-    "placeholderCopy": true,
-    "description": "Feel Good Inc: short-form social videos by Bryant Productions."
   },
   {
     "slug": "byron-bay-van-fitouts",
