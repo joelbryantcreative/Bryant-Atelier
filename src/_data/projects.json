@@ -730,5 +730,141 @@
     "approach": "[ADD APPROACH COPY FOR GRÜN RESORT]",
     "impact": "[ADD IMPACT COPY FOR GRÜN RESORT]",
     "placeholderCopy": true
+  },
+  {
+    "slug": "xanto",
+    "title": "Xanto",
+    "client": "Xanto",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "placeholder-short-form.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR XANTO]",
+    "approach": "[ADD APPROACH COPY FOR XANTO]",
+    "impact": "[ADD IMPACT COPY FOR XANTO]",
+    "placeholderCopy": true,
+    "description": "Xanto: short-form social videos by Bryant Productions."
+  },
+  {
+    "slug": "ben-handler",
+    "title": "Ben Handler",
+    "client": "Ben Handler",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "placeholder-short-form.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR BEN HANDLER]",
+    "approach": "[ADD APPROACH COPY FOR BEN HANDLER]",
+    "impact": "[ADD IMPACT COPY FOR BEN HANDLER]",
+    "placeholderCopy": true,
+    "description": "Ben Handler: short-form social videos by Bryant Productions."
+  },
+  {
+    "slug": "tucann",
+    "title": "Tucann",
+    "client": "Tucann",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "placeholder-short-form.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR TUCANN]",
+    "approach": "[ADD APPROACH COPY FOR TUCANN]",
+    "impact": "[ADD IMPACT COPY FOR TUCANN]",
+    "placeholderCopy": true,
+    "description": "Tucann: short-form social videos by Bryant Productions."
+  },
+  {
+    "slug": "marine-co",
+    "title": "Marine Co",
+    "client": "Marine Co",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "placeholder-short-form.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR MARINE CO]",
+    "approach": "[ADD APPROACH COPY FOR MARINE CO]",
+    "impact": "[ADD IMPACT COPY FOR MARINE CO]",
+    "placeholderCopy": true,
+    "description": "Marine Co: short-form social videos by Bryant Productions."
+  },
+  {
+    "slug": "feel-good-inc",
+    "title": "Feel Good Inc",
+    "client": "Feel Good Inc",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "placeholder-short-form.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR FEEL GOOD INC]",
+    "approach": "[ADD APPROACH COPY FOR FEEL GOOD INC]",
+    "impact": "[ADD IMPACT COPY FOR FEEL GOOD INC]",
+    "placeholderCopy": true,
+    "description": "Feel Good Inc: short-form social videos by Bryant Productions."
+  },
+  {
+    "slug": "byron-bay-van-fitouts",
+    "title": "Byron Bay Van Fitouts",
+    "client": "Byron Bay Van Fitouts",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "placeholder-short-form.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR BYRON BAY VAN FITOUTS]",
+    "approach": "[ADD APPROACH COPY FOR BYRON BAY VAN FITOUTS]",
+    "impact": "[ADD IMPACT COPY FOR BYRON BAY VAN FITOUTS]",
+    "placeholderCopy": true,
+    "description": "Byron Bay Van Fitouts: short-form social videos by Bryant Productions."
+  },
+  {
+    "slug": "torras",
+    "title": "Torras",
+    "client": "Torras",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "placeholder-short-form.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR TORRAS]",
+    "approach": "[ADD APPROACH COPY FOR TORRAS]",
+    "impact": "[ADD IMPACT COPY FOR TORRAS]",
+    "placeholderCopy": true,
+    "description": "Torras: short-form social videos by Bryant Productions."
+  },
+  {
+    "slug": "wash-bloc",
+    "title": "Wash Bloc",
+    "client": "Wash Bloc",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "placeholder-short-form.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR WASH BLOC]",
+    "approach": "[ADD APPROACH COPY FOR WASH BLOC]",
+    "impact": "[ADD IMPACT COPY FOR WASH BLOC]",
+    "placeholderCopy": true,
+    "description": "Wash Bloc: short-form social videos by Bryant Productions."
   }
 ]
