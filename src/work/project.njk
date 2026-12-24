@@ -32,13 +32,13 @@ eleventyComputed:
 
   <div class="container" style="padding-top: var(--space-md)">
     {%- if p.carousel %}
-    <div class="carousel" data-carousel>
+    <div class="carousel{% if p.carouselLayout %} carousel--{{ p.carouselLayout }}{% endif %}" data-carousel>
       <div class="carousel__track" role="region" aria-roledescription="carousel" aria-label="{{ p.title }}, {{ p.carousel.length }} videos" tabindex="0" data-track>
         {%- for s in p.carousel %}
         <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label="{{ loop.index }} of {{ p.carousel.length }}">
           <div class="film film--slide"{% if p.carouselRatio %} style="aspect-ratio: {{ p.carouselRatio }}"{% endif %} data-film="{{ 'yt:' + s.youtube if s.youtube else s.vimeo }}" data-title="{{ p.title }}, {{ s.title }}">
             <button class="film__btn" type="button" aria-label="Play {{ p.title }}, {{ s.title }}">
-              {% picture "work/" + s.still, "", "(min-width: 48rem) 760px, 85vw", [600, 1000, 1600], { eager: loop.first } %}
+              {% picture "work/" + s.still, "", "(min-width: 48rem) 760px, 85vw", [400, 800, 1600], { eager: loop.first } %}
               <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
               <span class="film__label" aria-hidden="true">{{ s.title }}</span>
             </button>

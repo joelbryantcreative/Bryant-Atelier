@@ -258,6 +258,62 @@
     "tileLabel": "Adventure Series"
   },
   {
+    "slug": "huckberry",
+    "title": "Huckberry",
+    "client": "Huckberry",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "carouselRatio": "9 / 16",
+    "carouselLayout": "tall",
+    "carousel": [
+      {
+        "vimeo": "1257298033/461184a85f",
+        "title": "Clothes Try-On",
+        "still": "huckberry-1.jpg"
+      },
+      {
+        "vimeo": "1257298034/3e69734bce",
+        "title": "Slow Paced",
+        "still": "huckberry-2.jpg"
+      },
+      {
+        "vimeo": "1257299971/f608bef9a6",
+        "title": "Equator Shorts",
+        "still": "huckberry-3.jpg"
+      },
+      {
+        "vimeo": "1257300644/34fc5697d8",
+        "title": "72-Hour Pant",
+        "still": "huckberry-4.jpg"
+      },
+      {
+        "vimeo": "1257311742/564025146a",
+        "title": "Proof 72-Hour Merino",
+        "still": "huckberry-5.jpg"
+      },
+      {
+        "vimeo": "1257315958/67266a7ca3",
+        "title": "Proof Swim Trunks",
+        "still": "huckberry-6.jpg"
+      },
+      {
+        "vimeo": "1257314378/7797037627",
+        "title": "PatinaTech Shirt",
+        "still": "huckberry-7.jpg"
+      }
+    ],
+    "still": "huckberry.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR HUCKBERRY]",
+    "approach": "[ADD APPROACH COPY FOR HUCKBERRY]",
+    "impact": "[ADD IMPACT COPY FOR HUCKBERRY]",
+    "placeholderCopy": true,
+    "description": "Huckberry: short-form social videos by Bryant Productions."
+  },
+  {
     "slug": "we-forest-earth",
     "title": "We Forest Earth",
     "client": "We Forest Earth",

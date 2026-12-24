@@ -387,6 +387,10 @@ body.nav-open .mobile-nav { opacity: 1; visibility: visible; transform: none; tr
 .carousel__slide { flex: 0 0 86%; scroll-snap-align: start; }
 @media (min-width: 48rem) { .carousel__slide { flex-basis: 62%; } }
 .film--slide { aspect-ratio: 5 / 4; }
+.carousel--tall .carousel__slide { flex-basis: 72%; }
+@media (min-width: 40rem) { .carousel--tall .carousel__slide { flex-basis: 44%; } }
+@media (min-width: 64rem) { .carousel--tall .carousel__slide { flex-basis: 23%; } }
+.carousel--tall .film__label { top: calc(50% + 3rem); white-space: nowrap; }
 .film--slide .play-icon { width: 4rem; height: 4rem; }
 .carousel__nav { display: flex; align-items: center; justify-content: center; gap: var(--space-sm); margin-top: var(--space-sm); }
 .carousel__btn { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 1px solid var(--rule-on-dark); background: none; color: var(--bone); cursor: pointer; }
