@@ -30,7 +30,8 @@
     "categories": [
       "documentary",
       "brand-films",
-      "property"
+      "property",
+      "content-ads"
     ],
     "vimeo": "1190337593",
     "preview": "1194561249",
@@ -40,7 +41,54 @@
     "about": "A brand launch documentary made for Convivio in partnership with Kalio. It follows Daniela and her brother, fourth-generation chefs from Abruzzo, Italy, as they bring their family's table to Byron Bay: a long-awaited collaboration built on consistency, care and the belief that gathering around food is the deepest connection we have. Convivio is Latin for coming together around the table, and the film captures one evening at a Kalio residence where exceptional food, wine and conversation let people be fully present. A portrait of family, place and the kind of hospitality that keeps drawing people back.",
     "approach": "We sat each person from Convivio and Kalio down for an interview, drawing out Convivio's story through Daniela and Atilio, then captured the event itself as it unfolded across the evening. It was a pleasure to learn the family's history first-hand and to film a night that felt genuinely warm and alive, letting the conversations and the moments at the table lead the edit.",
     "impact": "The film supported Convivio's brand and business launch, introducing Daniela, Atilio and their family's story to a wider audience right as they opened their doors. Shot at one of the beautiful properties Kalio manages, it also showcased the kind of setting and experience that defines both brands, giving each a piece they could carry forward.",
-    "description": "Brand launch documentary for Convivio, hosted by Kalio. Cinematic brand film produced by Bryant Productions, a Byron Bay video production studio."
+    "description": "Brand launch documentary for Convivio, hosted by Kalio. Cinematic brand film produced by Bryant Productions, a Byron Bay video production studio.",
+    "socialCuts": [
+      {
+        "vimeo": "1257321686/85e41b482d",
+        "title": "Reel 1",
+        "still": "convivio-kalio-social-1.jpg"
+      },
+      {
+        "vimeo": "1257320253/8ed65ed8d1",
+        "title": "Reel 2",
+        "still": "convivio-kalio-social-2.jpg"
+      },
+      {
+        "vimeo": "1257319957/40d9a959d0",
+        "title": "Reel 3",
+        "still": "convivio-kalio-social-3.jpg"
+      },
+      {
+        "vimeo": "1257319205/d109a218ea",
+        "title": "Reel 4",
+        "still": "convivio-kalio-social-4.jpg"
+      },
+      {
+        "vimeo": "1257319159/9cddcbb54f",
+        "title": "Reel 5",
+        "still": "convivio-kalio-social-5.jpg"
+      },
+      {
+        "vimeo": "1257316046/0461779d8b",
+        "title": "Reel 6",
+        "still": "convivio-kalio-social-6.jpg"
+      },
+      {
+        "vimeo": "1257316045/e002657a18",
+        "title": "Reel 7",
+        "still": "convivio-kalio-social-7.jpg"
+      },
+      {
+        "vimeo": "1257316044/6899742957",
+        "title": "Reel 8",
+        "still": "convivio-kalio-social-8.jpg"
+      },
+      {
+        "vimeo": "1257316047/7378038e3d",
+        "title": "Reel 9",
+        "still": "convivio-kalio-social-9.jpg"
+      }
+    ]
   },
   {
     "slug": "good-old-days",
