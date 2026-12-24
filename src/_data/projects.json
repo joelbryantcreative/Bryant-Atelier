@@ -104,7 +104,8 @@
     "year": "2025",
     "type": "Brand Film / Commercial",
     "categories": [
-      "brand-films"
+      "brand-films",
+      "content-ads"
     ],
     "vimeo": "1078502850",
     "preview": "1194555277",
@@ -114,7 +115,14 @@
     "about": "A commercial brand film for Bytropic Nutrition, made to anchor a campaign across social media, a hero film and website visuals. Built around the Byron Bay lifestyle, it places the product inside the everyday rhythm of the coast: the kitchen, the car, the surf and the water.",
     "approach": "Pre-production followed by two shoots across two days. The first was an indoor day for the kitchen scenes and product close-ups; the second was a beach day for the car, surfing and underwater scenes. Throughout, we worked closely with the talent to capture the ideal Byron Bay lifestyle the product lives in.",
     "impact": "Two days of filming gave Bytropic a versatile library of assets from a single production: a hero film, cut-downs for the social media campaign and stills and visuals for the website. One cohesive look, ready to carry the brand across every channel.",
-    "description": "Brand film for Bytropic Nutrition by Bryant Productions, a Byron Bay cinematic film studio. Brand films for health, wellness and lifestyle brands across Australia."
+    "description": "Brand film for Bytropic Nutrition by Bryant Productions, a Byron Bay cinematic film studio. Brand films for health, wellness and lifestyle brands across Australia.",
+    "socialCuts": [
+      {
+        "vimeo": "1257307210/9e9e0a7f37",
+        "title": "Reel",
+        "still": "bytropic-nutrition-social-1.jpg"
+      }
+    ]
   },
   {
     "slug": "caravana-sun-party-in-the-paddock",
