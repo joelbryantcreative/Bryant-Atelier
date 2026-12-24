@@ -411,6 +411,47 @@
     ]
   },
   {
+    "slug": "marine-co",
+    "title": "Marine Co",
+    "client": "Marine Co",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "marine-co.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR MARINE CO]",
+    "approach": "[ADD APPROACH COPY FOR MARINE CO]",
+    "impact": "[ADD IMPACT COPY FOR MARINE CO]",
+    "placeholderCopy": true,
+    "description": "Marine Co: short-form social videos by Bryant Productions.",
+    "carouselRatio": "9 / 16",
+    "carouselLayout": "tall",
+    "carousel": [
+      {
+        "vimeo": "1257570683/5523accc1e",
+        "title": "Reel 1",
+        "still": "marine-co-1.jpg"
+      },
+      {
+        "vimeo": "1257570496/d8ea7e02c6",
+        "title": "Reel 2",
+        "still": "marine-co-2.jpg"
+      },
+      {
+        "vimeo": "1257570644/e4d0f4ab73",
+        "title": "Reel 3",
+        "still": "marine-co-3.jpg"
+      },
+      {
+        "vimeo": "1257570715/2a2ce7d588",
+        "title": "Reel 4",
+        "still": "marine-co-4.jpg"
+      }
+    ]
+  },
+  {
     "slug": "we-forest-earth",
     "title": "We Forest Earth",
     "client": "We Forest Earth",
@@ -844,23 +885,6 @@
     "impact": "[ADD IMPACT COPY FOR BEN HANDLER]",
     "placeholderCopy": true,
     "description": "Ben Handler: short-form social videos by Bryant Productions."
-  },
-  {
-    "slug": "marine-co",
-    "title": "Marine Co",
-    "client": "Marine Co",
-    "year": "[ADD YEAR]",
-    "type": "Short-form Social Content",
-    "categories": [
-      "content-ads"
-    ],
-    "still": "placeholder-short-form.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR MARINE CO]",
-    "approach": "[ADD APPROACH COPY FOR MARINE CO]",
-    "impact": "[ADD IMPACT COPY FOR MARINE CO]",
-    "placeholderCopy": true,
-    "description": "Marine Co: short-form social videos by Bryant Productions."
   },
   {
     "slug": "feel-good-inc",
