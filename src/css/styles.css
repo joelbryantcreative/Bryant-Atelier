@@ -609,6 +609,7 @@ body.nav-open .mobile-nav { opacity: 1; visibility: visible; transform: none; tr
 .project-bar { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; padding-block: 1rem; font-size: var(--fs-small); color: var(--muted-on-dark); border-bottom: 1px solid var(--rule-on-dark); margin-top: var(--header-h); }
 .project-bar strong { color: var(--bone); font-weight: 500; }
 .project-title { padding-block: var(--space-xl) var(--space-lg); display: grid; gap: var(--space-sm); }
+.project-title .text-link { justify-self: start; }
 .project-title h1 { font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: var(--fs-h2); letter-spacing: -0.03em; }
 .project-body { display: grid; gap: var(--space-lg); padding-bottom: var(--space-xl); }
 @media (min-width: 56rem) { .project-body { grid-template-columns: 1fr 1fr; gap: var(--space-xl); } }

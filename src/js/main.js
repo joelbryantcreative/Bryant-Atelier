@@ -284,7 +284,7 @@
       });
       items.forEach(function (el) {
         var cats = (el.getAttribute("data-cats") || "").split(" ");
-        el.hidden = key !== "all" && cats.indexOf(key) === -1;
+        el.hidden = key === "all" ? el.hasAttribute("data-filter-only") : cats.indexOf(key) === -1;
       });
       groups.forEach(function (g) {
         g.hidden = !g.querySelector("[data-cats]:not([hidden])");

@@ -10,4 +10,7 @@ eleventyExcludeFromCollections: true
 {%- for p in visibleProjects %}
   <url><loc>{{ ("/work/" + p.slug + "/") | absUrl(site.url) }}</loc></url>
 {%- endfor %}
+{%- for p in socialProjects %}
+  <url><loc>{{ ("/work/" + p.slug + "/social/") | absUrl(site.url) }}</loc></url>
+{%- endfor %}
 </urlset>

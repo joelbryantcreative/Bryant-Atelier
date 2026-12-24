@@ -1,0 +1,34 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: socialProjects
+  size: 1
+  alias: p
+permalink: "/work/{{ p.slug }}/social/"
+headerSolid: true
+eleventyComputed:
+  title: "{{ p.title }}, Short-form & Ads"
+  ogTitle: "{{ p.title }} social cuts | Bryant Productions"
+  description: "{{ p.title }}: short-form social cuts by Bryant Productions."
+  ogImage: "/assets/og/{{ p.slug }}.jpg"
+---
+<div class="on-dark">
+  <div class="container">
+    <div class="project-bar">
+      <span>Client: <strong>{{ p.client | flags | safe }}</strong></span>
+      <span>Project: <strong>{{ p.title }}</strong></span>
+      {%- if p.year %}<span>Year: <strong>{{ p.year | flags | safe }}</strong></span>{% endif %}
+    </div>
+    <div class="project-title">
+      <h1>{{ p.title }}</h1>
+      <p class="muted">Short-form &amp; Ads · {{ p.socialCuts.length }} {{ "reel" if p.socialCuts.length == 1 else "reels" }}</p>
+      <a class="text-link" href="/work/{{ p.slug }}/">Watch the full {{ "documentary" if p.categories[0] == "documentary" else "film" }} <span class="btn__arrow" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+  <section class="container" aria-label="{{ p.title }} social cuts" style="padding-bottom: var(--space-xl)">
+    {% include "partials/social-carousel.njk" %}
+  </section>
+  <div class="container" style="padding-bottom: var(--space-xl)">
+    <a class="text-link" href="/work/?type=content-ads"><span class="btn__arrow" aria-hidden="true">&larr;</span> All short-form &amp; ads</a>
+  </div>
+</div>

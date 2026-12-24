@@ -1,0 +1,21 @@
+{#- expects: p (project with socialCuts) -#}
+    <div class="carousel carousel--tall" data-carousel>
+      <div class="carousel__track" role="region" aria-roledescription="carousel" aria-label="{{ p.title }} social cuts, {{ p.socialCuts.length }} videos" tabindex="0" data-track>
+        {%- for s in p.socialCuts %}
+        <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label="{{ loop.index }} of {{ p.socialCuts.length }}">
+          <div class="film film--slide" style="aspect-ratio: 9 / 16" data-film="{{ s.vimeo }}" data-title="{{ p.title }}, {{ s.title }}">
+            <button class="film__btn" type="button" aria-label="Play {{ p.title }}, {{ s.title }}">
+              {% picture "work/" + s.still, "", "(min-width: 64rem) 280px, 72vw", [400, 800] %}
+              <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
+              <span class="film__label" aria-hidden="true">{{ s.title }}</span>
+            </button>
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+      <div class="carousel__nav"{% if p.socialCuts.length < 2 %} hidden{% endif %}>
+        <button type="button" class="carousel__btn" data-prev aria-label="Previous video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span class="carousel__count" aria-live="polite" data-count>1 / {{ p.socialCuts.length }}</span>
+        <button type="button" class="carousel__btn" data-next aria-label="Next video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>

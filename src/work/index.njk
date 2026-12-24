@@ -25,7 +25,8 @@ preconnectVimeo: true
   <h2 id="films-h" class="visually-hidden">Films</h2>
   <div class="work-grid work-grid--3">
     {%- for p in projects | visible %}
-    {% include "partials/work-tile.njk" %}
+    {% set social = false %}{% include "partials/work-tile.njk" %}
+    {%- if p.socialCuts %}{% set social = true %}{% include "partials/work-tile.njk" %}{% set social = false %}{% endif %}
     {%- endfor %}
   </div>
 </section>
