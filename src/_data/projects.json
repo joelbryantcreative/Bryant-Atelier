@@ -452,6 +452,32 @@
     ]
   },
   {
+    "slug": "wash-bloc",
+    "title": "Wash Bloc",
+    "client": "Wash Bloc",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "wash-bloc.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR WASH BLOC]",
+    "approach": "[ADD APPROACH COPY FOR WASH BLOC]",
+    "impact": "[ADD IMPACT COPY FOR WASH BLOC]",
+    "placeholderCopy": true,
+    "description": "Wash Bloc: short-form social videos by Bryant Productions.",
+    "carouselRatio": "9 / 16",
+    "carouselLayout": "tall",
+    "carousel": [
+      {
+        "vimeo": "1257570899/59d0ca570b",
+        "title": "Reel",
+        "still": "wash-bloc-1.jpg"
+      }
+    ]
+  },
+  {
     "slug": "we-forest-earth",
     "title": "We Forest Earth",
     "client": "We Forest Earth",
@@ -936,22 +962,5 @@
     "impact": "[ADD IMPACT COPY FOR TORRAS]",
     "placeholderCopy": true,
     "description": "Torras: short-form social videos by Bryant Productions."
-  },
-  {
-    "slug": "wash-bloc",
-    "title": "Wash Bloc",
-    "client": "Wash Bloc",
-    "year": "[ADD YEAR]",
-    "type": "Short-form Social Content",
-    "categories": [
-      "content-ads"
-    ],
-    "still": "placeholder-short-form.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR WASH BLOC]",
-    "approach": "[ADD APPROACH COPY FOR WASH BLOC]",
-    "impact": "[ADD IMPACT COPY FOR WASH BLOC]",
-    "placeholderCopy": true,
-    "description": "Wash Bloc: short-form social videos by Bryant Productions."
   }
 ]
