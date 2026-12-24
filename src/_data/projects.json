@@ -675,6 +675,32 @@
     ]
   },
   {
+    "slug": "okeanos",
+    "title": "Okeanos",
+    "client": "Okeanos",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "okeanos.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR OKEANOS]",
+    "approach": "[ADD APPROACH COPY FOR OKEANOS]",
+    "impact": "[ADD IMPACT COPY FOR OKEANOS]",
+    "placeholderCopy": true,
+    "description": "Okeanos: short-form social videos by Bryant Productions.",
+    "carouselRatio": "9 / 16",
+    "carouselLayout": "tall",
+    "carousel": [
+      {
+        "vimeo": "1257730469/99ec536c6b",
+        "title": "Reel",
+        "still": "okeanos-1.jpg"
+      }
+    ]
+  },
+  {
     "slug": "we-forest-earth",
     "title": "We Forest Earth",
     "client": "We Forest Earth",
