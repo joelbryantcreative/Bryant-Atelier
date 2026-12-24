@@ -61,6 +61,8 @@ Nothing here has been deployed and no DNS has been changed.
 | `/work/:slug.html` | `/work/:slug/` |
 | `/index.html` | `/` |
 | `/originals/` | `/work/` |
+| `/work/nt-series/` | `/work/the-last-frontier/` |
+| `/work/nt-series` | `/work/the-last-frontier/` |
 | `/originals` | `/work/` |
 | `/public/images/og-image.jpg` | `/assets/og/og-default.jpg` |
 

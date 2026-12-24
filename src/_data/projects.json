@@ -212,8 +212,8 @@
     "description": "Higher Ground Byron Bay event aftermovie by Bryant Productions."
   },
   {
-    "slug": "nt-series",
-    "title": "NT Series",
+    "slug": "the-last-frontier",
+    "title": "The Last Frontier",
     "client": "Jamie Vogler",
     "year": "[ADD YEAR]",
     "type": "Adventure Docuseries",
@@ -222,11 +222,11 @@
     ],
     "still": "nt-series-1.jpg",
     "frames": 0,
-    "about": "[ADD ABOUT COPY FOR NT SERIES]",
-    "approach": "[ADD APPROACH COPY FOR NT SERIES]",
-    "impact": "[ADD IMPACT COPY FOR NT SERIES]",
+    "about": "[ADD ABOUT COPY FOR THE LAST FRONTIER]",
+    "approach": "[ADD APPROACH COPY FOR THE LAST FRONTIER]",
+    "impact": "[ADD IMPACT COPY FOR THE LAST FRONTIER]",
     "placeholderCopy": true,
-    "description": "NT Series: a five-episode YouTube adventure series for Jamie Vogler, filmed by Bryant Productions.",
+    "description": "The Last Frontier: a five-episode adventure docuseries for Jamie Vogler, filmed by Bryant Productions.",
     "carouselRatio": "16 / 9",
     "carousel": [
       {
