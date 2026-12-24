@@ -314,6 +314,67 @@
     "description": "Huckberry: short-form social videos by Bryant Productions."
   },
   {
+    "slug": "xanto",
+    "title": "Xanto",
+    "client": "Xanto",
+    "year": "[ADD YEAR]",
+    "type": "Short-form Social Content",
+    "categories": [
+      "content-ads"
+    ],
+    "still": "xanto.jpg",
+    "frames": 0,
+    "about": "[ADD ABOUT COPY FOR XANTO]",
+    "approach": "[ADD APPROACH COPY FOR XANTO]",
+    "impact": "[ADD IMPACT COPY FOR XANTO]",
+    "placeholderCopy": true,
+    "description": "Xanto: short-form social videos by Bryant Productions.",
+    "carouselRatio": "9 / 16",
+    "carouselLayout": "tall",
+    "carousel": [
+      {
+        "vimeo": "1257310869/8ab7901ca0",
+        "title": "Reel 1",
+        "still": "xanto-1.jpg"
+      },
+      {
+        "vimeo": "1257310866/9d636a9b2d",
+        "title": "Reel 2",
+        "still": "xanto-2.jpg"
+      },
+      {
+        "vimeo": "1257310735/8c212cd293",
+        "title": "Reel 3",
+        "still": "xanto-3.jpg"
+      },
+      {
+        "vimeo": "1257310704/52b69b05a8",
+        "title": "Reel 4",
+        "still": "xanto-4.jpg"
+      },
+      {
+        "vimeo": "1257310135/d84c190826",
+        "title": "Reel 5",
+        "still": "xanto-5.jpg"
+      },
+      {
+        "vimeo": "1257310133/b09144b578",
+        "title": "Reel 6",
+        "still": "xanto-6.jpg"
+      },
+      {
+        "vimeo": "1257310134/a6feb48893",
+        "title": "Reel 7",
+        "still": "xanto-7.jpg"
+      },
+      {
+        "vimeo": "1257310132/cdf0d57d9d",
+        "title": "Reel 8",
+        "still": "xanto-8.jpg"
+      }
+    ]
+  },
+  {
     "slug": "we-forest-earth",
     "title": "We Forest Earth",
     "client": "We Forest Earth",
@@ -730,23 +791,6 @@
     "approach": "[ADD APPROACH COPY FOR GRÜN RESORT]",
     "impact": "[ADD IMPACT COPY FOR GRÜN RESORT]",
     "placeholderCopy": true
-  },
-  {
-    "slug": "xanto",
-    "title": "Xanto",
-    "client": "Xanto",
-    "year": "[ADD YEAR]",
-    "type": "Short-form Social Content",
-    "categories": [
-      "content-ads"
-    ],
-    "still": "placeholder-short-form.jpg",
-    "frames": 0,
-    "about": "[ADD ABOUT COPY FOR XANTO]",
-    "approach": "[ADD APPROACH COPY FOR XANTO]",
-    "impact": "[ADD IMPACT COPY FOR XANTO]",
-    "placeholderCopy": true,
-    "description": "Xanto: short-form social videos by Bryant Productions."
   },
   {
     "slug": "ben-handler",
