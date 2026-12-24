@@ -1,7 +1,11 @@
 import Image from "@11ty/eleventy-img";
 import path from "node:path";
+import { cpSync, mkdirSync } from "node:fs";
 
 const IMG_SRC = "src/_img";
+// Processed images live in a cache folder that Vercel keeps between builds (it caches
+// node_modules), so only new or changed images are resized. They're copied into _site at the end.
+const IMG_CACHE = "node_modules/.cache/bp-img/";
 
 const pending = [];
 // Kick off generation (awaited at the end of the build) and return metadata synchronously,
@@ -18,7 +22,7 @@ function picture(src, alt, sizes = "100vw", widths = [480, 800, 1200, 1920], opt
   const meta = imageMeta(src, {
     widths,
     formats: ["avif", "webp", "jpeg"],
-    outputDir: "_site/img/",
+    outputDir: IMG_CACHE,
     urlPath: "/img/",
     sharpAvifOptions: { quality: 55 },
     sharpWebpOptions: { quality: 72 },
@@ -39,7 +43,7 @@ function imageUrl(src, width = 1600, format = "jpeg") {
   const meta = imageMeta(src, {
     widths: [width],
     formats: [format],
-    outputDir: "_site/img/",
+    outputDir: IMG_CACHE,
     urlPath: "/img/",
     sharpJpegOptions: { quality: 78, progressive: true },
     sharpWebpOptions: { quality: 74 },
@@ -64,7 +68,11 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addShortcode("picture", picture);
   eleventyConfig.addShortcode("imageUrl", imageUrl);
-  eleventyConfig.on("eleventy.after", async () => { await Promise.all(pending.splice(0)); });
+  eleventyConfig.on("eleventy.after", async () => {
+    await Promise.all(pending.splice(0));
+    mkdirSync(IMG_CACHE, { recursive: true });
+    cpSync(IMG_CACHE, "_site/img/", { recursive: true });
+  });
 
   // Visible review markers so nothing unapproved ships unnoticed.
   eleventyConfig.addShortcode("draft", () => `<span class="flag flag--draft">Draft</span>`);
