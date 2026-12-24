@@ -405,7 +405,8 @@
     "approach": "[ADD APPROACH COPY FOR HUCKBERRY]",
     "impact": "[ADD IMPACT COPY FOR HUCKBERRY]",
     "placeholderCopy": true,
-    "description": "Huckberry: short-form social videos by Bryant Productions."
+    "description": "Huckberry: short-form social videos by Bryant Productions.",
+    "reelStill": "huckberry-1.jpg"
   },
   {
     "slug": "xanto",
@@ -466,7 +467,8 @@
         "title": "Reel 8",
         "still": "xanto-8.jpg"
       }
-    ]
+    ],
+    "reelStill": "xanto-3.jpg"
   },
   {
     "slug": "tucann",
@@ -502,7 +504,8 @@
         "title": "Reel 3",
         "still": "tucann-3.jpg"
       }
-    ]
+    ],
+    "reelStill": "tucann-2.jpg"
   },
   {
     "slug": "marine-co",
@@ -543,7 +546,8 @@
         "title": "Reel 4",
         "still": "marine-co-4.jpg"
       }
-    ]
+    ],
+    "reelStill": "marine-co-1.jpg"
   },
   {
     "slug": "wash-bloc",
@@ -646,7 +650,8 @@
         "title": "Reel 6",
         "still": "feel-good-inc-6.jpg"
       }
-    ]
+    ],
+    "reelStill": "feel-good-inc-5.jpg"
   },
   {
     "slug": "byron-bay-van-fitouts",
@@ -1141,6 +1146,7 @@
     "approach": "[ADD APPROACH COPY FOR BEN HANDLER]",
     "impact": "[ADD IMPACT COPY FOR BEN HANDLER]",
     "placeholderCopy": true,
-    "description": "Ben Handler: short-form social videos by Bryant Productions."
+    "description": "Ben Handler: short-form social videos by Bryant Productions.",
+    "hidden": true
   }
 ]
