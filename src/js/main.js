@@ -300,7 +300,7 @@
       var count = document.querySelector("[data-filter-count]");
       if (count) {
         var n = Array.prototype.filter.call(items, function (el) { return !el.hidden; }).length;
-        count.textContent = n + (n === 1 ? " piece" : " pieces");
+        count.textContent = n + (n === 1 ? " project" : " projects");
       }
       if (push) {
         var url = new URL(window.location.href);
