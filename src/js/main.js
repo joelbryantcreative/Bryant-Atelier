@@ -284,6 +284,12 @@
       filterBar.querySelectorAll("button").forEach(function (b) {
         b.setAttribute("aria-pressed", String(b.getAttribute("data-filter") === key));
       });
+      // Keep the chosen pill in view when the row scrolls sideways (phones).
+      var on = filterBar.querySelector('[aria-pressed="true"]');
+      if (on && filterBar.scrollWidth > filterBar.clientWidth) {
+        var left = on.offsetLeft - (filterBar.clientWidth - on.offsetWidth) / 2;
+        filterBar.scrollTo({ left: Math.max(0, left), behavior: push ? "smooth" : "auto" });
+      }
       items.forEach(function (el) {
         var cats = (el.getAttribute("data-cats") || "").split(" ");
         el.hidden = key === "all" ? el.hasAttribute("data-filter-only") : cats.indexOf(key) === -1;
