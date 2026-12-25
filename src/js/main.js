@@ -280,7 +280,7 @@
       }
       sorted.forEach(function (el) { el.parentNode.appendChild(el); });
       // Short-form shows phone-shaped tiles.
-      document.querySelectorAll(".work-grid").forEach(function (g) { g.classList.toggle("is-tall", key === "content-ads"); });
+      document.querySelectorAll(".work-grid:not(.work-grid--strip)").forEach(function (g) { g.classList.toggle("is-tall", key === "content-ads"); });
       filterBar.querySelectorAll("button").forEach(function (b) {
         b.setAttribute("aria-pressed", String(b.getAttribute("data-filter") === key));
       });
@@ -292,6 +292,7 @@
       }
       items.forEach(function (el) {
         var cats = (el.getAttribute("data-cats") || "").split(" ");
+        if (el.hasAttribute("data-all-only")) { el.hidden = key !== "all"; return; }
         el.hidden = key === "all" ? el.hasAttribute("data-filter-only") : cats.indexOf(key) === -1;
       });
       groups.forEach(function (g) {
@@ -299,7 +300,10 @@
       });
       var count = document.querySelector("[data-filter-count]");
       if (count) {
-        var n = Array.prototype.filter.call(items, function (el) { return !el.hidden; }).length;
+        var n = 0;
+        Array.prototype.forEach.call(items, function (el) {
+          if (!el.hidden) n += el.hasAttribute("data-all-only") ? el.querySelectorAll(".work-card").length : 1;
+        });
         count.textContent = n + (n === 1 ? " project" : " projects");
       }
       if (push) {

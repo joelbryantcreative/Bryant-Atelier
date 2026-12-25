@@ -1,10 +1,13 @@
 {#- expects: p (project) -#}
 {#- social: true renders the reels tile, shown only under Short-form & Ads -#}
-{%- if social %}
+{#- strip: true renders a tall tile inside the All view's short-form block (no filter data) -#}
+{%- if strip %}
+<a class="work-card" href="/work/{{ p.slug }}/">
+{%- elif social %}
 <a class="work-card" href="/work/{{ p.slug }}/social/" data-slug="{{ p.slug }}" data-cats="content-ads" data-filter-only hidden>
 {%- else %}
 {%- set cats = [] %}{% for c in p.categories %}{% if not (p.socialCuts and c == "content-ads") %}{% set cats = (cats.push(c), cats) %}{% endif %}{% endfor %}
-<a class="work-card" href="/work/{{ p.slug }}/" data-slug="{{ p.slug }}" {% if p.preview %}data-preview="{{ p.preview }}"{% endif %} data-cats="{{ cats | join(' ') }}">
+<a class="work-card" href="/work/{{ p.slug }}/" data-slug="{{ p.slug }}" {% if p.preview %}data-preview="{{ p.preview }}"{% endif %} data-cats="{{ cats | join(' ') }}"{% if p.categories[0] == "content-ads" %} data-filter-only hidden{% endif %}>
 {%- endif %}
   <span class="work-card__still">{% picture "work/" + (p.slug + "-social.jpg" if social else p.still), "", "(min-width: 64rem) 34vw, (min-width: 40rem) 50vw, 100vw", [480, 800, 1200] %}</span>
   {%- if social %}{% set tall = p.socialStill or p.socialCuts[0].still %}{% elif "content-ads" in p.categories and p.carousel %}{% set tall = p.reelStill or p.carousel[0].still %}{% else %}{% set tall = false %}{% endif %}

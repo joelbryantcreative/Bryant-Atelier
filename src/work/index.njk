@@ -24,8 +24,18 @@ preconnectVimeo: true
 <section class="on-dark" aria-labelledby="films-h" data-filter-group>
   <h2 id="films-h" class="visually-hidden">Films</h2>
   <div class="work-grid work-grid--3">
+    {%- set stripDone = false %}
     {%- for p in projects | visible %}
-    {% set social = false %}{% include "partials/work-tile.njk" %}
+    {%- if p.categories[0] == "content-ads" and not stripDone %}{% set stripDone = true %}
+    <div class="work-strip" data-cats="" data-all-only>
+      <div class="work-grid work-grid--strip is-tall">
+        {%- set social = false %}{% set strip = true %}
+        {%- for slug in filterOrder["content-ads"] %}{% for q in projects | visible %}{% if q.slug == slug and q.categories[0] == "content-ads" %}{% set p0 = p %}{% set p = q %}{% include "partials/work-tile.njk" %}{% set p = p0 %}{% endif %}{% endfor %}{% endfor %}
+        {%- set strip = false %}
+      </div>
+    </div>
+    {%- endif %}
+    {% set social = false %}{% set strip = false %}{% include "partials/work-tile.njk" %}
     {%- if p.socialCuts %}{% set social = true %}{% include "partials/work-tile.njk" %}{% set social = false %}{% endif %}
     {%- endfor %}
   </div>
