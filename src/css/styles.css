@@ -1077,7 +1077,12 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 .bg-video--cover-wide { width: 100%; height: auto; aspect-ratio: 16 / 9; min-height: 100%; }
 .bg-video--cover-tall { width: 100%; height: auto; aspect-ratio: 9 / 16; }
 
-/* About: portrait plus a row of three smaller photos (placeholders until supplied) */
-.about__collage { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; width: 100%; }
-.about__collage-tile { aspect-ratio: 1 / 1; padding: 0.5rem; border-radius: 1rem; }
-.about__collage-tile .flag { font-size: 0.5625rem; }
+/* About: portrait with two smaller photos overlapping its right edge */
+.about__photo--collage { position: relative; display: block; justify-items: start; max-width: 34rem; padding: 2.5rem 0; }
+.about__photo--collage > picture { width: 76%; margin: 0; }
+.about__inset { position: absolute; right: 0; width: 46%; aspect-ratio: 4 / 3; padding: 0.5rem; border-radius: 1rem; border: 0.375rem solid var(--bone); outline: 1px dashed rgba(20, 20, 20, 0.35); outline-offset: -0.375rem; box-shadow: 0 1.25rem 2.5rem -1rem rgba(20, 20, 20, 0.35); overflow: hidden; }
+.about__inset--top { top: 0; }
+.about__inset.photo-placeholder { background-color: #e9e5dc; }
+.about__inset--bottom { bottom: 0; right: 8%; }
+.about__inset img, .about__inset picture { width: 100%; height: 100%; object-fit: cover; display: block; }
+.about__inset .flag { font-size: 0.5625rem; }
