@@ -632,7 +632,7 @@ body.nav-open .mobile-nav { opacity: 1; visibility: visible; transform: none; tr
 .page-head h1 { font-size: var(--fs-h2); max-width: 18ch; margin-top: var(--space-sm); }
 .page-head .lede { margin-top: var(--space-md); }
 @media (max-width: 39.99rem) {
-  .page-head { padding-top: calc(var(--header-h) + 2rem); padding-bottom: 2rem; }
+  .page-head { padding-top: calc(var(--header-h) + 1.25rem); padding-bottom: 2rem; }
   .page-head .subhead { margin-top: 2rem; }
 }
 
