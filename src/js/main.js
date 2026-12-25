@@ -279,6 +279,12 @@
         sorted.sort(function (a, b) { return rank(a) - rank(b) || original.indexOf(a) - original.indexOf(b); });
       }
       sorted.forEach(function (el) { el.parentNode.appendChild(el); });
+      // Short-form gets its own intro line under the heading.
+      var lede = document.querySelector("[data-filter-lede]");
+      if (lede) {
+        if (!lede.hasAttribute("data-lede-default")) lede.setAttribute("data-lede-default", lede.textContent);
+        lede.textContent = lede.getAttribute("data-lede-" + key) || lede.getAttribute("data-lede-default");
+      }
       // Short-form shows phone-shaped tiles.
       document.querySelectorAll(".work-grid:not(.work-grid--strip)").forEach(function (g) { g.classList.toggle("is-tall", key === "content-ads"); });
       filterBar.querySelectorAll("button").forEach(function (b) {
