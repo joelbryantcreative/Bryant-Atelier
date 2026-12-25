@@ -1076,3 +1076,8 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 }
 .bg-video--cover-wide { width: 100%; height: auto; aspect-ratio: 16 / 9; min-height: 100%; }
 .bg-video--cover-tall { width: 100%; height: auto; aspect-ratio: 9 / 16; }
+
+/* About: portrait plus a row of three smaller photos (placeholders until supplied) */
+.about__collage { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; width: 100%; }
+.about__collage-tile { aspect-ratio: 1 / 1; padding: 0.5rem; border-radius: 1rem; }
+.about__collage-tile .flag { font-size: 0.5625rem; }
