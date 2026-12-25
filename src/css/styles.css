@@ -1013,6 +1013,8 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 .bg-video { max-width: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); border: 0; pointer-events: none; opacity: 0; transition: opacity 0.8s var(--ease); }
 .bg-video--wide { width: 100%; height: 100%; }        /* 16:9 into 16:9 */
 .bg-video--wide45 { width: 222.3%; height: 100%; }    /* 16:9 into a 4:5 tile */
+.bg-video--wide34 { width: 237.1%; height: 100%; }    /* 16:9 into a 3:4 tile */
+.bg-video--tall34 { width: 100%; height: 133.4%; }    /* 9:16 into a 3:4 tile */
 .bg-video--tall { width: 100%; height: 316.1%; }      /* 9:16 into 16:9 */
 .bg-video--fill { width: 122%; height: 100%; }        /* 9:16 into the taller phone screen */
 .bg-video.is-ready { opacity: 1; }
@@ -1027,6 +1029,11 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 .svc-tile__media--duo .phone::after { top: 0.7rem; height: 0.5rem; }
 .svc-tile__media--duo .phone__screen { border-radius: 1.3rem; }
 .svc-more { margin-top: var(--space-lg); }
+/* Four services in one row: tall 3:4 cards, 2 x 2 on phones */
+.svc-tiles--4 { grid-template-columns: repeat(2, 1fr); gap: 2rem 1rem; }
+@media (min-width: 64rem) { .svc-tiles--4 { grid-template-columns: repeat(4, 1fr); gap: 2.5rem 1.25rem; } }
+.svc-tiles--4 .svc-tile__media { aspect-ratio: 3 / 4; }
+@media (max-width: 39.99rem) { .svc-tiles--4 .svc-tile__name { font-size: 1.125rem; } .svc-tiles--4 .svc-tile__line { font-size: 0.875rem; } }
 .svc-tile__media--phone { background: transparent; overflow: visible; aspect-ratio: 18 / 19.5; }
 .phone { position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); aspect-ratio: 9 / 19.5; padding: 0.45rem; border-radius: 2.4rem; background: #141413; box-shadow: 0 1.25rem 2.5rem -1rem rgba(20, 20, 20, 0.45); }
 .phone::after { content: ""; position: absolute; top: 1rem; left: 50%; width: 28%; height: 0.75rem; transform: translateX(-50%); border-radius: 1rem; background: #141413; z-index: 2; }
