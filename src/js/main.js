@@ -308,9 +308,29 @@
         history.replaceState(null, "", url);
       }
     };
+    // Phones: the filter row sticks under the header. Mark it when stuck, and
+    // jump back to the top of the grid when the filter changes mid-scroll.
+    var stickyBar = document.querySelector("[data-filter-bar]");
+    var isStuck = function () {
+      if (!stickyBar || getComputedStyle(stickyBar).position !== "sticky") return false;
+      var next = stickyBar.nextElementSibling;
+      return next && next.getBoundingClientRect().top < stickyBar.getBoundingClientRect().bottom + 1;
+    };
+    if (stickyBar) {
+      var markStuck = function () { stickyBar.classList.toggle("is-stuck", isStuck()); };
+      window.addEventListener("scroll", markStuck, { passive: true });
+      markStuck();
+    }
     filterBar.addEventListener("click", function (e) {
       var b = e.target.closest("button[data-filter]");
-      if (b) applyFilter(b.getAttribute("data-filter"), true);
+      if (!b) return;
+      var stuck = isStuck();
+      applyFilter(b.getAttribute("data-filter"), true);
+      if (stuck) {
+        var grid = stickyBar.nextElementSibling;
+        var y = grid.getBoundingClientRect().top + window.scrollY - stickyBar.getBoundingClientRect().bottom;
+        window.scrollTo({ top: y, behavior: reduceMotion ? "auto" : "smooth" });
+      }
     });
     var initial = new URLSearchParams(window.location.search).get("type");
     var valid = filterBar.querySelector('[data-filter="' + initial + '"]');

@@ -635,6 +635,20 @@ body.nav-open .mobile-nav { opacity: 1; visibility: visible; transform: none; tr
   .page-head { padding-top: calc(var(--header-h) + 2rem); padding-bottom: 2rem; }
   .page-head .subhead { margin-top: 2rem; }
 }
+/* Work page: the filter row sits outside the header so it can stick on phones */
+.page-head--flush { padding-bottom: 0; }
+.filter-bar { padding-bottom: var(--space-xl); }
+.filter-bar .subhead { margin-bottom: 0; }
+@media (max-width: 39.99rem) {
+  .filter-bar {
+    position: sticky; top: var(--header-h); z-index: 40;
+    margin-top: 1.25rem; margin-bottom: 1rem; padding-block: 0.75rem;
+    background: rgba(20, 20, 20, 0.88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    border-bottom: 1px solid transparent; transition: border-color 0.3s var(--ease);
+  }
+  .filter-bar.is-stuck { border-bottom-color: var(--rule-on-dark); }
+  .filter-bar .subhead { margin-top: 0; gap: 0.5rem; }
+}
 
 /* Project page */
 .project-bar { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; padding-block: 1rem; font-size: var(--fs-small); color: var(--muted-on-dark); border-bottom: 1px solid var(--rule-on-dark); margin-top: var(--header-h); }

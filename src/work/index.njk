@@ -4,12 +4,17 @@ title: Work
 description: "Brand films, documentary and short-form content and ads by Bryant Productions, a Byron Bay video production studio working across the Northern Rivers and Gold Coast."
 preconnectVimeo: true
 ---
-<header class="page-head on-dark">
+<header class="page-head page-head--flush on-dark">
   <div class="container">
     <span class="eyebrow">Work</span>
     <h1>Visual stories that deliver results.</h1>
     <p class="lede muted">Brand work and documentary, often blended. Short-form videos crafted to capture attention, build trust, and convert viewers into customers.</p>
-    <div class="subhead" style="margin-bottom: 0">
+  </div>
+</header>
+
+<div class="filter-bar on-dark" data-filter-bar>
+  <div class="container">
+    <div class="subhead">
       <div class="filters" role="group" aria-label="Filter work" data-filters data-orders='{{ filterOrder | dump }}'>
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         {%- for c in categories %}
@@ -19,7 +24,7 @@ preconnectVimeo: true
       <p class="muted" style="font-size: var(--fs-small)" aria-live="polite" data-filter-count></p>
     </div>
   </div>
-</header>
+</div>
 
 <section class="on-dark" aria-labelledby="films-h" data-filter-group>
   <h2 id="films-h" class="visually-hidden">Films</h2>
