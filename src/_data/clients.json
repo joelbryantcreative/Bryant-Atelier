@@ -7,6 +7,13 @@
   "displayH": 18
  },
  {
+  "name": "RUH Temple",
+  "file": "ruh-temple.webp",
+  "w": 241,
+  "h": 140,
+  "displayH": 32
+ },
+ {
   "name": "Ultimate Ears",
   "file": "ultimate-ears.webp",
   "w": 313,
