@@ -44,24 +44,27 @@ homeReels: [1, 3]
     </div>
     <ul class="svc-tiles" role="list">
       {%- for t in [
-        { "name": "Brand Films", "video": "1194572898", "ratio": "16:9", "line": "Hero films and founder portraits that tell your story.", "img": "work/service-brandfilm.jpg", "href": "/work/?type=brand-films" },
-        { "name": "Documentary", "video": "1194594095", "ratio": "16:9", "line": "Real people and real places, given the time they deserve.", "img": "work/service-brand.jpg", "href": "/work/?type=documentary" },
-        { "name": "Social Content", "video": "1198616064", "ratio": "9:16", "phone": true, "line": "Reels and short videos for your socials, as a one-off or monthly retainer.", "img": "work/service-content.webp", "href": "/work/?type=content-ads" },
-        { "name": "Ads", "video": "1198616005", "ratio": "9:16", "phone": true, "line": "Video ads made and managed for you, in front of the people most likely to buy.", "img": "reels/ad-1.webp", "href": "/work/?type=content-ads" }
+        { "name": "Brand Films", "video": "1194572898", "line": "Hero films and founder portraits that tell your story.", "img": "work/service-brandfilm.jpg", "href": "/work/?type=brand-films" },
+        { "name": "Documentary", "video": "1194594095", "line": "Real people and real places, given the time they deserve.", "img": "work/service-brand.jpg", "href": "/work/?type=documentary" },
+        { "name": "Short-form &amp; Ads", "duo": true, "line": "Reels, social content and ads, as a one-off or monthly retainer.", "href": "/work/?type=content-ads" }
       ] %}
       <li>
         <a class="svc-tile" href="{{ t.href }}">
-          {%- if t.phone %}
-          <span class="svc-tile__media svc-tile__media--phone"><span class="phone"><span class="phone__screen" data-bg-video="{{ t.video }}" data-ratio="fill">{% picture t.img, "", "(min-width: 40rem) 12rem, 40vw", [320, 640] %}</span></span></span>
+          {%- if t.duo %}
+          <span class="svc-tile__media svc-tile__media--duo">
+            <span class="phone"><span class="phone__screen" data-bg-video="1198616064" data-ratio="fill">{% picture "work/service-content.webp", "", "(min-width: 48rem) 10rem, 36vw", [320, 640] %}</span></span>
+            <span class="phone"><span class="phone__screen" data-bg-video="1198616005" data-ratio="fill">{% picture "reels/ad-1.webp", "", "(min-width: 48rem) 10rem, 36vw", [320, 640] %}</span></span>
+          </span>
           {%- else %}
-          <span class="svc-tile__media" data-bg-video="{{ t.video }}" data-ratio="{{ t.ratio }}">{% picture t.img, "", "(min-width: 40rem) 45vw, 100vw", [640, 1000, 1400] %}</span>
+          <span class="svc-tile__media" data-bg-video="{{ t.video }}" data-ratio="wide45">{% picture t.img, "", "(min-width: 48rem) 30vw, 100vw", [640, 1000] %}</span>
           {%- endif %}
-          <span class="svc-tile__name">{{ t.name }} <span class="btn__arrow" aria-hidden="true">&rarr;</span></span>
+          <span class="svc-tile__name">{{ t.name | safe }} <span class="btn__arrow" aria-hidden="true">&rarr;</span></span>
           <span class="svc-tile__line">{{ t.line }}</span>
         </a>
       </li>
       {%- endfor %}
     </ul>
+    <p class="svc-more"><a class="text-link" href="/work/">Also property, events and music videos <span class="btn__arrow" aria-hidden="true">&rarr;</span></a></p>
   </div>
 </section>
 
