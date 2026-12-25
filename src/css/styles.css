@@ -1055,19 +1055,24 @@ a.win:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,
 .svc-bento__item--tall .svc-card__media { aspect-ratio: 9 / 14; }
 .svc-card__media picture, .svc-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1s var(--ease); }
 .svc-card:hover .svc-card__media img { transform: scale(1.04); }
-.svc-card__text { display: grid; gap: 0.5rem; }
+.svc-card__text { display: grid; gap: 0.5rem; align-content: start; }
 .svc-card__name { font-size: clamp(1.25rem, 2vw, 1.625rem); font-weight: 500; letter-spacing: -0.03em; display: flex; align-items: center; gap: 0.5rem; }
 .svc-card:hover .btn__arrow { transform: translateX(3px); }
 .svc-card__line { color: var(--muted-on-light); max-width: 26em; }
 @media (max-width: 39.99rem) { .svc-bento__item--tall .svc-card__name { font-size: 1.125rem; } .svc-bento__item--tall .svc-card__line { font-size: 0.875rem; } }
 @media (min-width: 64rem) {
-  .svc-bento { grid-template-columns: 1.45fr 1fr 1fr; gap: 2.5rem 1.25rem; }
-  .svc-bento__item--wide { grid-column: 1; }
-  .svc-bento__item:nth-child(2) { grid-row: 2; }
+  /* Shared 4-row grid so the tall reels end level with the Documentary card */
+  .svc-bento { grid-template-columns: 1.45fr 1fr 1fr; grid-template-rows: auto auto auto auto; gap: 0 1.25rem; }
+  .svc-bento__item, .svc-bento__item .svc-card { display: grid; grid-template-rows: subgrid; }
+  .svc-bento__item .svc-card { grid-row: 1 / -1; gap: 0; }
+  .svc-bento__item:nth-child(1) { grid-column: 1; grid-row: 1 / span 2; }
+  .svc-bento__item:nth-child(2) { grid-column: 1; grid-row: 3 / span 2; }
+  .svc-bento__item--tall { grid-row: 1 / span 4; }
   .svc-bento__item--wide .svc-card__media { aspect-ratio: 2.3 / 1; }
-  .svc-bento__item--tall { grid-row: 1 / span 2; }
-  .svc-bento__item--tall .svc-card__media { aspect-ratio: auto; flex: 1; }
+  .svc-bento__item--tall .svc-card__media { aspect-ratio: auto; grid-row: 1 / span 3; }
   .svc-bento__item--tall .svc-card__media > picture { position: absolute; inset: 0; }
+  .svc-card__media { margin-bottom: 1.1rem; }
+  .svc-bento__item:nth-child(1) .svc-card__text { padding-bottom: 2.5rem; }
 }
 .bg-video--cover-wide { width: 100%; height: auto; aspect-ratio: 16 / 9; min-height: 100%; }
 .bg-video--cover-tall { width: 100%; height: auto; aspect-ratio: 9 / 16; }
